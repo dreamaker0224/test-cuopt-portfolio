@@ -116,6 +116,7 @@ def solve_omega_period(period_idx, returns_window, prev_weights=None):
     model = gp.Model(f"omega_period_{period_idx}")
     model.setParam('OutputFlag', 0)  # Suppress output
     model.setParam('TimeLimit', 300)  # 5 minute time limit per period
+    model.setParam('Threads', 4)  # Use 4 threads for parallel execution
 
     # ========================================================================
     # Decision Variables

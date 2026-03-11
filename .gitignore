@@ -35,3 +35,14 @@ Thumbs.db
 *.tmp
 *.log
 .cache/
+
+# Docker workspace (temporary execution environment)
+docker_workspace/
+
+# Archives (old scripts, keep structure only)
+archives/*.sh
+archives/*.log
+
+# Logs directory (keep structure, exclude log files)
+logs/*.log
+logs/*.txt
