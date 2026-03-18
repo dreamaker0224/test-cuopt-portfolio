@@ -1,0 +1,74 @@
+主動補充到 2,000 支股票 - 詳細報告
+======================================================================
+
+時間: 2026-03-16 09:38
+
+補充策略:
+  • 智能生成 ticker 候選池
+  • 系統性覆蓋常見 ticker 模式
+  • 放寬存續要求到 60%
+  • 目標導向批次下載
+
+數據來源:
+  原有 (Russell 1000主體): 1875 支
+  新增 (系統性生成): 134 支
+  存續過濾後新增: 134 支
+  最終合併: 2009 支
+
+最終數據:
+  股票數: 2009
+  時間點: 7547
+  時間範圍: 1996-03-15 00:00:00 ~ 2026-03-13 00:00:00
+
+新增股票範例（前50支）:
+  AMJ
+  EVV
+  ESP
+  CUM
+  KGU
+  KB
+  BXC
+  INTK
+  ERX
+  PLX
+  FTK
+  HTC
+  ORN
+  EEV
+  ASG
+  HIX
+  IPI
+  KSC
+  ZG
+  DTN
+  FCT
+  CIG
+  KGH
+  BFC
+  GDW
+  VO
+  CUK
+  BLW
+  BGD
+  ABU
+  DOR
+  AXR
+  CDU
+  ARQ
+  HYU
+  BHU
+  BRN
+  VET
+  BDJ
+  ANM
+  IBB
+  DPN
+  LNF
+  CFY
+  EOD
+  CBV
+  KFA
+  LIO
+  ELD
+  BTA
+  ... 還有 84 支

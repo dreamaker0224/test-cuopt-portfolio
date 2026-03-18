@@ -22,7 +22,7 @@ echo ""
 
 # Prepare workspace
 mkdir -p docker_workspace/results/cuopt/trading_time
-cp script/cuopt/omega_cuopt_4threads.py docker_workspace/
+cp script/omega/cuopt/omega_cuopt_4threads.py docker_workspace/
 cp -r datasets docker_workspace/ 2>/dev/null || true
 
 # Remove old container

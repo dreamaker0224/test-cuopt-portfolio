@@ -22,7 +22,7 @@ echo ""
 
 # Prepare workspace
 mkdir -p docker_workspace/results/cuopt/trading_time
-cp script/cuopt/omega_cuopt_test_50stocks.py docker_workspace/
+cp script/omega/cuopt/omega_cuopt_test_50stocks.py docker_workspace/
 cp -r datasets docker_workspace/ 2>/dev/null || true
 
 # Remove old container
@@ -67,7 +67,7 @@ echo "結果保存在："
 echo "  docker_workspace/results/cuopt/trading_time/"
 echo ""
 echo "📊 如果測試成功，可以逐步增加規模："
-echo "   • 編輯 script/cuopt/omega_cuopt_test_50stocks.py"
+echo "   • 編輯 script/omega/cuopt/omega_cuopt_test_50stocks.py"
 echo "   • 修改 MAX_STOCKS = 100 或 150"
 echo "   • 修改 MAX_PERIODS = 100"
 echo ""

@@ -1,81 +1,117 @@
-# Results 目錄結構說明
+# Results 目錄說明
 
-此目錄包含 Omega 比率投資組合優化的所有結果檔案。
+**重組日期：** 2026-03-11 07:00
 
-## 目錄結構
+本目錄存放所有實驗結果，按照問題類型和求解器分類。
+
+---
+
+## 📁 目錄結構
 
 ```
 results/
-├── gurobi/          # Gurobi 優化器結果
-│   ├── omega_gurobi_results.xlsx              # 完整優化結果 (929 KB)
-│   ├── GUROBI_EXECUTION_REPORT.md             # 初步執行報告
-│   └── GUROBI_FULL_EXECUTION_REPORT.md        # 完整執行報告
+├── vrp/              # 車輛路徑問題結果
+│   ├── cuopt/        # cuOpt 求解結果
+│   └── gurobi/       # Gurobi 求解結果
 │
-└── cuopt/           # NVIDIA cuOpt 優化器結果 (待實作)
-    └── (未來的 cuOpt 結果將放置於此)
-```
-
-## Gurobi 結果說明
-
-### omega_gurobi_results.xlsx
-完整的優化結果 Excel 檔案，包含 4 個 sheets:
-
-1. **Summary**: 5066 期優化摘要
-   - 目標值、psi、市值、倉位數、回報率
-
-2. **Weights**: 5066 × 473 投資組合權重矩陣
-   - 每期每支股票的淨權重 (多頭 - 空頭)
-
-3. **Performance**: 效能指標
-   - 建模時間、求解時間、MIP gap
-   - 用於與 cuOpt 比較
-
-4. **Params**: 所有參數記錄
-   - PERIOD, DELTA, TAU, 交易成本等
-
-### 執行報告
-- **GUROBI_FULL_EXECUTION_REPORT.md**: 完整規模報告 (473 stocks × 5066 periods)
-
-## 執行摘要
-
-### Gurobi 完整優化
-- **規模**: 473 stocks × 5066 periods
-- **邏輯**: 使用前 7 期預測下一期 (例如: 1-7 期 → 預測第 8 期)
-- **時間**: 342.05 秒 (5.70 分鐘)
-- **成功率**: 100% (5066/5066 optimal)
-- **平均求解時間**: 0.0675 秒/期
-- **授權**: WLS Academic License
-
-## 未來工作
-
-### cuOpt 實作
-`results/cuopt/` 目錄預留給 NVIDIA cuOpt 優化器的結果:
-- GPU 加速版本
-- 預期效能提升 10-100x
-- 相同的輸出格式以便比較
-
-### 比較分析
-完成 cuOpt 實作後，將創建:
-- `results/comparison_report.md`: Gurobi vs cuOpt 詳細比較
-- `results/performance_analysis.xlsx`: 效能對比圖表
-
-## 查看結果
-
-```bash
-# Excel 結果
-libreoffice results/gurobi/omega_gurobi_results.xlsx
-
-# 執行報告
-cat results/gurobi/GUROBI_FULL_EXECUTION_REPORT.md
-
-# 使用 Python 查看
-python3 -c "import pandas as pd; \
-  df = pd.read_excel('results/gurobi/omega_gurobi_results.xlsx', \
-                     sheet_name='Summary'); \
-  print(df.describe())"
+├── omega/            # 投資組合優化結果
+│   ├── cuopt/        # cuOpt 求解結果
+│   │   └── trading_time/   # 不同交易時間窗口的結果
+│   └── gurobi/       # Gurobi 求解結果
+│       └── trading_time/   # 不同交易時間窗口的結果
+│
+├── mad/              # MAD 問題結果
+│   ├── cuopt/        # cuOpt 求解結果
+│   ├── gurobi/       # Gurobi 求解結果
+│   └── pulp/         # PuLP 介面求解結果
+│
+└── utils/            # 測試和診斷結果
+    └── testing/      # 除錯和診斷輸出
 ```
 
 ---
 
-**最後更新**: 2026-03-05
-**狀態**: Gurobi 完成 ✓ | cuOpt 待實作
+## 📊 各目錄說明
+
+### VRP (車輛路徑問題)
+**位置:** `vrp/cuopt/`, `vrp/gurobi/`
+
+目前為空，等待 VRP 實驗結果。
+
+### Omega (投資組合優化)
+
+#### cuOpt 結果 (`omega/cuopt/`)
+- **trading_time/**: 不同交易時間窗口的執行日誌
+  - `1d_execution.log` - 1 天窗口
+  - `1w_execution.log` - 1 週窗口
+  - `1m_execution.log` - 1 月窗口
+  - `3m_execution.log` - 3 月窗口
+  - `1y_execution.log` - 1 年窗口
+  - `parallel_execution.log` - 並行執行日誌
+
+#### Gurobi 結果 (`omega/gurobi/`)
+
+**主要結果檔案:**
+- `omega_gurobi_7h.xlsx` - 7 小時執行結果
+- `omega_gurobi_results.xlsx` - 完整結果
+- `comparison_summary.xlsx` - 比較摘要
+- `batch_execution.log` - 批次執行日誌
+
+**視覺化:**
+- `multi_window_comparison.png` - 多窗口比較圖
+- `time_series_comparison.png` - 時間序列比較圖
+
+**分析報告:**
+- `GUROBI_FULL_EXECUTION_REPORT.md` - 完整執行報告
+- `MULTI_WINDOW_ANALYSIS_REPORT.md` - 多窗口分析報告
+
+**trading_time/ 子目錄:**
+- 各時間窗口的詳細結果 (xlsx 檔案)
+- 執行日誌
+- 性能分析報告（中英文版）
+- `logs/` - 歷史日誌備份
+
+### MAD (平均絕對偏差問題)
+
+**Gurobi 結果:** `mad/gurobi/`
+- `mad_gurobi_1d.xlsx` - 1 天窗口結果
+
+**PuLP 結果:** `mad/pulp/`
+- `mad_pulp_gurobi_1d.xlsx` - 使用 PuLP 介面 + Gurobi 後端的結果
+
+### Utils (工具和測試)
+
+**位置:** `utils/testing/`
+- `diagnosis_output.log` - 診斷工具輸出
+- `1d_debug_debug.log` - 除錯日誌
+
+---
+
+## 📈 統計資訊
+
+| 問題類型 | Solver | 檔案數 | 主要內容 |
+|---------|--------|--------|----------|
+| **VRP** | cuOpt | 0 | 待實驗 |
+| | Gurobi | 0 | 待實驗 |
+| **Omega** | cuOpt | 6 | 執行日誌 |
+| | Gurobi | 27 | 結果、報告、視覺化 |
+| **MAD** | cuOpt | 0 | 待補充 |
+| | Gurobi | 1 | 1d 結果 |
+| | PuLP | 1 | 1d 結果 |
+| **工具** | - | 2 | 測試日誌 |
+
+---
+
+## ⚠️ 清理舊結構
+
+當確認新結構正確後：
+```bash
+cd /home/justin/lab/lingo-to-cuopt-parser/results
+./cleanup_old_structure.sh
+```
+
+---
+
+## 🔗 相關文件
+- `../script/README_NEW_STRUCTURE.md` - Script 目錄說明
+- `../docs/SCRIPT_REORGANIZATION_REPORT.md` - 整理報告
