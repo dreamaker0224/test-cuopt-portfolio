@@ -31,7 +31,7 @@ class WindowExecutor:
     def __init__(self, window_name, window_size):
         self.window_name = window_name
         self.window_size = window_size
-        self.output_excel = f'results/cuopt/daily/omega_cuopt_{window_name}.xlsx'
+        self.output_excel = f'results/cuopt/daily_clean/omega_cuopt_{window_name}.xlsx'
         self.prev_weights_json = None
 
         # 計算實際可執行的 periods 數量

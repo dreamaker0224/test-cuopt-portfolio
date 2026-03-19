@@ -46,8 +46,8 @@ REQUIRED_RETURN = 0.00001
 STEP = 20  # Rebalancing every 20 days
 NUM_THREADS = 10
 
-# Data file
-DATA_FILE = 'datasets/russell3000/us_stocks_30y_daily_returns.csv'
+# Data file (使用清理過的數據集，移除極端異常值)
+DATA_FILE = 'datasets/russell3000/us_stocks_30y_daily_returns_clean.csv'
 
 # ============================================================================
 # Load Data
