@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Mean Absolute Deviation (MAD) Portfolio Optimization with Cardinality and Buy-in Thresholds
+Mean Absolute Deviation (MAD) Portfolio Optimization with Buy-in Thresholds
 NVIDIA cuOpt Implementation
 
 Model:
@@ -10,13 +10,14 @@ Model:
     - d⁺_t - d⁻_t = Σ_i (r_it - μ_i) * w_i,  ∀t  [EQUALITY constraint for numerical stability]
     - Σ_i μ_i * w_i >= R_min (minimum return)
     - Σ_i w_i = 1 (budget)
-    - Σ_i z_i <= K (cardinality)
     - L * z_i <= w_i <= U * z_i,  ∀i (buy-in thresholds)
     - z_i ∈ {0,1}, w_i >= 0, d⁺_t >= 0, d⁻_t >= 0
 
 Note: Using equality constraint (d⁺ - d⁻ = deviation) instead of inequality pair
       (d >= deviation, d >= -deviation) for numerical stability in cuOpt.
       See docs/MAD_CONSTRAINT_EQUIVALENCE_PROOF.md for mathematical proof.
+
+Configuration: No cardinality constraint (K_MAX removed), U_MAX = 0.4
 """
 
 from cuopt.linear_programming.problem import Problem, INTEGER, CONTINUOUS, MINIMIZE
@@ -37,9 +38,9 @@ WINDOW_SIZES = {
 }
 
 # Model parameters
-K_MAX = 50              # Maximum number of assets in portfolio (cardinality)
+# K_MAX = 50            # Maximum number of assets in portfolio (cardinality) - REMOVED
 L_MIN = 0.01           # Minimum position size (buy-in threshold)
-U_MAX = 0.15           # Maximum position size
+U_MAX = 0.4            # Maximum position size (increased from 0.15)
 REQUIRED_RETURN = 0.0001  # Minimum required return
 
 DATA_FILE = '../../../datasets/sp500_2y_hourly_returns.csv'
@@ -106,18 +107,12 @@ def solve_mad_period(period_idx, returns_window, stock_names):
         name='min_return'
     )
 
-    # 3. Cardinality constraint
-    problem.addConstraint(
-        sum(z[i] for i in range(N)) <= K_MAX,
-        name='cardinality'
-    )
-
-    # 4. Buy-in thresholds
+    # 3. Buy-in thresholds (removed cardinality constraint)
     for i in range(N):
         problem.addConstraint(w[i] >= L_MIN * z[i], name=f'buy_in_lower_{i}')
         problem.addConstraint(w[i] <= U_MAX * z[i], name=f'buy_in_upper_{i}')
 
-    # 5. Absolute deviation constraints (EQUALITY version for numerical stability)
+    # 4. Absolute deviation constraints (EQUALITY version for numerical stability)
     # Using d⁺ - d⁻ = deviation instead of d >= deviation, d >= -deviation
     # This avoids the numerical instability that causes segfault in cuOpt
     for t in range(T):

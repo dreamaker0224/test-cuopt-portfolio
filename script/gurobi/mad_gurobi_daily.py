@@ -12,9 +12,10 @@ Model:
     - d⁺_t - d⁻_t = Σ_i (r_it - μ_i) * w_i,  ∀t  [EQUALITY constraint - LP standard form]
     - Σ_i μ_i * w_i >= R_min (minimum return)
     - Σ_i w_i = 1 (budget)
-    - Σ_i z_i <= K (cardinality)
     - L * z_i <= w_i <= U * z_i,  ∀i (buy-in thresholds)
     - z_i ∈ {0,1}, w_i >= 0, d⁺_t >= 0, d⁻_t >= 0
+
+Configuration: No cardinality constraint (K_MAX removed), U_MAX = 0.4
 """
 
 import gurobipy as gp
@@ -49,9 +50,9 @@ PERIOD = int(sys.argv[2]) if len(sys.argv) > 2 else 60
 # Parameters
 # ============================================================================
 # MAD model parameters
-K_MAX = 50              # Maximum number of assets in portfolio (cardinality)
+# K_MAX = 50            # Maximum number of assets in portfolio (cardinality) - REMOVED
 L_MIN = 0.01           # Minimum position size (buy-in threshold)
-U_MAX = 0.15           # Maximum position size
+U_MAX = 0.4            # Maximum position size (increased from 0.15)
 REQUIRED_RETURN = 0.0001  # Minimum required return
 
 # Rebalancing
@@ -95,10 +96,10 @@ print(f"\n📊 Configuration:")
 print(f"   - Training window: {PERIOD} days")
 print(f"   - Rebalancing: Every {STEP} days")
 print(f"   - Number of rebalancing periods: {num_periods}")
-print(f"   - Max assets (K): {K_MAX}")
 print(f"   - Buy-in range: [{L_MIN}, {U_MAX}]")
 print(f"   - Min return: {REQUIRED_RETURN}")
 print(f"   - Threads: {THREADS}")
+print(f"   - Cardinality: No limit (K_MAX removed)")
 print(f"   - Output: {OUTPUT_FILE}\n")
 
 # ============================================================================
@@ -172,18 +173,12 @@ def solve_mad_period_gurobi(period_idx, returns_window, actual_return):
         name='min_return'
     )
 
-    # 3. Cardinality constraint
-    model.addConstr(
-        gp.quicksum(z[i] for i in range(N)) <= K_MAX,
-        name='cardinality'
-    )
-
-    # 4. Buy-in thresholds: L * z_i <= w_i <= U * z_i
+    # 3. Buy-in thresholds: L * z_i <= w_i <= U * z_i (removed cardinality constraint)
     for i in range(N):
         model.addConstr(w[i] >= L_MIN * z[i], name=f'buy_in_lower_{i}')
         model.addConstr(w[i] <= U_MAX * z[i], name=f'buy_in_upper_{i}')
 
-    # 5. Absolute deviation constraints (EQUALITY version - LP standard form)
+    # 4. Absolute deviation constraints (EQUALITY version - LP standard form)
     for t in range(T):
         portfolio_deviation = gp.quicksum(
             (returns_matrix[t, i] - mu[i]) * w[i]
@@ -420,10 +415,10 @@ if optimal_count > 0:
 
     # Parameters DataFrame
     params_df = pd.DataFrame({
-        'Parameter': ['Window', 'Period', 'Step', 'K_MAX', 'L_MIN', 'U_MAX',
-                      'REQUIRED_RETURN', 'TIME_LIMIT', 'THREADS'],
-        'Value': [WINDOW_NAME, PERIOD, STEP, K_MAX, L_MIN, U_MAX,
-                  REQUIRED_RETURN, TIME_LIMIT, THREADS]
+        'Parameter': ['Window', 'Period', 'Step', 'L_MIN', 'U_MAX',
+                      'REQUIRED_RETURN', 'TIME_LIMIT', 'THREADS', 'K_MAX'],
+        'Value': [WINDOW_NAME, PERIOD, STEP, L_MIN, U_MAX,
+                  REQUIRED_RETURN, TIME_LIMIT, THREADS, 'removed']
     })
 
     # Write to Excel

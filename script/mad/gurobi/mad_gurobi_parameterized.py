@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Mean Absolute Deviation (MAD) Portfolio Optimization with Cardinality and Buy-in Thresholds
+Mean Absolute Deviation (MAD) Portfolio Optimization with Buy-in Thresholds
 Gurobi Implementation
 
 Model:
@@ -10,12 +10,13 @@ Model:
     - d⁺_t - d⁻_t = Σ_i (r_it - μ_i) * w_i,  ∀t  [EQUALITY constraint - LP standard form]
     - Σ_i μ_i * w_i >= R_min (minimum return)
     - Σ_i w_i = 1 (budget)
-    - Σ_i z_i <= K (cardinality)
     - L * z_i <= w_i <= U * z_i,  ∀i (buy-in thresholds)
     - z_i ∈ {0,1}, w_i >= 0, d⁺_t >= 0, d⁻_t >= 0
 
 Note: Using equality constraint (d⁺ - d⁻ = deviation) for consistency with cuOpt
       and to follow LP standard form for absolute value modeling.
+
+Configuration: No cardinality constraint (K_MAX removed), U_MAX = 0.4
 """
 
 import gurobipy as gp
@@ -36,9 +37,9 @@ WINDOW_SIZES = {
 }
 
 # Model parameters
-K_MAX = 50              # Maximum number of assets in portfolio (cardinality)
+# K_MAX = 50            # Maximum number of assets in portfolio (cardinality) - REMOVED
 L_MIN = 0.01           # Minimum position size (buy-in threshold)
-U_MAX = 0.15           # Maximum position size
+U_MAX = 0.4            # Maximum position size (increased from 0.15)
 REQUIRED_RETURN = 0.0001  # Minimum required return
 
 DATA_FILE = '../../../datasets/sp500_2y_hourly_returns.csv'
@@ -107,18 +108,12 @@ def solve_mad_period(period_idx, returns_window, stock_names, threads=4):
         name='min_return'
     )
 
-    # 3. Cardinality constraint
-    model.addConstr(
-        gp.quicksum(z[i] for i in range(N)) <= K_MAX,
-        name='cardinality'
-    )
-
-    # 4. Buy-in thresholds: L * z_i <= w_i <= U * z_i
+    # 3. Buy-in thresholds: L * z_i <= w_i <= U * z_i (removed cardinality constraint)
     for i in range(N):
         model.addConstr(w[i] >= L_MIN * z[i], name=f'buy_in_lower_{i}')
         model.addConstr(w[i] <= U_MAX * z[i], name=f'buy_in_upper_{i}')
 
-    # 5. Absolute deviation constraints (EQUALITY version - LP standard form)
+    # 4. Absolute deviation constraints (EQUALITY version - LP standard form)
     # Using d⁺ - d⁻ = deviation instead of d >= deviation, d >= -deviation
     # This follows the standard LP formulation for absolute values
     for t in range(T):
