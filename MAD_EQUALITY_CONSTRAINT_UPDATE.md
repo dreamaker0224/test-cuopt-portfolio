@@ -196,3 +196,27 @@ problem.setObjective(sum(d_plus[t] + d_minus[t] for t in range(T)) / T, MINIMIZE
 **報告完成時間**：2026-03-22 12:10
 **作者**：Claude Code
 **狀態**：✅ 主要生產腳本已更新
+
+---
+
+## 2026-03-22 12:20 更新：Gurobi 腳本也已更新
+
+### 新增更新的檔案
+
+**Gurobi 生產腳本** (3 個):
+1. `script/gurobi/MAD/mad_gurobi_parameterized.py`
+2. `script/mad/gurobi/mad_gurobi_parameterized.py` (複製)
+3. `script/gurobi/mad_gurobi_daily.py`
+
+### 為什麼 Gurobi 也要改？
+
+雖然 Gurobi 對不等式約束沒有數值穩定性問題，但更新原因：
+
+1. **代碼一致性** - cuOpt 和 Gurobi 使用相同的建模方法
+2. **LP 標準形式** - 等式約束是教科書標準
+3. **可讀性** - 明確表達「正負分離」的數學意義
+4. **未來維護** - 統一的代碼風格
+
+**性能影響**：理論上無差異（Gurobi 內部都會轉換為標準形式）
+
+**狀態**：✅ 所有 cuOpt 和 Gurobi 主要生產腳本已更新

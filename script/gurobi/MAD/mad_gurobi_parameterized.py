@@ -4,16 +4,18 @@ Mean Absolute Deviation (MAD) Portfolio Optimization with Cardinality and Buy-in
 Gurobi Implementation
 
 Model:
-    Minimize: MAD = (1/T) * Σ_t d_t
+    Minimize: MAD = (1/T) * Σ_t (d⁺_t + d⁻_t)
 
     Subject to:
-    - d_t >= Σ_i (r_it - μ_i) * w_i,  ∀t
-    - d_t >= -Σ_i (r_it - μ_i) * w_i,  ∀t
+    - d⁺_t - d⁻_t = Σ_i (r_it - μ_i) * w_i,  ∀t  [EQUALITY constraint - LP standard form]
     - Σ_i μ_i * w_i >= R_min (minimum return)
     - Σ_i w_i = 1 (budget)
     - Σ_i z_i <= K (cardinality)
     - L * z_i <= w_i <= U * z_i,  ∀i (buy-in thresholds)
-    - z_i ∈ {0,1}, w_i >= 0
+    - z_i ∈ {0,1}, w_i >= 0, d⁺_t >= 0, d⁻_t >= 0
+
+Note: Using equality constraint (d⁺ - d⁻ = deviation) for consistency with cuOpt
+      and to follow LP standard form for absolute value modeling.
 """
 
 import gurobipy as gp
@@ -81,11 +83,14 @@ def solve_mad_period(period_idx, returns_window, stock_names, threads=4):
     # Decision variables
     w = model.addVars(N, lb=0, ub=U_MAX, vtype=GRB.CONTINUOUS, name='w')  # Weights
     z = model.addVars(N, vtype=GRB.BINARY, name='z')  # Binary selection
-    d = model.addVars(T, lb=0, vtype=GRB.CONTINUOUS, name='d')  # Absolute deviations
 
-    # Objective: Minimize MAD
+    # Deviation variables - split into positive and negative parts for equality constraint
+    d_plus = model.addVars(T, lb=0, vtype=GRB.CONTINUOUS, name='d_plus')
+    d_minus = model.addVars(T, lb=0, vtype=GRB.CONTINUOUS, name='d_minus')
+
+    # Objective: Minimize MAD = (1/T) * Σ(d⁺ + d⁻)
     model.setObjective(
-        gp.quicksum(d[t] for t in range(T)) / T,
+        gp.quicksum(d_plus[t] + d_minus[t] for t in range(T)) / T,
         GRB.MINIMIZE
     )
 
@@ -113,14 +118,20 @@ def solve_mad_period(period_idx, returns_window, stock_names, threads=4):
         model.addConstr(w[i] >= L_MIN * z[i], name=f'buy_in_lower_{i}')
         model.addConstr(w[i] <= U_MAX * z[i], name=f'buy_in_upper_{i}')
 
-    # 5. Absolute deviation constraints
+    # 5. Absolute deviation constraints (EQUALITY version - LP standard form)
+    # Using d⁺ - d⁻ = deviation instead of d >= deviation, d >= -deviation
+    # This follows the standard LP formulation for absolute values
     for t in range(T):
         portfolio_deviation = gp.quicksum(
             (returns_array[t, i] - avg_returns[i]) * w[i]
             for i in range(N)
         )
-        model.addConstr(d[t] >= portfolio_deviation, name=f'dev_pos_{t}')
-        model.addConstr(d[t] >= -portfolio_deviation, name=f'dev_neg_{t}')
+        # Single equality constraint: d⁺[t] - d⁻[t] = portfolio_deviation
+        # At optimum: d⁺ + d⁻ = |portfolio_deviation|
+        model.addConstr(
+            d_plus[t] - d_minus[t] == portfolio_deviation,
+            name=f'dev_{t}'
+        )
 
     # Solve
     model.optimize()

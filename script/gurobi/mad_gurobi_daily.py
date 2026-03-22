@@ -6,16 +6,15 @@ Mean Absolute Deviation (MAD) Portfolio Optimization using Gurobi
 每 20 天 rebalancing 一次
 
 Model:
-    Minimize: MAD = (1/T) * Σ_t d_t
+    Minimize: MAD = (1/T) * Σ_t (d⁺_t + d⁻_t)
 
     Subject to:
-    - d_t >= Σ_i (r_it - μ_i) * w_i,  ∀t
-    - d_t >= -Σ_i (r_it - μ_i) * w_i,  ∀t
+    - d⁺_t - d⁻_t = Σ_i (r_it - μ_i) * w_i,  ∀t  [EQUALITY constraint - LP standard form]
     - Σ_i μ_i * w_i >= R_min (minimum return)
     - Σ_i w_i = 1 (budget)
     - Σ_i z_i <= K (cardinality)
     - L * z_i <= w_i <= U * z_i,  ∀i (buy-in thresholds)
-    - z_i ∈ {0,1}, w_i >= 0
+    - z_i ∈ {0,1}, w_i >= 0, d⁺_t >= 0, d⁻_t >= 0
 """
 
 import gurobipy as gp
@@ -143,17 +142,18 @@ def solve_mad_period_gurobi(period_idx, returns_window, actual_return):
     # Binary selection variables
     z = model.addVars(N, vtype=GRB.BINARY, name='z')
 
-    # Absolute deviations
-    d = model.addVars(T, lb=0, vtype=GRB.CONTINUOUS, name='d')
+    # Deviation variables - split into positive and negative parts
+    d_plus = model.addVars(T, lb=0, vtype=GRB.CONTINUOUS, name='d_plus')
+    d_minus = model.addVars(T, lb=0, vtype=GRB.CONTINUOUS, name='d_minus')
 
     model.update()
     model_build_time = time.time() - model_start
 
     # ========================================================================
-    # Objective: Minimize MAD
+    # Objective: Minimize MAD = (1/T) * Σ(d⁺ + d⁻)
     # ========================================================================
     model.setObjective(
-        gp.quicksum(d[t] for t in range(T)) / T,
+        gp.quicksum(d_plus[t] + d_minus[t] for t in range(T)) / T,
         GRB.MINIMIZE
     )
 
@@ -183,14 +183,17 @@ def solve_mad_period_gurobi(period_idx, returns_window, actual_return):
         model.addConstr(w[i] >= L_MIN * z[i], name=f'buy_in_lower_{i}')
         model.addConstr(w[i] <= U_MAX * z[i], name=f'buy_in_upper_{i}')
 
-    # 5. Absolute deviation constraints
+    # 5. Absolute deviation constraints (EQUALITY version - LP standard form)
     for t in range(T):
         portfolio_deviation = gp.quicksum(
             (returns_matrix[t, i] - mu[i]) * w[i]
             for i in range(N)
         )
-        model.addConstr(d[t] >= portfolio_deviation, name=f'dev_pos_{t}')
-        model.addConstr(d[t] >= -portfolio_deviation, name=f'dev_neg_{t}')
+        # Single equality constraint: d⁺[t] - d⁻[t] = portfolio_deviation
+        model.addConstr(
+            d_plus[t] - d_minus[t] == portfolio_deviation,
+            name=f'dev_{t}'
+        )
 
     # ========================================================================
     # Solve
