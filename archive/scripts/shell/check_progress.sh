@@ -8,7 +8,7 @@ echo "時間: $(date '+%Y-%m-%d %H:%M:%S')"
 echo
 
 # 檢查進程狀態
-PID=3548331
+PID=4058147
 if ps -p $PID > /dev/null; then
     echo "✅ 主進程運行中 (PID: $PID)"
 
@@ -25,7 +25,7 @@ echo
 echo "=========================================="
 echo "Log 文件最後 30 行:"
 echo "=========================================="
-tail -30 run_cuopt_daily_clean.log
+tail -30 run_cuopt_daily_clean.log 2>/dev/null || echo "Log 文件不存在"
 
 echo
 echo "=========================================="

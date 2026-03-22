@@ -1,0 +1,1 @@
+./run_gdb_trace_mad.sh: line 24: gdb: command not found

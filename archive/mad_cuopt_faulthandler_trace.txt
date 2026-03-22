@@ -1,0 +1,149 @@
+================================================================================
+MAD Model cuOpt Test with GDB Tracing
+================================================================================
+測試時間: 2026-03-22 08:27:46
+Period: 0, Window: 60d, Time Limit: 180s
+Faulthandler: ENABLED
+
+📥 Loading data...
+✅ Data loaded: (7547, 2009)
+
+📊 Problem Configuration:
+   Training window: 1996-03-15 00:00:00 to 1996-06-10 00:00:00
+   Stocks: 2009
+   Training periods (T): 60
+   Model: MAD (Mean Absolute Deviation)
+
+📈 Coefficient Statistics:
+   Min |coef|: 4.76e-08
+   Max |coef|: 1.90e+00
+   Range: 3.99e+07
+   ⚠️  Large range may cause numerical issues
+
+🚀 Building MAD model...
+   Creating variables...
+   Variables created: 8156
+   Setting objective...
+   Objective set
+   Adding constraints...
+      Adding MAD deviation constraints (this may trigger segfault)...
+      Progress: 0/60
+      Progress: 10/60
+      Progress: 20/60
+      Progress: 30/60
+      Progress: 40/60
+      Progress: 50/60
+   ✅ MAD constraints added: 60
+✅ Model built in 0.44s
+   Variables: 8156 (2009 integers)
+   Constraints: ~6089
+
+🔍 Solving with cuOpt...
+⚠️  準備進入 solver - segfault 可能在此發生
+
+================================================================================
+開始求解 - 如果發生 segfault，faulthandler 會顯示 traceback
+================================================================================
+
+Setting parameter time_limit to 1.800000e+02
+Setting parameter num_cpu_threads to 10
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 9.05 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 6089 constraints, 8156 variables (2009 integers), and 142759 nonzeros
+Problem scaling:
+Objective coefficents range:          [2e-02, 2e-02]
+Constraint matrix coefficients range: [5e-08, 2e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 1e+00]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 6089 constraints, 8156 variables, 75781 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 1098 constraints, 1158 variables, 69234 nonzeros
+Presolved problem: 4991 constraints, 6998 variables, 73525 nonzeros
+Papilo presolve time: 0.18
+Objective offset 0.000000 scaling_factor 1.000000
+Model fingerprint: 0x92de1ec3
+Running presolve!
+After cuOpt presolve: 4991 constraints, 6998 variables, objective offset 0.000000.
+cuOpt presolve time: 2.12
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +0.0000000000000000e+00       2 1.00000000e+00 0.00e+00 2.37
+    1 +0.0000000000000000e+00       2 9.95018688e-01 0.00e+00 2.37
+ 1000 +0.0000000000000000e+00       2 9.95018688e-01 0.00e+00 2.42
+ 2000 +0.0000000000000000e+00      39 3.31899377e+00 0.00e+00 2.53
+
+
+Root relaxation solution found in 6095 iterations and 0.24s by Barrier/PDLP and Crossover
+Root relaxation objective +0.00000000e+00
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             +inf    +0.000000e+00       58      0   6.1e+03        -        2.72
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 10
+Size with cuts : 4992 constraints, 11990 variables, 1137797320 nonzeros
+Strong branching using 10 threads and 58 fractional variables
+Strong branching completed in 0.54s
+Exploring the B&B tree using 10 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+H                            +1.514126e-04    +0.000000e+00                               100.0%      3.42
+        1000          786    +1.514126e-04    +0.000000e+00       48     14   1.1e+02     100.0%     16.22
+        2000         1522    +1.514126e-04    +0.000000e+00       41     66   8.0e+01     100.0%     24.19
+D       2128         1632    +1.457127e-04    +0.000000e+00        0    451   7.8e+01     100.0%     25.26
+D       2962         2198    +1.403307e-04    +0.000000e+00        0    556   6.9e+01     100.0%     32.62
+        3000         2230    +1.403307e-04    +0.000000e+00       50     42   6.9e+01     100.0%     33.28
+D       3198         2380    +1.348785e-04    +0.000000e+00        0    409   6.8e+01     100.0%     34.87
+D       3914         2894    +1.312400e-04    +0.000000e+00        0    358   6.6e+01     100.0%     41.11
+        4000         2962    +1.312400e-04    +0.000000e+00       38     74   6.6e+01     100.0%     41.79
+D       4599         3377    +1.295924e-04    +0.000000e+00        0    360   6.3e+01     100.0%     47.33
+        5000         3624    +1.295924e-04    +0.000000e+00       43     50   6.2e+01     100.0%     51.48
+D       5312         3826    +1.269659e-04    +0.000000e+00        0    371   6.0e+01     100.0%     54.18
+        6000         4266    +1.269659e-04    +0.000000e+00       41     62   5.8e+01     100.0%     60.94
+D       6433         4521    +1.233855e-04    +0.000000e+00        0    523   5.7e+01     100.0%     63.92
+D       6504         4570    +1.119598e-04    +0.000000e+00        0    467   5.6e+01     100.0%     64.54
+        7000         4853    +1.119598e-04    +0.000000e+00       47     57   5.4e+01     100.0%     67.55
+        8000         5459    +1.119598e-04    +0.000000e+00       48     53   5.2e+01     100.0%     74.49
+        9000         6097    +1.119598e-04    +0.000000e+00       46     20   5.1e+01     100.0%     82.44
+       10000         6769    +1.119598e-04    +0.000000e+00       47     52   5.4e+01     100.0%     92.11
+       11000         7407    +1.119598e-04    +0.000000e+00       39     52   5.6e+01     100.0%    102.13
+       12000         7973    +1.119598e-04    +0.000000e+00       39     73   5.4e+01     100.0%    109.06
+       13000         8557    +1.119598e-04    +0.000000e+00       48     34   5.2e+01     100.0%    115.06
+       14000         9275    +1.119598e-04    +0.000000e+00       42     51   5.0e+01     100.0%    121.52
+D      14590         9611    +1.097143e-04    +0.000000e+00        0    538   4.9e+01     100.0%    125.20
+       15000         9887    +1.097143e-04    +0.000000e+00       47     41   4.9e+01     100.0%    127.50
+       16000        10551    +1.097143e-04    +0.000000e+00       59      7   4.8e+01     100.0%    134.87
+       17000        11321    +1.097143e-04    +0.000000e+00       50     26   5.1e+01     100.0%    144.04
+       18001        11996    +1.097143e-04    +0.000000e+00       42     54   5.1e+01     100.0%    152.32
+       19001        12638    +1.097143e-04    +0.000000e+00       46     47   5.1e+01     100.0%    159.60
+       20001        13274    +1.097143e-04    +0.000000e+00       52     26   5.0e+01     100.0%    166.24
+       21001        13924    +1.097143e-04    +0.000000e+00       50     30   4.9e+01     100.0%    172.44
+       22001        14584    +1.097143e-04    +0.000000e+00       43     47   4.9e+01     100.0%    179.41
+Time limit reached. Stopping the solver...
+Explored 22076 nodes in 180.01s.
+Absolute Gap 1.097143e-04 Objective 1.0971425177625810e-04 Lower Bound 0.0000000000000000e+00
+Solution objective: 0.000110 , relative_mip_gap 1.000000 solution_bound 0.000000 presolve_time 2.302166 total_solve_time 180.007233 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 22076 simplex_iterations 1084786
+
+================================================================================
+📊 Results (如果看到這行，表示沒有 segfault)
+================================================================================
+Status: FeasibleFound
+Solve Time: 180.25s
+
+================================================================================
+測試完成時間: 2026-03-22 08:30:48
+================================================================================

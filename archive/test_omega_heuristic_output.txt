@@ -1,0 +1,55 @@
+Setting parameter time_limit to 1.800000e+02
+Setting parameter num_cpu_threads to 10
+Setting parameter mip_heuristics_only to true
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 3.43 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 12178 constraints, 16193 variables (4018 integers), and 526539 nonzeros
+Problem scaling:
+Objective coefficents range:          [2e-02, 2e-02]
+Constraint matrix coefficients range: [2e-07, 2e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e-04, 1e+00]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 12178 constraints, 16193 variables, 214011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: found an unbounded or infeasible problem
+================================================================================
+Omega Ratio (Long-Short) + MIP Heuristics Only - Single Period Test
+================================================================================
+測試時間: 2026-03-22 07:36:06
+Period: 0, Window: 60d, Time Limit: 180s
+模式: mip_heuristics_only=True (GPU-only, 跳過 Branch & Bound)
+
+📥 Loading data...
+✅ Data loaded: (7547, 2009)
+
+📊 Problem Configuration:
+   Training window: 1996-03-15 00:00:00 to 1996-06-10 00:00:00
+   Stocks: 2009
+   Training periods (T): 60
+   Model: Long-Short with transaction costs
+
+🚀 Building Omega model (Long-Short)...
+   Creating variables...
+   Setting objective...
+   Adding constraints...
+✅ Model built in 0.71s
+   Variables: ~16193
+   Constraints: ~12177
+
+🔍 Solving with cuOpt (MIP Heuristics Only)...
+
+================================================================================
+📊 Results
+================================================================================
+Status: Infeasible
+Solve Time: 0.13s
+❌ Optimization failed with status: Infeasible
+
+================================================================================
+測試完成時間: 2026-03-22 07:36:08
+================================================================================

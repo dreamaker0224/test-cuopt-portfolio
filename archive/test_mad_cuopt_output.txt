@@ -1,0 +1,36 @@
+Setting parameter time_limit to 1.800000e+02
+Setting parameter num_cpu_threads to 10
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 5.87 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 4141 constraints, 4078 variables (2009 integers), and 255263 nonzeros
+Problem scaling:
+Objective coefficents range:          [2e-02, 2e-02]
+Constraint matrix coefficients range: [5e-08, 2e+00]
+Constraint rhs / bounds range:        [0e+00, 5e+01]
+Variable bounds range:                [0e+00, 1e+00]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 4141 constraints, 4078 variables, 122405 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 0 constraints, 0 variables, 132858 nonzeros
+Presolved problem: 4141 constraints, 4078 variables, 122405 nonzeros
+Papilo presolve time: 0.09
+Objective offset 0.000000 scaling_factor 1.000000
+Model fingerprint: 0x92e53e05
+Running presolve!
+After cuOpt presolve: 4141 constraints, 4078 variables, objective offset 0.000000.
+cuOpt presolve time: 1.45
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +0.0000000000000000e+00       2 1.00000001e+00 0.00e+00 1.59
+    1 +0.0000000000000000e+00      62 1.73428898e+00 0.00e+00 1.59
+ 1000 +0.0000000000000000e+00      67 6.16731707e-01 0.00e+00 1.69
