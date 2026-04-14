@@ -1,0 +1,7 @@
+================================================================================
+  Mean Absolute Deviation Portfolio Optimization - cuOpt
+  Window: 1d (7 periods)
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+[Errno 2] No such file or directory: 'datasets/sp500_2y_hourly_returns.csv'

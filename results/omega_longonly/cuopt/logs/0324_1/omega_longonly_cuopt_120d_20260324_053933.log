@@ -1,0 +1,132 @@
+========== 開始時間: 2026-03-24 05:39:37 ==========
+================================================================================
+  Omega Ratio Portfolio Optimization (Long-Only) - cuOpt (PDLP)
+  Window: 120d (120 periods)
+================================================================================
+開始時間: 2026-03-24 05:39:38
+
+載入數據: datasets/russell3000/us_stocks_30y_daily_returns.csv
+數據形狀: (7547, 1677) (7547 期 × 1677 股票)
+
+模型參數:
+  股票數: 1677
+  買入範圍: [0.01, 0.4]
+  最低回報: 0.001
+  算法: PDLP (Stable2)
+  時間限制: 1800s
+  執行緒: 19
+
+測試單期 (period 0)...
+
+Setting parameter method to 1
+Setting parameter pdlp_solver_mode to 1
+Setting parameter time_limit to 1.800000e+03
+Setting parameter num_cpu_threads to 19
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 7.87 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: ffffffbdfffffffaffffffb7ffffff8e-fff
+
+Solving a problem with 3477 constraints, 6829 variables (1677 integers), and 216574 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [4e-07, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 1e+00]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 3477 constraints, 6829 variables, 96888 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 0 constraints, 1 variables, 119687 nonzeros
+Presolved problem: 3477 constraints, 6828 variables, 96887 nonzeros
+Papilo presolve time: 0.06
+Objective offset 0.000500 scaling_factor -1.000000
+Model fingerprint: 0x65388a9e
+Running presolve!
+After cuOpt presolve: 3477 constraints, 6828 variables, objective offset 0.000500.
+cuOpt presolve time: 1.68
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +1.8352350000000009e-01     654 6.04259784e+04 0.00e+00 1.82
+    1 +1.8248066666666668e-01      55 4.86358421e-01 0.00e+00 1.82
+Removed perturbation of 1.80e-06.
+
+
+Root relaxation solution found in 104 iterations and 0.01s by Dual Simplex
+Root relaxation objective +2.39879729e-03
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    +2.398797e-03       12      0   1.0e+02        -        1.86
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 11
+Size with cuts : 3478 constraints, 10306 variables, 597679352 nonzeros
+Strong branching using 19 threads and 12 fractional variables
+Strong branching completed in 0.01s
+Exploring the B&B tree using 19 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+D         73           65    +1.996006e-03    +2.398768e-03        0     16   1.9e+01      20.2%      2.00
+D         89           67    +2.001010e-03    +2.398768e-03        0     18   1.7e+01      19.9%      2.02
+D         95           71    +2.004152e-03    +2.398768e-03        0     17   1.8e+01      19.7%      2.02
+D        115           93    +2.014060e-03    +2.398768e-03        0     18   1.7e+01      19.1%      2.03
+B        133           97    +2.140316e-03    +2.398768e-03        0     17   1.6e+01      12.1%      2.04
+D        140           89    +2.148656e-03    +2.398768e-03        0     16   1.5e+01      11.6%      2.04
+D        141           87    +2.154146e-03    +2.398768e-03        0     16   1.5e+01      11.4%      2.05
+D        141           87    +2.172867e-03    +2.398768e-03        0     17   1.5e+01      10.4%      2.05
+D        141           87    +2.189055e-03    +2.398768e-03        0     18   1.5e+01       9.6%      2.05
+B        216          134    +2.190413e-03    +2.398768e-03        0     16   1.2e+01       9.5%      2.07
+B        228          140    +2.190733e-03    +2.398768e-03        0     16   1.2e+01       9.5%      2.08
+D        228          139    +2.260286e-03    +2.398768e-03        0     14   1.2e+01       6.1%      2.08
+D        251          151    +2.267151e-03    +2.398768e-03        0     14   1.1e+01       5.8%      2.08
+B        293          189    +2.285080e-03    +2.398768e-03        0     15   1.0e+01       5.0%      2.09
+D        301          180    +2.316999e-03    +2.398768e-03        0     13   1.0e+01       3.5%      2.10
+D        305          174    +2.318374e-03    +2.398768e-03        0     13   1.0e+01       3.5%      2.10
+D        315          184    +2.326336e-03    +2.398768e-03        0     12   9.9e+00       3.1%      2.10
+D        329          187    +2.334891e-03    +2.398768e-03        0     15   9.9e+00       2.7%      2.11
+D        351          199    +2.338352e-03    +2.398768e-03        0     12   9.5e+00       2.6%      2.11
+D        359          198    +2.345989e-03    +2.398768e-03        0     12   9.4e+00       2.2%      2.12
+B        367          204    +2.356644e-03    +2.398768e-03        0     17   9.3e+00       1.8%      2.12
+D        371          205    +2.378860e-03    +2.398768e-03        0     13   9.3e+00       0.8%      2.12
+D        375          203    +2.379420e-03    +2.398768e-03        0     13   9.2e+00       0.8%      2.12
+D        375          203    +2.382776e-03    +2.398768e-03        0     14   9.2e+00       0.7%      2.13
+D        377          200    +2.395731e-03    +2.398768e-03        0     15   9.2e+00       0.1%      2.13
+D        383          197    +2.396752e-03    +2.398768e-03        0     14   9.1e+00       0.1%      2.13
+B        397          193    +2.398115e-03    +2.398608e-03        0     14   8.9e+00       0.0%      2.14
+Explored 398 nodes in 2.14s.
+Absolute Gap -4.025609e-05 Objective 2.3981152255653664e-03 Upper Bound 2.3578591317519617e-03
+Optimal solution found.
+Solution objective: 0.002398 , relative_mip_gap 0.016787 solution_bound 0.002358 presolve_time 1.746464 total_solve_time 2.190055 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 398 simplex_iterations 3553
+================================================================================
+結果
+================================================================================
+狀態: FeasibleFound
+求解時間: 2.24s
+建模時間: 0.00s
+變數: 3475 (整數: 1677)
+約束: 3477
+
+✓ 找到可行解
+Omega: 0.00239812
+回報率: 0.009476
+資產數: 10
+最大權重: 0.3437
+MIP Gap: N/A (cuOpt 不提供)
+
+完成時間: 2026-03-24 05:39:41
+================================================================================
+
+========== 結束時間: 2026-03-24 05:39:41 ==========
+Exit Code: 0
+耗時: 4s
+
+✓ 120d 完成 (耗時: 4s)

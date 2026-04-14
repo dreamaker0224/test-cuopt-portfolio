@@ -1,0 +1,82 @@
+Setting parameter time_limit to 1.800000e+02
+Setting parameter num_cpu_threads to 10
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 9.21 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 5757 constraints, 5755 variables (1677 integers), and 4041340 nonzeros
+Problem scaling:
+Objective coefficents range:          [1e+00, 1e+00]
+Constraint matrix coefficients range: [2e-07, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 1e+00]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 5757 constraints, 5755 variables, 2410366 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 0 constraints, 1 variables, 1630975 nonzeros
+Presolved problem: 5757 constraints, 5754 variables, 2410365 nonzeros
+Papilo presolve time: 1.54
+Objective offset 0.000500 scaling_factor -1.000000
+Model fingerprint: 0x46c4dd11
+Running presolve!
+After cuOpt presolve: 5757 constraints, 5754 variables, objective offset 0.000500.
+cuOpt presolve time: 3.75
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +1.8919843333333353e-01    2289 2.74003453e+05 0.00e+00 5.64
+    1 +1.8871835833333356e-01    1613 3.24150298e+00 0.00e+00 5.65
+ 1000 +1.8658927068021416e-01    1316 3.88945683e+01 0.00e+00 6.02
+ 2000 +1.8639071829713236e-01    1409 2.12123650e+01 0.00e+00 6.64
+ 3000 +1.8631473725253589e-01    1269 1.94298234e+00 1.00e-07 7.47
+ 4000 +1.8628026235420686e-01     944 2.79365308e-01 1.00e-07 8.32
+No entering variable found. Iter 4426
+Scaled infeasibility 1.710046e-07
+Dual infeasibility after removing perturbation 1.000000e+00
+Failed to remove perturbation of 1.69e-04.
+Dual infeasibility 0.000000e+00
+Primal infeasibility 1.661246e+07
+Updates 40
+Steepest edge 1.710046e-07
+
+
+Root relaxation returned: INFEASIBLE
+
+
+MIP Infeasible
+================================================================================
+  Omega Ratio Portfolio Optimization (Long-Only) - cuOpt
+  Window: 2400d (2400 periods)
+================================================================================
+開始時間: 2026-03-23 15:07:20
+
+載入數據: ../../../datasets/russell3000/us_stocks_30y_daily_returns.csv
+數據形狀: (7547, 1677) (7547 期 × 1677 股票)
+
+模型參數:
+  股票數: 1677
+  買入範圍: [0.01, 0.4]
+  最低回報: 0.001
+  時間限制: 180s
+  執行緒: 10
+
+測試單期 (period 0)...
+
+================================================================================
+結果
+================================================================================
+狀態: Infeasible
+求解時間: 187.17s
+建模時間: 0.00s
+變數: 5755 (整數: 1677)
+約束: 5757
+
+完成時間: 2026-03-23 15:10:40
+================================================================================

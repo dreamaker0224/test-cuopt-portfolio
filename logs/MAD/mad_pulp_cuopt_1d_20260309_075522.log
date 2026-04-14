@@ -1,0 +1,192 @@
+════════════════════════════════════════════════════════════════
+  MAD Portfolio Optimization - PuLP + cuOpt (Docker)
+  Based on: https://github.com/NVIDIA/cuopt-examples
+════════════════════════════════════════════════════════════════
+
+Configuration:
+  Docker Image: nvidia/cuopt:latest-cuda13.0-py3.13
+  Container:    cuopt-pulp-mad
+  Window:       1d
+
+Preparing workspace...
+
+Starting Docker container with GPU support...
+
+cuopt-pulp-mad
+════════════════════════════════════════════════════════════════
+  Installing PuLP...
+════════════════════════════════════════════════════════════════
+
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+PuLP installed successfully!
+
+════════════════════════════════════════════════════════════════
+  Running MAD Optimization with PuLP + cuOpt
+════════════════════════════════════════════════════════════════
+
+/usr/local/lib/python3.13/dist-packages/cuopt/linear_programming/data_model/data_model.py:307: UserWarning: Casting variable_lower_bounds from int64 to float64
+  super().set_variable_lower_bounds(variable_lower_bounds)
+================================================================================
+  PuLP + cuOpt Integration
+  Based on: https://github.com/NVIDIA/cuopt-examples
+================================================================================
+
+================================================================================
+  Mean Absolute Deviation Portfolio Optimization - PuLP + cuOpt
+  Window: 1d (7 periods)
+  Using NVIDIA cuOpt GPU-accelerated solver
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+Data loaded: (5073, 473) (5073 periods × 473 stocks)
+Total periods available: 5073
+Window size: 7
+Number of optimization periods: 5067
+
+Starting optimization...
+
+Period 39: FAILED - Non-optimal status: Not Solved
+Period 40: FAILED - Non-optimal status: Not Solved
+Period 41: FAILED - Non-optimal status: Not Solved
+Period 42: FAILED - Non-optimal status: Not Solved
+Period 44: FAILED - Non-optimal status: Not Solved
+Period 110: 100 solved, avg=0.494s, ETA=2455.1s
+Period 148: FAILED - Non-optimal status: Not Solved
+Period 150: FAILED - Non-optimal status: Not Solved
+Period 179: FAILED - Non-optimal status: Not Solved
+Period 180: FAILED - Non-optimal status: Not Solved
+Period 181: FAILED - Non-optimal status: Not Solved
+Period 183: FAILED - Non-optimal status: Not Solved
+Period 216: 200 solved, avg=0.471s, ETA=2290.4s
+Period 316: 300 solved, avg=0.464s, ETA=2212.4s
+Period 348: FAILED - Non-optimal status: Not Solved
+Period 349: FAILED - Non-optimal status: Not Solved
+Period 418: 400 solved, avg=0.457s, ETA=2131.0s
+Period 518: 500 solved, avg=0.459s, ETA=2095.3s
+Period 613: FAILED - Non-optimal status: Not Solved
+Period 619: 600 solved, avg=0.460s, ETA=2053.8s
+Period 645: FAILED - Non-optimal status: Not Solved
+Period 696: FAILED - Non-optimal status: Not Solved
+Period 697: FAILED - Non-optimal status: Not Solved
+Period 698: FAILED - Non-optimal status: Not Solved
+Period 701: FAILED - Non-optimal status: Not Solved
+Period 724: 700 solved, avg=0.462s, ETA=2016.4s
+Period 824: 800 solved, avg=0.469s, ETA=1999.2s
+Period 845: FAILED - Non-optimal status: Not Solved
+Period 848: FAILED - Non-optimal status: Not Solved
+Period 849: FAILED - Non-optimal status: Not Solved
+Period 850: FAILED - Non-optimal status: Not Solved
+Period 859: FAILED - Non-optimal status: Not Solved
+Period 861: FAILED - Non-optimal status: Not Solved
+Period 862: FAILED - Non-optimal status: Not Solved
+Period 863: FAILED - Non-optimal status: Not Solved
+Period 864: FAILED - Non-optimal status: Not Solved
+Period 865: FAILED - Non-optimal status: Not Solved
+Period 897: FAILED - Non-optimal status: Not Solved
+Period 898: FAILED - Non-optimal status: Not Solved
+Period 902: FAILED - Non-optimal status: Not Solved
+Period 903: FAILED - Non-optimal status: Not Solved
+Period 922: FAILED - Non-optimal status: Not Solved
+Period 923: FAILED - Non-optimal status: Not Solved
+Period 924: FAILED - Non-optimal status: Not Solved
+Period 925: FAILED - Non-optimal status: Not Solved
+Period 926: FAILED - Non-optimal status: Not Solved
+Period 927: FAILED - Non-optimal status: Not Solved
+Period 928: FAILED - Non-optimal status: Not Solved
+Period 945: 900 solved, avg=0.480s, ETA=1999.1s
+Period 958: FAILED - Non-optimal status: Not Solved
+Period 960: FAILED - Non-optimal status: Not Solved
+Period 961: FAILED - Non-optimal status: Not Solved
+Period 963: FAILED - Non-optimal status: Not Solved
+Period 1049: 1000 solved, avg=0.475s, ETA=1931.6s
+Period 1086: FAILED - Non-optimal status: Not Solved
+Period 1094: FAILED - Non-optimal status: Not Solved
+Period 1151: 1100 solved, avg=0.474s, ETA=1878.4s
+Period 1251: 1200 solved, avg=0.470s, ETA=1815.6s
+Period 1257: FAILED - Non-optimal status: Not Solved
+Period 1258: FAILED - Non-optimal status: Not Solved
+Period 1259: FAILED - Non-optimal status: Not Solved
+Period 1260: FAILED - Non-optimal status: Not Solved
+Period 1261: FAILED - Non-optimal status: Not Solved
+Period 1263: FAILED - Non-optimal status: Not Solved
+Period 1264: FAILED - Non-optimal status: Not Solved
+Period 1270: FAILED - Non-optimal status: Not Solved
+Period 1271: FAILED - Non-optimal status: Not Solved
+Period 1360: 1300 solved, avg=0.472s, ETA=1779.6s
+Period 1460: 1400 solved, avg=0.473s, ETA=1734.4s
+Period 1560: 1500 solved, avg=0.469s, ETA=1673.5s
+Period 1660: 1600 solved, avg=0.467s, ETA=1618.8s
+Period 1753: FAILED - Non-optimal status: Not Solved
+Period 1758: FAILED - Non-optimal status: Not Solved
+Period 1762: 1700 solved, avg=0.469s, ETA=1579.2s
+Period 1794: FAILED - Non-optimal status: Not Solved
+Period 1795: FAILED - Non-optimal status: Not Solved
+Period 1796: FAILED - Non-optimal status: Not Solved
+Period 1798: FAILED - Non-optimal status: Not Solved
+Period 1801: FAILED - Non-optimal status: Not Solved
+Period 1813: FAILED - Non-optimal status: Not Solved
+Period 1814: FAILED - Non-optimal status: Not Solved
+Period 1815: FAILED - Non-optimal status: Not Solved
+Period 1816: FAILED - Non-optimal status: Not Solved
+Period 1871: 1800 solved, avg=0.469s, ETA=1532.7s
+Period 1892: FAILED - Non-optimal status: Not Solved
+Period 1893: FAILED - Non-optimal status: Not Solved
+Period 1973: 1900 solved, avg=0.469s, ETA=1484.4s
+Period 2073: 2000 solved, avg=0.468s, ETA=1436.1s
+Period 2173: 2100 solved, avg=0.467s, ETA=1384.3s
+Period 2229: FAILED - Non-optimal status: Not Solved
+Period 2274: 2200 solved, avg=0.465s, ETA=1334.2s
+Period 2333: FAILED - Non-optimal status: Not Solved
+Period 2334: FAILED - Non-optimal status: Not Solved
+Period 2338: FAILED - Non-optimal status: Not Solved
+Period 2339: FAILED - Non-optimal status: Not Solved
+Period 2346: FAILED - Non-optimal status: Not Solved
+Period 2348: FAILED - Non-optimal status: Not Solved
+Period 2350: FAILED - Non-optimal status: Not Solved
+Period 2352: FAILED - Non-optimal status: Not Solved
+Period 2353: FAILED - Non-optimal status: Not Solved
+Period 2355: FAILED - Non-optimal status: Not Solved
+Period 2384: 2300 solved, avg=0.466s, ETA=1289.6s
+Period 2457: FAILED - Non-optimal status: Not Solved
+Period 2460: FAILED - Non-optimal status: Not Solved
+Period 2462: FAILED - Non-optimal status: Not Solved
+Period 2487: 2400 solved, avg=0.466s, ETA=1243.2s
+Period 2587: 2500 solved, avg=0.465s, ETA=1193.9s
+Period 2687: 2600 solved, avg=0.464s, ETA=1144.1s
+Period 2787: 2700 solved, avg=0.464s, ETA=1097.8s
+Period 2887: 2800 solved, avg=0.464s, ETA=1051.2s
+Period 2987: 2900 solved, avg=0.463s, ETA=1003.0s
+Period 3001: FAILED - Non-optimal status: Not Solved
+Period 3002: FAILED - Non-optimal status: Not Solved
+Period 3003: FAILED - Non-optimal status: Not Solved
+Period 3005: FAILED - Non-optimal status: Not Solved
+Period 3006: FAILED - Non-optimal status: Not Solved
+Period 3007: FAILED - Non-optimal status: Not Solved
+Period 3010: FAILED - Non-optimal status: Not Solved
+Period 3011: FAILED - Non-optimal status: Not Solved
+Period 3012: FAILED - Non-optimal status: Not Solved
+Period 3014: FAILED - Non-optimal status: Not Solved
+Period 3015: FAILED - Non-optimal status: Not Solved
+Period 3016: FAILED - Non-optimal status: Not Solved
+Period 3036: FAILED - Non-optimal status: Not Solved
+Period 3037: FAILED - Non-optimal status: Not Solved
+Period 3038: FAILED - Non-optimal status: Not Solved
+Period 3039: FAILED - Non-optimal status: Not Solved
+Period 3040: FAILED - Non-optimal status: Not Solved
+Period 3041: FAILED - Non-optimal status: Not Solved
+Period 3042: FAILED - Non-optimal status: Not Solved
+Period 3043: FAILED - Non-optimal status: Not Solved
+Period 3050: FAILED - Non-optimal status: Not Solved
+Period 3051: FAILED - Non-optimal status: Not Solved
+Period 3052: FAILED - Non-optimal status: Not Solved
+Period 3053: FAILED - Non-optimal status: Not Solved
+Period 3054: FAILED - Non-optimal status: Not Solved
+Period 3055: FAILED - Non-optimal status: Not Solved
+Period 3060: FAILED - Non-optimal status: Not Solved
+Period 3087: FAILED - Non-optimal status: Not Solved
+Period 3115: 3000 solved, avg=0.466s, ETA=962.9s
+Period 3215: 3100 solved, avg=0.466s, ETA=916.1s
+Period 3315: 3200 solved, avg=0.464s, ETA=866.0s
+Period 3341: FAILED - Non-optimal status: Not Solved
+Period 3342: FAILED - Non-optimal status: Not Solved

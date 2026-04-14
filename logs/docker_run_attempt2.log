@@ -1,0 +1,82 @@
+════════════════════════════════════════════════════════════════
+  Running cuOpt Omega Optimization in Docker Container
+════════════════════════════════════════════════════════════════
+
+1. Checking prerequisites...
+✓ Docker available
+
+2. Preparing workspace...
+   Copying required files...
+✓ Files prepared
+
+3. Starting Docker container...
+   Image: nvidia/cuopt:latest-cuda12.9-py3.13
+   Container: cuopt-omega
+
+cuopt-omega
+cuopt-omega
+════════════════════════════════════════════════════════════════
+  Inside Docker Container - Running Omega Optimization
+════════════════════════════════════════════════════════════════
+
+1. Environment Check:
+   Python version:
+Python 3.10.12
+
+   cuOpt version:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'cuopt'
+cuOpt import failed
+
+   GPU info:
+NVIDIA GeForce RTX 5060 Ti, 16311 MiB
+NVIDIA GeForce RTX 5060 Ti, 16311 MiB
+
+2. Installing dependencies...
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+   Installing cuOpt...
+ERROR: Could not find a version that satisfies the requirement cuopt (from versions: none)
+ERROR: No matching distribution found for cuopt
+Failed to install cuopt via pip
+✓ Dependencies installed
+
+2b. Verifying cuOpt installation:
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'cuopt'
+   ⚠️  cuOpt still not available
+
+3. Running Omega Portfolio Optimization (1d window)...
+   This may take 30-60 minutes...
+
+Traceback (most recent call last):
+  File "/workspace/omega_cuopt_parameterized.py", line 9, in <module>
+    from cuopt.linear_programming.problem import Problem, INTEGER, CONTINUOUS, MAXIMIZE
+ModuleNotFoundError: No module named 'cuopt'
+
+════════════════════════════════════════════════════════════════
+✗ Optimization failed with exit code 1
+
+Last 30 lines of log:
+Traceback (most recent call last):
+  File "/workspace/omega_cuopt_parameterized.py", line 9, in <module>
+    from cuopt.linear_programming.problem import Problem, INTEGER, CONTINUOUS, MAXIMIZE
+ModuleNotFoundError: No module named 'cuopt'
+════════════════════════════════════════════════════════════════
+
+════════════════════════════════════════════════════════════════
+  Container Execution Completed
+════════════════════════════════════════════════════════════════
+
+✓ Container executed successfully
+
+Results location:
+  docker_workspace/results/
+
+⚠️  No result Excel file found
+
+Log file:
+-rw-r--r-- 1 root root 238 Mar  9 05:11 docker_workspace/results/1d_docker_execution.log
+
+════════════════════════════════════════════════════════════════

@@ -1,0 +1,2186 @@
+================================================================================
+cuOpt 30年日資料優化 - Subprocess 隔離模式
+================================================================================
+開始時間: 2026-03-17 08:55
+窗口數: 5
+總預估 periods: ~1774
+================================================================================
+
+================================================================================
+窗口: 60d (60 days)
+總 periods: 374
+輸出: results/cuopt/daily/omega_cuopt_60d.xlsx
+================================================================================
+
+開始時間: 2026-03-17 08:55
+GPU 0 起始記憶體: 2 MB
+
+✅ Period 1/374: Optimal, 14.374s, MV=1.00
+✅ Period 2/374: Optimal, 10.410s, MV=1.00
+✅ Period 3/374: Optimal, 16.718s, MV=1.00
+✅ Period 4/374: Optimal, 12.527s, MV=1.00
+✅ Period 5/374: Optimal, 10.978s, MV=1.00
+✅ Period 6/374: Optimal, 10.772s, MV=1.00
+✅ Period 7/374: Optimal, 10.795s, MV=1.00
+❌ Period 8/374: ParseError
+✅ Period 9/374: Optimal, 10.435s, MV=1.00
+✅ Period 10/374: Optimal, 10.452s, MV=1.00
+✅ Period 11/374: Optimal, 11.064s, MV=1.00
+✅ Period 12/374: Optimal, 11.130s, MV=1.00
+✅ Period 13/374: Optimal, 11.132s, MV=1.00
+✅ Period 14/374: Optimal, 11.109s, MV=1.00
+✅ Period 15/374: Optimal, 10.084s, MV=1.00
+❌ Period 16/374: ParseError
+✅ Period 17/374: Optimal, 10.440s, MV=1.00
+✅ Period 18/374: Optimal, 10.522s, MV=1.00
+✅ Period 19/374: Optimal, 11.196s, MV=1.00
+✅ Period 20/374: Optimal, 10.781s, MV=1.00
+✅ Period 21/374: Optimal, 10.761s, MV=1.00
+✅ Period 22/374: Optimal, 11.207s, MV=1.00
+✅ Period 23/374: Optimal, 10.365s, MV=1.00
+❌ Period 24/374: ParseError
+✅ Period 25/374: Optimal, 10.470s, MV=1.00
+✅ Period 26/374: Optimal, 11.001s, MV=1.00
+✅ Period 27/374: Optimal, 11.670s, MV=1.00
+✅ Period 28/374: FeasibleFound, 13.867s, MV=1.00
+✅ Period 29/374: Optimal, 12.781s, MV=1.00
+✅ Period 30/374: Optimal, 11.346s, MV=1.00
+✅ Period 31/374: Optimal, 10.517s, MV=1.00
+✅ Period 32/374: Optimal, 11.695s, MV=1.00
+✅ Period 33/374: FeasibleFound, 11.320s, MV=1.00
+✅ Period 34/374: FeasibleFound, 10.688s, MV=1.00
+✅ Period 35/374: FeasibleFound, 11.875s, MV=1.00
+✅ Period 36/374: Optimal, 14.329s, MV=1.00
+✅ Period 37/374: FeasibleFound, 11.706s, MV=1.00
+✅ Period 38/374: Optimal, 10.643s, MV=1.00
+✅ Period 39/374: Optimal, 12.798s, MV=1.00
+✅ Period 40/374: FeasibleFound, 10.798s, MV=1.00
+✅ Period 41/374: Optimal, 10.873s, MV=1.00
+✅ Period 42/374: FeasibleFound, 11.949s, MV=1.00
+✅ Period 43/374: Optimal, 13.671s, MV=1.00
+✅ Period 44/374: Optimal, 10.892s, MV=1.00
+✅ Period 45/374: Optimal, 13.562s, MV=1.00
+✅ Period 46/374: Optimal, 11.177s, MV=1.00
+✅ Period 47/374: Optimal, 11.315s, MV=1.00
+✅ Period 48/374: Optimal, 11.516s, MV=1.00
+✅ Period 49/374: Optimal, 11.516s, MV=1.00
+✅ Period 50/374: Optimal, 11.621s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 50/374 (13.4%)
+已用: 11.8 分鐘, 預估剩餘: 76.5 分鐘
+GPU 記憶體: 2 MB
+成功率: 94.0% (47/50)
+────────────────────────────────────────────────────────────
+
+✅ Period 51/374: Optimal, 11.848s, MV=1.00
+✅ Period 52/374: Optimal, 11.545s, MV=1.00
+✅ Period 53/374: Optimal, 11.808s, MV=1.00
+✅ Period 54/374: Optimal, 11.777s, MV=1.00
+✅ Period 55/374: Optimal, 11.406s, MV=1.00
+✅ Period 56/374: Optimal, 12.829s, MV=1.00
+✅ Period 57/374: Optimal, 11.862s, MV=1.00
+✅ Period 58/374: Optimal, 12.337s, MV=1.00
+✅ Period 59/374: Optimal, 11.800s, MV=1.00
+✅ Period 60/374: Optimal, 11.711s, MV=1.00
+✅ Period 61/374: Optimal, 12.246s, MV=1.00
+✅ Period 62/374: Optimal, 12.248s, MV=1.00
+✅ Period 63/374: Optimal, 11.910s, MV=1.00
+✅ Period 64/374: Optimal, 11.833s, MV=1.00
+✅ Period 65/374: Optimal, 12.370s, MV=1.00
+✅ Period 66/374: Optimal, 12.328s, MV=1.00
+✅ Period 67/374: Optimal, 11.897s, MV=1.00
+✅ Period 68/374: Optimal, 12.060s, MV=1.00
+✅ Period 69/374: Optimal, 11.966s, MV=1.00
+✅ Period 70/374: Optimal, 12.107s, MV=1.00
+✅ Period 71/374: Optimal, 12.108s, MV=1.00
+✅ Period 72/374: Optimal, 12.642s, MV=1.00
+✅ Period 73/374: Optimal, 12.540s, MV=1.00
+✅ Period 74/374: Optimal, 12.614s, MV=1.00
+✅ Period 75/374: Optimal, 12.593s, MV=1.00
+✅ Period 76/374: Optimal, 12.637s, MV=1.00
+✅ Period 77/374: Optimal, 12.571s, MV=1.00
+✅ Period 78/374: Optimal, 12.747s, MV=1.00
+✅ Period 79/374: Optimal, 12.727s, MV=1.00
+✅ Period 80/374: Optimal, 12.751s, MV=1.00
+✅ Period 81/374: Optimal, 12.243s, MV=1.00
+✅ Period 82/374: Optimal, 12.718s, MV=1.00
+✅ Period 83/374: Optimal, 12.611s, MV=1.00
+✅ Period 84/374: Optimal, 12.672s, MV=1.00
+✅ Period 85/374: Optimal, 12.665s, MV=1.00
+✅ Period 86/374: Optimal, 12.415s, MV=1.00
+✅ Period 87/374: Optimal, 12.202s, MV=1.00
+✅ Period 88/374: Optimal, 12.166s, MV=1.00
+✅ Period 89/374: Optimal, 12.378s, MV=1.00
+✅ Period 90/374: Optimal, 12.435s, MV=1.00
+✅ Period 91/374: Optimal, 12.591s, MV=1.00
+✅ Period 92/374: Optimal, 12.946s, MV=1.00
+✅ Period 93/374: Optimal, 12.778s, MV=1.00
+✅ Period 94/374: Optimal, 12.720s, MV=1.00
+✅ Period 95/374: Optimal, 12.898s, MV=1.00
+✅ Period 96/374: Optimal, 13.837s, MV=1.00
+✅ Period 97/374: Optimal, 12.967s, MV=1.00
+✅ Period 98/374: Optimal, 12.959s, MV=1.00
+✅ Period 99/374: FeasibleFound, 13.100s, MV=1.00
+✅ Period 100/374: FeasibleFound, 13.043s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 100/374 (26.7%)
+已用: 24.3 分鐘, 預估剩餘: 66.5 分鐘
+GPU 記憶體: 2 MB
+成功率: 97.0% (97/100)
+────────────────────────────────────────────────────────────
+
+✅ Period 101/374: Optimal, 13.148s, MV=1.00
+✅ Period 102/374: Optimal, 13.199s, MV=1.00
+✅ Period 103/374: Optimal, 13.053s, MV=1.00
+✅ Period 104/374: Optimal, 13.478s, MV=1.00
+✅ Period 105/374: Optimal, 12.933s, MV=1.00
+✅ Period 106/374: Optimal, 13.498s, MV=1.00
+✅ Period 107/374: Optimal, 18.927s, MV=1.00
+✅ Period 108/374: Optimal, 13.584s, MV=1.00
+✅ Period 109/374: Optimal, 13.358s, MV=1.00
+✅ Period 110/374: Optimal, 13.212s, MV=1.00
+✅ Period 111/374: Optimal, 13.083s, MV=1.00
+✅ Period 112/374: FeasibleFound, 13.891s, MV=1.00
+✅ Period 113/374: FeasibleFound, 13.391s, MV=1.00
+✅ Period 114/374: Optimal, 13.571s, MV=1.00
+✅ Period 115/374: Optimal, 16.005s, MV=1.00
+✅ Period 116/374: Optimal, 13.409s, MV=1.00
+✅ Period 117/374: Optimal, 13.611s, MV=1.00
+✅ Period 118/374: Optimal, 13.489s, MV=1.00
+✅ Period 119/374: Optimal, 13.428s, MV=1.00
+✅ Period 120/374: Optimal, 16.377s, MV=1.00
+✅ Period 121/374: Optimal, 13.505s, MV=1.00
+✅ Period 122/374: Optimal, 13.634s, MV=1.00
+✅ Period 123/374: Optimal, 13.765s, MV=1.00
+✅ Period 124/374: Optimal, 13.200s, MV=1.00
+✅ Period 125/374: Optimal, 13.965s, MV=1.00
+✅ Period 126/374: Optimal, 13.285s, MV=1.00
+✅ Period 127/374: Optimal, 13.312s, MV=1.00
+✅ Period 128/374: Optimal, 14.461s, MV=1.00
+✅ Period 129/374: Optimal, 13.872s, MV=1.00
+✅ Period 130/374: Optimal, 13.273s, MV=1.00
+✅ Period 131/374: Optimal, 13.996s, MV=1.00
+✅ Period 132/374: Optimal, 13.813s, MV=1.00
+✅ Period 133/374: Optimal, 13.847s, MV=1.00
+✅ Period 134/374: Optimal, 13.459s, MV=1.00
+✅ Period 135/374: Optimal, 13.612s, MV=1.00
+✅ Period 136/374: Optimal, 13.584s, MV=1.00
+✅ Period 137/374: Optimal, 13.654s, MV=1.00
+✅ Period 138/374: Optimal, 14.405s, MV=1.00
+✅ Period 139/374: Optimal, 14.755s, MV=1.00
+✅ Period 140/374: Optimal, 13.746s, MV=1.00
+✅ Period 141/374: Optimal, 15.037s, MV=1.00
+✅ Period 142/374: Optimal, 13.788s, MV=1.00
+✅ Period 143/374: Optimal, 14.516s, MV=1.00
+✅ Period 144/374: Optimal, 13.773s, MV=1.00
+✅ Period 145/374: Optimal, 14.556s, MV=1.00
+✅ Period 146/374: Optimal, 15.141s, MV=1.00
+✅ Period 147/374: Optimal, 14.053s, MV=1.00
+✅ Period 148/374: Optimal, 14.937s, MV=1.00
+✅ Period 149/374: Optimal, 14.145s, MV=1.00
+✅ Period 150/374: Optimal, 14.129s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 150/374 (40.1%)
+已用: 38.0 分鐘, 預估剩餘: 56.8 分鐘
+GPU 記憶體: 2 MB
+成功率: 98.0% (147/150)
+────────────────────────────────────────────────────────────
+
+✅ Period 151/374: Optimal, 14.087s, MV=1.00
+✅ Period 152/374: Optimal, 14.144s, MV=1.00
+✅ Period 153/374: Optimal, 14.120s, MV=1.00
+✅ Period 154/374: Optimal, 14.888s, MV=1.00
+✅ Period 155/374: Optimal, 14.878s, MV=1.00
+✅ Period 156/374: Optimal, 14.760s, MV=1.00
+✅ Period 157/374: Optimal, 13.985s, MV=1.00
+✅ Period 158/374: Optimal, 14.787s, MV=1.00
+✅ Period 159/374: Optimal, 14.688s, MV=1.00
+✅ Period 160/374: Optimal, 14.758s, MV=1.00
+✅ Period 161/374: Optimal, 14.376s, MV=1.00
+✅ Period 162/374: Optimal, 14.006s, MV=1.00
+✅ Period 163/374: Optimal, 14.660s, MV=1.00
+✅ Period 164/374: Optimal, 14.669s, MV=1.00
+✅ Period 165/374: Optimal, 14.050s, MV=1.00
+✅ Period 166/374: Optimal, 14.819s, MV=1.00
+✅ Period 167/374: Optimal, 14.676s, MV=1.00
+✅ Period 168/374: Optimal, 14.776s, MV=1.00
+✅ Period 169/374: Optimal, 14.761s, MV=1.00
+✅ Period 170/374: Optimal, 14.808s, MV=1.00
+✅ Period 171/374: Optimal, 14.154s, MV=1.00
+✅ Period 172/374: Optimal, 14.162s, MV=1.00
+✅ Period 173/374: Optimal, 15.124s, MV=1.00
+✅ Period 174/374: Optimal, 15.281s, MV=1.00
+✅ Period 175/374: Optimal, 15.244s, MV=1.00
+✅ Period 176/374: Optimal, 14.526s, MV=1.00
+✅ Period 177/374: Optimal, 14.508s, MV=1.00
+✅ Period 178/374: Optimal, 15.329s, MV=1.00
+✅ Period 179/374: Optimal, 15.648s, MV=1.00
+✅ Period 180/374: Optimal, 17.419s, MV=1.00
+✅ Period 181/374: Optimal, 17.355s, MV=1.00
+✅ Period 182/374: Optimal, 15.492s, MV=1.00
+✅ Period 183/374: Optimal, 18.101s, MV=1.00
+✅ Period 184/374: Optimal, 17.760s, MV=1.00
+✅ Period 185/374: Optimal, 15.712s, MV=1.00
+✅ Period 186/374: Optimal, 15.756s, MV=1.00
+✅ Period 187/374: Optimal, 15.701s, MV=1.00
+✅ Period 188/374: Optimal, 14.862s, MV=1.00
+✅ Period 189/374: Optimal, 14.856s, MV=1.00
+✅ Period 190/374: Optimal, 15.728s, MV=1.00
+✅ Period 191/374: Optimal, 15.604s, MV=1.00
+✅ Period 192/374: Optimal, 15.691s, MV=1.00
+✅ Period 193/374: Optimal, 14.825s, MV=1.00
+✅ Period 194/374: Optimal, 14.764s, MV=1.00
+✅ Period 195/374: Optimal, 16.080s, MV=1.00
+✅ Period 196/374: Optimal, 18.589s, MV=1.00
+✅ Period 197/374: Optimal, 17.394s, MV=1.00
+✅ Period 198/374: Optimal, 17.825s, MV=1.00
+✅ Period 199/374: Optimal, 17.326s, MV=1.00
+✅ Period 200/374: Optimal, 18.151s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 200/374 (53.5%)
+已用: 53.0 分鐘, 預估剩餘: 46.1 分鐘
+GPU 記憶體: 2 MB
+成功率: 98.5% (197/200)
+────────────────────────────────────────────────────────────
+
+✅ Period 201/374: Optimal, 18.201s, MV=1.00
+✅ Period 202/374: Optimal, 15.120s, MV=1.00
+✅ Period 203/374: FeasibleFound, 15.013s, MV=1.00
+✅ Period 204/374: FeasibleFound, 14.845s, MV=1.00
+✅ Period 205/374: Optimal, 14.412s, MV=1.00
+✅ Period 206/374: Optimal, 15.694s, MV=1.00
+✅ Period 207/374: Optimal, 18.341s, MV=1.00
+✅ Period 208/374: Optimal, 18.324s, MV=1.00
+✅ Period 209/374: Optimal, 15.670s, MV=1.00
+✅ Period 210/374: Optimal, 14.809s, MV=1.00
+✅ Period 211/374: Optimal, 15.205s, MV=1.00
+✅ Period 212/374: Optimal, 15.670s, MV=1.00
+✅ Period 213/374: Optimal, 14.781s, MV=1.00
+✅ Period 214/374: Optimal, 15.554s, MV=1.00
+✅ Period 215/374: Optimal, 19.452s, MV=1.00
+✅ Period 216/374: Optimal, 16.933s, MV=1.00
+✅ Period 217/374: Optimal, 17.214s, MV=1.00
+✅ Period 218/374: Optimal, 15.641s, MV=1.00
+✅ Period 219/374: Optimal, 15.637s, MV=1.00
+✅ Period 220/374: Optimal, 15.640s, MV=1.00
+✅ Period 221/374: Optimal, 15.662s, MV=1.00
+✅ Period 222/374: Optimal, 19.521s, MV=1.00
+✅ Period 223/374: Optimal, 15.680s, MV=1.00
+✅ Period 224/374: Optimal, 15.737s, MV=1.00
+✅ Period 225/374: Optimal, 15.835s, MV=1.00
+✅ Period 226/374: Optimal, 15.781s, MV=1.00
+✅ Period 227/374: Optimal, 14.920s, MV=1.00
+✅ Period 228/374: Optimal, 19.558s, MV=1.00
+✅ Period 229/374: Optimal, 15.838s, MV=1.00
+✅ Period 230/374: Optimal, 14.959s, MV=1.00
+✅ Period 231/374: Optimal, 15.769s, MV=1.00
+✅ Period 232/374: Optimal, 14.883s, MV=1.00
+✅ Period 233/374: Optimal, 15.819s, MV=1.00
+✅ Period 234/374: Optimal, 15.866s, MV=1.00
+✅ Period 235/374: Optimal, 15.016s, MV=1.00
+✅ Period 236/374: Optimal, 15.285s, MV=1.00
+✅ Period 237/374: Optimal, 19.070s, MV=1.00
+✅ Period 238/374: Optimal, 15.801s, MV=1.00
+✅ Period 239/374: Optimal, 15.873s, MV=1.00
+✅ Period 240/374: Optimal, 15.750s, MV=1.00
+✅ Period 241/374: Optimal, 15.104s, MV=1.00
+✅ Period 242/374: Optimal, 18.726s, MV=1.00
+✅ Period 243/374: Optimal, 18.668s, MV=1.00
+✅ Period 244/374: Optimal, 17.736s, MV=1.00
+✅ Period 245/374: Optimal, 18.236s, MV=1.00
+✅ Period 246/374: Optimal, 15.639s, MV=1.00
+✅ Period 247/374: Optimal, 15.175s, MV=1.00
+✅ Period 248/374: Optimal, 15.207s, MV=1.00
+✅ Period 249/374: Optimal, 15.147s, MV=1.00
+✅ Period 250/374: Optimal, 15.182s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 250/374 (66.8%)
+已用: 68.7 分鐘, 預估剩餘: 34.1 分鐘
+GPU 記憶體: 2 MB
+成功率: 98.8% (247/250)
+────────────────────────────────────────────────────────────
+
+✅ Period 251/374: Optimal, 15.215s, MV=1.00
+✅ Period 252/374: Optimal, 15.221s, MV=1.00
+✅ Period 253/374: Optimal, 15.269s, MV=1.00
+✅ Period 254/374: Optimal, 15.724s, MV=1.00
+✅ Period 255/374: Optimal, 15.218s, MV=1.00
+✅ Period 256/374: Optimal, 19.496s, MV=1.00
+✅ Period 257/374: Optimal, 15.699s, MV=1.00
+✅ Period 258/374: Optimal, 15.695s, MV=1.00
+✅ Period 259/374: Optimal, 14.851s, MV=1.00
+✅ Period 260/374: Optimal, 15.815s, MV=1.00
+✅ Period 261/374: Optimal, 15.807s, MV=1.00
+✅ Period 262/374: Optimal, 15.782s, MV=1.00
+✅ Period 263/374: Optimal, 15.754s, MV=1.00
+✅ Period 264/374: Optimal, 14.942s, MV=1.00
+✅ Period 265/374: Optimal, 14.966s, MV=1.00
+✅ Period 266/374: Optimal, 14.572s, MV=1.00
+✅ Period 267/374: Optimal, 14.871s, MV=1.00
+✅ Period 268/374: Optimal, 14.563s, MV=1.00
+✅ Period 269/374: Optimal, 14.548s, MV=1.00
+✅ Period 270/374: Optimal, 17.453s, MV=1.00
+✅ Period 271/374: Optimal, 17.856s, MV=1.00
+✅ Period 272/374: Optimal, 14.518s, MV=1.00
+✅ Period 273/374: Optimal, 17.827s, MV=1.00
+✅ Period 274/374: Optimal, 17.760s, MV=1.00
+✅ Period 275/374: Optimal, 17.816s, MV=1.00
+✅ Period 276/374: Optimal, 14.348s, MV=1.00
+✅ Period 277/374: Optimal, 16.656s, MV=1.00
+✅ Period 278/374: Optimal, 15.230s, MV=1.00
+✅ Period 279/374: Optimal, 16.707s, MV=1.00
+❌ Period 280/374: ParseError
+❌ Period 281/374: ParseError
+✅ Period 282/374: Optimal, 14.520s, MV=1.00
+✅ Period 283/374: FeasibleFound, 14.574s, MV=1.00
+✅ Period 284/374: Optimal, 14.537s, MV=1.00
+✅ Period 285/374: FeasibleFound, 14.401s, MV=1.00
+✅ Period 286/374: Optimal, 14.473s, MV=1.00
+✅ Period 287/374: Optimal, 15.228s, MV=1.00
+✅ Period 288/374: Optimal, 14.483s, MV=1.00
+✅ Period 289/374: Optimal, 14.045s, MV=1.00
+❌ Period 290/374: ParseError
+✅ Period 291/374: FeasibleFound, 14.867s, MV=1.00
+✅ Period 292/374: FeasibleFound, 18.092s, MV=1.00
+✅ Period 293/374: FeasibleFound, 17.786s, MV=1.00
+✅ Period 294/374: Optimal, 14.789s, MV=1.00
+✅ Period 295/374: FeasibleFound, 17.717s, MV=1.00
+✅ Period 296/374: Optimal, 17.676s, MV=1.00
+✅ Period 297/374: FeasibleFound, 17.883s, MV=1.00
+✅ Period 298/374: FeasibleFound, 18.177s, MV=1.00
+✅ Period 299/374: Optimal, 16.709s, MV=1.00
+✅ Period 300/374: Optimal, 14.402s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 300/374 (80.2%)
+已用: 84.0 分鐘, 預估剩餘: 20.7 分鐘
+GPU 記憶體: 2 MB
+成功率: 98.0% (294/300)
+────────────────────────────────────────────────────────────
+
+✅ Period 301/374: Optimal, 14.260s, MV=1.00
+✅ Period 302/374: FeasibleFound, 15.240s, MV=1.00
+✅ Period 303/374: FeasibleFound, 15.417s, MV=1.00
+✅ Period 304/374: FeasibleFound, 15.127s, MV=1.00
+✅ Period 305/374: FeasibleFound, 14.749s, MV=1.00
+✅ Period 306/374: FeasibleFound, 14.085s, MV=1.00
+✅ Period 307/374: FeasibleFound, 14.366s, MV=1.00
+✅ Period 308/374: FeasibleFound, 16.865s, MV=1.00
+✅ Period 309/374: FeasibleFound, 15.154s, MV=1.00
+✅ Period 310/374: FeasibleFound, 17.753s, MV=1.00
+✅ Period 311/374: Optimal, 14.291s, MV=1.00
+✅ Period 312/374: Optimal, 14.738s, MV=1.00
+✅ Period 313/374: FeasibleFound, 14.308s, MV=1.00
+✅ Period 314/374: Optimal, 14.543s, MV=1.00
+✅ Period 315/374: Optimal, 15.096s, MV=1.00
+✅ Period 316/374: FeasibleFound, 14.996s, MV=1.00
+✅ Period 317/374: FeasibleFound, 17.751s, MV=1.00
+✅ Period 318/374: Optimal, 15.096s, MV=1.00
+✅ Period 319/374: Optimal, 17.834s, MV=1.00
+✅ Period 320/374: FeasibleFound, 14.411s, MV=1.00
+✅ Period 321/374: FeasibleFound, 17.713s, MV=1.00
+✅ Period 322/374: FeasibleFound, 15.149s, MV=1.00
+✅ Period 323/374: FeasibleFound, 17.774s, MV=1.00
+✅ Period 324/374: FeasibleFound, 15.142s, MV=1.00
+✅ Period 325/374: FeasibleFound, 15.036s, MV=1.00
+✅ Period 326/374: FeasibleFound, 15.186s, MV=1.00
+✅ Period 327/374: FeasibleFound, 16.385s, MV=1.00
+✅ Period 328/374: FeasibleFound, 15.517s, MV=1.00
+✅ Period 329/374: Optimal, 15.185s, MV=1.00
+✅ Period 330/374: Optimal, 16.302s, MV=1.00
+✅ Period 331/374: Optimal, 14.056s, MV=1.00
+✅ Period 332/374: Optimal, 14.266s, MV=1.00
+✅ Period 333/374: Optimal, 13.698s, MV=1.00
+✅ Period 334/374: FeasibleFound, 16.324s, MV=1.00
+✅ Period 335/374: FeasibleFound, 14.763s, MV=1.00
+✅ Period 336/374: FeasibleFound, 17.758s, MV=1.00
+✅ Period 337/374: FeasibleFound, 17.473s, MV=1.00
+✅ Period 338/374: FeasibleFound, 17.997s, MV=1.00
+✅ Period 339/374: FeasibleFound, 17.896s, MV=1.00
+✅ Period 340/374: FeasibleFound, 17.914s, MV=1.00
+✅ Period 341/374: Optimal, 17.687s, MV=1.00
+✅ Period 342/374: FeasibleFound, 18.157s, MV=1.00
+✅ Period 343/374: FeasibleFound, 14.196s, MV=1.00
+✅ Period 344/374: FeasibleFound, 15.188s, MV=1.00
+✅ Period 345/374: Optimal, 14.126s, MV=1.00
+✅ Period 346/374: FeasibleFound, 16.205s, MV=1.00
+✅ Period 347/374: FeasibleFound, 14.927s, MV=1.00
+✅ Period 348/374: FeasibleFound, 17.862s, MV=1.00
+✅ Period 349/374: Optimal, 17.724s, MV=1.00
+✅ Period 350/374: FeasibleFound, 13.995s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 350/374 (93.6%)
+已用: 99.3 分鐘, 預估剩餘: 6.8 分鐘
+GPU 記憶體: 2 MB
+成功率: 98.3% (344/350)
+────────────────────────────────────────────────────────────
+
+✅ Period 351/374: FeasibleFound, 18.006s, MV=1.00
+✅ Period 352/374: FeasibleFound, 14.795s, MV=1.00
+✅ Period 353/374: FeasibleFound, 14.264s, MV=1.00
+✅ Period 354/374: Optimal, 13.919s, MV=1.00
+✅ Period 355/374: Optimal, 14.138s, MV=1.00
+✅ Period 356/374: FeasibleFound, 15.139s, MV=1.00
+✅ Period 357/374: Optimal, 13.800s, MV=1.00
+✅ Period 358/374: Optimal, 13.732s, MV=1.00
+❌ Period 359/374: ParseError
+✅ Period 360/374: FeasibleFound, 21.544s, MV=1.00
+✅ Period 361/374: Optimal, 14.199s, MV=1.00
+✅ Period 362/374: Optimal, 15.165s, MV=1.00
+✅ Period 363/374: FeasibleFound, 14.827s, MV=1.00
+✅ Period 364/374: FeasibleFound, 15.293s, MV=1.00
+✅ Period 365/374: FeasibleFound, 15.069s, MV=1.00
+✅ Period 366/374: FeasibleFound, 15.228s, MV=1.00
+✅ Period 367/374: FeasibleFound, 14.970s, MV=1.00
+✅ Period 368/374: Optimal, 13.850s, MV=1.00
+✅ Period 369/374: FeasibleFound, 14.661s, MV=1.00
+✅ Period 370/374: FeasibleFound, 15.121s, MV=1.00
+✅ Period 371/374: Optimal, 13.985s, MV=1.00
+✅ Period 372/374: Optimal, 15.691s, MV=1.00
+✅ Period 373/374: Optimal, 13.750s, MV=1.00
+✅ Period 374/374: Optimal, 18.347s, MV=1.00
+
+================================================================================
+窗口 60d 完成
+================================================================================
+結束時間: 2026-03-17 10:41
+總時間: 106.4 分鐘 (1.77 小時)
+平均時間: 17.06s/period
+
+結果統計:
+  FeasibleFound: 68 (18.2%)
+  Optimal: 299 (79.9%)
+  ParseError: 7 (1.9%)
+
+GPU 記憶體: 2 MB
+結果: results/cuopt/daily/omega_cuopt_60d.xlsx
+
+
+================================================================================
+窗口: 120d (120 days)
+總 periods: 371
+輸出: results/cuopt/daily/omega_cuopt_120d.xlsx
+================================================================================
+
+開始時間: 2026-03-17 10:41
+GPU 0 起始記憶體: 2 MB
+
+✅ Period 1/371: Optimal, 13.643s, MV=1.00
+✅ Period 2/371: Optimal, 11.737s, MV=1.00
+✅ Period 3/371: Optimal, 11.783s, MV=1.00
+✅ Period 4/371: Optimal, 12.216s, MV=1.00
+✅ Period 5/371: Optimal, 11.421s, MV=1.00
+✅ Period 6/371: Optimal, 11.913s, MV=1.00
+❌ Period 7/371: ParseError
+✅ Period 8/371: Optimal, 11.999s, MV=1.00
+✅ Period 9/371: Optimal, 11.575s, MV=1.00
+✅ Period 10/371: Optimal, 11.882s, MV=1.00
+✅ Period 11/371: Optimal, 11.014s, MV=1.00
+✅ Period 12/371: Optimal, 11.335s, MV=1.00
+✅ Period 13/371: Optimal, 11.131s, MV=1.00
+✅ Period 14/371: Optimal, 12.219s, MV=1.00
+✅ Period 15/371: Optimal, 11.125s, MV=1.00
+✅ Period 16/371: Optimal, 11.540s, MV=1.00
+✅ Period 17/371: Optimal, 11.867s, MV=1.00
+✅ Period 18/371: Optimal, 11.682s, MV=1.00
+✅ Period 19/371: Optimal, 11.710s, MV=1.00
+✅ Period 20/371: Optimal, 11.649s, MV=1.00
+✅ Period 21/371: Optimal, 11.609s, MV=1.00
+✅ Period 22/371: Optimal, 11.683s, MV=1.00
+✅ Period 23/371: Optimal, 12.690s, MV=1.00
+✅ Period 24/371: Optimal, 12.703s, MV=1.00
+✅ Period 25/371: Optimal, 11.757s, MV=1.00
+✅ Period 26/371: Optimal, 12.187s, MV=1.00
+✅ Period 27/371: Optimal, 11.717s, MV=1.00
+✅ Period 28/371: Optimal, 12.747s, MV=1.00
+✅ Period 29/371: Optimal, 12.737s, MV=1.00
+✅ Period 30/371: Optimal, 13.030s, MV=1.00
+✅ Period 31/371: Optimal, 13.001s, MV=1.00
+✅ Period 32/371: Optimal, 12.431s, MV=1.00
+✅ Period 33/371: FeasibleFound, 12.082s, MV=1.00
+✅ Period 34/371: Optimal, 13.367s, MV=1.00
+✅ Period 35/371: FeasibleFound, 13.150s, MV=1.00
+✅ Period 36/371: Optimal, 12.631s, MV=1.00
+✅ Period 37/371: Optimal, 12.210s, MV=1.00
+✅ Period 38/371: Optimal, 12.253s, MV=1.00
+✅ Period 39/371: Optimal, 12.499s, MV=1.00
+✅ Period 40/371: Optimal, 13.366s, MV=1.00
+✅ Period 41/371: FeasibleFound, 12.631s, MV=1.00
+✅ Period 42/371: FeasibleFound, 12.595s, MV=1.00
+✅ Period 43/371: Optimal, 13.253s, MV=1.00
+✅ Period 44/371: Optimal, 14.184s, MV=1.00
+✅ Period 45/371: Optimal, 15.454s, MV=1.00
+✅ Period 46/371: Optimal, 12.599s, MV=1.00
+✅ Period 47/371: Optimal, 12.929s, MV=1.00
+✅ Period 48/371: Optimal, 12.846s, MV=1.00
+✅ Period 49/371: Optimal, 13.059s, MV=1.00
+✅ Period 50/371: Optimal, 13.114s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 50/371 (13.5%)
+已用: 12.9 分鐘, 預估剩餘: 83.0 分鐘
+GPU 記憶體: 2 MB
+成功率: 98.0% (49/50)
+────────────────────────────────────────────────────────────
+
+✅ Period 51/371: Optimal, 13.811s, MV=1.00
+✅ Period 52/371: Optimal, 13.162s, MV=1.00
+✅ Period 53/371: Optimal, 13.848s, MV=1.00
+✅ Period 54/371: Optimal, 13.826s, MV=1.00
+✅ Period 55/371: Optimal, 13.265s, MV=1.00
+✅ Period 56/371: Optimal, 13.310s, MV=1.00
+✅ Period 57/371: Optimal, 13.441s, MV=1.00
+✅ Period 58/371: Optimal, 13.489s, MV=1.00
+✅ Period 59/371: Optimal, 19.675s, MV=1.00
+✅ Period 60/371: Optimal, 13.655s, MV=1.00
+✅ Period 61/371: Optimal, 14.504s, MV=1.00
+✅ Period 62/371: Optimal, 13.640s, MV=1.00
+✅ Period 63/371: Optimal, 13.758s, MV=1.00
+✅ Period 64/371: Optimal, 14.524s, MV=1.00
+✅ Period 65/371: Optimal, 13.777s, MV=1.00
+✅ Period 66/371: Optimal, 13.798s, MV=1.00
+✅ Period 67/371: Optimal, 14.614s, MV=1.00
+✅ Period 68/371: Optimal, 13.844s, MV=1.00
+✅ Period 69/371: Optimal, 13.878s, MV=1.00
+✅ Period 70/371: Optimal, 13.735s, MV=1.00
+✅ Period 71/371: Optimal, 13.756s, MV=1.00
+✅ Period 72/371: Optimal, 14.796s, MV=1.00
+✅ Period 73/371: Optimal, 14.000s, MV=1.00
+✅ Period 74/371: Optimal, 14.136s, MV=1.00
+✅ Period 75/371: Optimal, 17.311s, MV=1.00
+✅ Period 76/371: Optimal, 22.911s, MV=1.00
+✅ Period 77/371: Optimal, 16.333s, MV=1.00
+✅ Period 78/371: Optimal, 16.409s, MV=1.00
+✅ Period 79/371: Optimal, 28.296s, MV=1.00
+✅ Period 80/371: Optimal, 16.351s, MV=1.00
+✅ Period 81/371: Optimal, 17.051s, MV=1.00
+✅ Period 82/371: Optimal, 14.882s, MV=1.00
+✅ Period 83/371: Optimal, 15.353s, MV=1.00
+✅ Period 84/371: Optimal, 15.552s, MV=1.00
+✅ Period 85/371: Optimal, 14.769s, MV=1.00
+✅ Period 86/371: Optimal, 16.684s, MV=1.00
+✅ Period 87/371: Optimal, 16.356s, MV=1.00
+✅ Period 88/371: Optimal, 16.638s, MV=1.00
+✅ Period 89/371: Optimal, 15.198s, MV=1.00
+✅ Period 90/371: Optimal, 16.943s, MV=1.00
+✅ Period 91/371: Optimal, 16.697s, MV=1.00
+✅ Period 92/371: Optimal, 16.518s, MV=1.00
+✅ Period 93/371: Optimal, 17.468s, MV=1.00
+✅ Period 94/371: Optimal, 17.816s, MV=1.00
+✅ Period 95/371: Optimal, 18.065s, MV=1.00
+❌ Period 96/371: ParseError
+✅ Period 97/371: Optimal, 17.953s, MV=1.00
+✅ Period 98/371: Optimal, 18.158s, MV=1.00
+✅ Period 99/371: FeasibleFound, 18.076s, MV=1.00
+✅ Period 100/371: Optimal, 17.446s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 100/371 (27.0%)
+已用: 28.7 分鐘, 預估剩餘: 77.8 分鐘
+GPU 記憶體: 2 MB
+成功率: 98.0% (98/100)
+────────────────────────────────────────────────────────────
+
+✅ Period 101/371: Optimal, 17.370s, MV=1.00
+✅ Period 102/371: Optimal, 16.712s, MV=1.00
+✅ Period 103/371: Optimal, 15.708s, MV=1.00
+✅ Period 104/371: Optimal, 16.243s, MV=1.00
+✅ Period 105/371: Optimal, 15.377s, MV=1.00
+✅ Period 106/371: Optimal, 16.064s, MV=1.00
+✅ Period 107/371: Optimal, 15.964s, MV=1.00
+✅ Period 108/371: Optimal, 17.850s, MV=1.00
+✅ Period 109/371: Optimal, 17.963s, MV=1.00
+✅ Period 110/371: FeasibleFound, 18.219s, MV=1.00
+✅ Period 111/371: Optimal, 17.959s, MV=1.00
+✅ Period 112/371: Optimal, 18.062s, MV=1.00
+✅ Period 113/371: Optimal, 18.270s, MV=1.00
+✅ Period 114/371: Optimal, 17.806s, MV=1.00
+✅ Period 115/371: Optimal, 16.432s, MV=1.00
+✅ Period 116/371: Optimal, 19.016s, MV=1.00
+✅ Period 117/371: Optimal, 19.706s, MV=1.00
+✅ Period 118/371: Optimal, 17.601s, MV=1.00
+✅ Period 119/371: Optimal, 18.262s, MV=1.00
+✅ Period 120/371: Optimal, 17.166s, MV=1.00
+✅ Period 121/371: Optimal, 17.413s, MV=1.00
+✅ Period 122/371: Optimal, 17.284s, MV=1.00
+✅ Period 123/371: Optimal, 19.267s, MV=1.00
+✅ Period 124/371: Optimal, 16.853s, MV=1.00
+✅ Period 125/371: Optimal, 18.436s, MV=1.00
+✅ Period 126/371: Optimal, 17.254s, MV=1.00
+✅ Period 127/371: Optimal, 18.657s, MV=1.00
+✅ Period 128/371: Optimal, 18.567s, MV=1.00
+✅ Period 129/371: Optimal, 20.291s, MV=1.00
+✅ Period 130/371: Optimal, 21.662s, MV=1.00
+✅ Period 131/371: Optimal, 20.067s, MV=1.00
+✅ Period 132/371: Optimal, 19.232s, MV=1.00
+✅ Period 133/371: Optimal, 19.390s, MV=1.00
+✅ Period 134/371: Optimal, 19.053s, MV=1.00
+✅ Period 135/371: Optimal, 17.483s, MV=1.00
+✅ Period 136/371: Optimal, 18.603s, MV=1.00
+✅ Period 137/371: Optimal, 19.675s, MV=1.00
+✅ Period 138/371: Optimal, 18.453s, MV=1.00
+✅ Period 139/371: Optimal, 18.021s, MV=1.00
+✅ Period 140/371: TimeLimit, 18.050s, MV=nan
+❌ Period 141/371: NoTermination
+❌ Period 142/371: NoTermination
+❌ Period 143/371: NoTermination
+❌ Period 144/371: NoTermination
+❌ Period 145/371: NoTermination
+❌ Period 146/371: NoTermination
+❌ Period 147/371: NoTermination
+❌ Period 148/371: NoTermination
+❌ Period 149/371: NoTermination
+❌ Period 150/371: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 150/371 (40.4%)
+已用: 43.7 分鐘, 預估剩餘: 64.4 分鐘
+GPU 記憶體: 2 MB
+成功率: 92.0% (138/150)
+────────────────────────────────────────────────────────────
+
+❌ Period 151/371: NoTermination
+❌ Period 152/371: NoTermination
+❌ Period 153/371: NoTermination
+❌ Period 154/371: NoTermination
+❌ Period 155/371: NoTermination
+❌ Period 156/371: NoTermination
+❌ Period 157/371: NoTermination
+❌ Period 158/371: NoTermination
+❌ Period 159/371: NoTermination
+❌ Period 160/371: NoTermination
+❌ Period 161/371: NoTermination
+❌ Period 162/371: NoTermination
+❌ Period 163/371: NoTermination
+❌ Period 164/371: NoTermination
+❌ Period 165/371: NoTermination
+❌ Period 166/371: NoTermination
+❌ Period 167/371: NoTermination
+❌ Period 168/371: NoTermination
+❌ Period 169/371: NoTermination
+❌ Period 170/371: NoTermination
+❌ Period 171/371: NoTermination
+❌ Period 172/371: NoTermination
+❌ Period 173/371: NoTermination
+❌ Period 174/371: NoTermination
+❌ Period 175/371: NoTermination
+❌ Period 176/371: NoTermination
+❌ Period 177/371: NoTermination
+❌ Period 178/371: NoTermination
+❌ Period 179/371: NoTermination
+❌ Period 180/371: NoTermination
+❌ Period 181/371: NoTermination
+❌ Period 182/371: NoTermination
+❌ Period 183/371: NoTermination
+❌ Period 184/371: NoTermination
+❌ Period 185/371: NoTermination
+❌ Period 186/371: NoTermination
+❌ Period 187/371: NoTermination
+❌ Period 188/371: NoTermination
+❌ Period 189/371: NoTermination
+❌ Period 190/371: NoTermination
+❌ Period 191/371: NoTermination
+❌ Period 192/371: NoTermination
+❌ Period 193/371: NoTermination
+❌ Period 194/371: NoTermination
+❌ Period 195/371: NoTermination
+❌ Period 196/371: NoTermination
+❌ Period 197/371: NoTermination
+❌ Period 198/371: NoTermination
+❌ Period 199/371: NoTermination
+❌ Period 200/371: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 200/371 (53.9%)
+已用: 47.8 分鐘, 預估剩餘: 40.9 分鐘
+GPU 記憶體: 2 MB
+成功率: 69.0% (138/200)
+────────────────────────────────────────────────────────────
+
+❌ Period 201/371: NoTermination
+❌ Period 202/371: NoTermination
+❌ Period 203/371: NoTermination
+❌ Period 204/371: NoTermination
+❌ Period 205/371: NoTermination
+❌ Period 206/371: NoTermination
+❌ Period 207/371: NoTermination
+❌ Period 208/371: NoTermination
+❌ Period 209/371: NoTermination
+❌ Period 210/371: NoTermination
+❌ Period 211/371: NoTermination
+❌ Period 212/371: NoTermination
+❌ Period 213/371: NoTermination
+❌ Period 214/371: NoTermination
+❌ Period 215/371: NoTermination
+❌ Period 216/371: NoTermination
+❌ Period 217/371: NoTermination
+❌ Period 218/371: NoTermination
+❌ Period 219/371: NoTermination
+❌ Period 220/371: NoTermination
+❌ Period 221/371: NoTermination
+❌ Period 222/371: NoTermination
+❌ Period 223/371: NoTermination
+❌ Period 224/371: NoTermination
+❌ Period 225/371: NoTermination
+❌ Period 226/371: NoTermination
+❌ Period 227/371: NoTermination
+❌ Period 228/371: NoTermination
+❌ Period 229/371: NoTermination
+❌ Period 230/371: NoTermination
+❌ Period 231/371: NoTermination
+❌ Period 232/371: NoTermination
+❌ Period 233/371: NoTermination
+❌ Period 234/371: NoTermination
+❌ Period 235/371: NoTermination
+❌ Period 236/371: NoTermination
+❌ Period 237/371: NoTermination
+❌ Period 238/371: NoTermination
+❌ Period 239/371: NoTermination
+❌ Period 240/371: NoTermination
+❌ Period 241/371: NoTermination
+❌ Period 242/371: NoTermination
+❌ Period 243/371: NoTermination
+❌ Period 244/371: NoTermination
+❌ Period 245/371: NoTermination
+❌ Period 246/371: NoTermination
+❌ Period 247/371: NoTermination
+❌ Period 248/371: NoTermination
+❌ Period 249/371: NoTermination
+❌ Period 250/371: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 250/371 (67.4%)
+已用: 52.0 分鐘, 預估剩餘: 25.2 分鐘
+GPU 記憶體: 2 MB
+成功率: 55.2% (138/250)
+────────────────────────────────────────────────────────────
+
+❌ Period 251/371: NoTermination
+❌ Period 252/371: NoTermination
+❌ Period 253/371: NoTermination
+❌ Period 254/371: NoTermination
+❌ Period 255/371: NoTermination
+❌ Period 256/371: NoTermination
+❌ Period 257/371: NoTermination
+❌ Period 258/371: NoTermination
+❌ Period 259/371: NoTermination
+❌ Period 260/371: NoTermination
+❌ Period 261/371: NoTermination
+❌ Period 262/371: NoTermination
+❌ Period 263/371: NoTermination
+❌ Period 264/371: NoTermination
+❌ Period 265/371: NoTermination
+❌ Period 266/371: NoTermination
+❌ Period 267/371: NoTermination
+❌ Period 268/371: NoTermination
+❌ Period 269/371: NoTermination
+❌ Period 270/371: NoTermination
+❌ Period 271/371: NoTermination
+❌ Period 272/371: NoTermination
+❌ Period 273/371: NoTermination
+❌ Period 274/371: NoTermination
+❌ Period 275/371: NoTermination
+❌ Period 276/371: NoTermination
+❌ Period 277/371: NoTermination
+❌ Period 278/371: NoTermination
+❌ Period 279/371: NoTermination
+❌ Period 280/371: NoTermination
+❌ Period 281/371: NoTermination
+❌ Period 282/371: NoTermination
+❌ Period 283/371: NoTermination
+❌ Period 284/371: NoTermination
+❌ Period 285/371: NoTermination
+❌ Period 286/371: NoTermination
+❌ Period 287/371: NoTermination
+❌ Period 288/371: NoTermination
+❌ Period 289/371: NoTermination
+❌ Period 290/371: NoTermination
+❌ Period 291/371: NoTermination
+❌ Period 292/371: NoTermination
+❌ Period 293/371: NoTermination
+❌ Period 294/371: NoTermination
+❌ Period 295/371: NoTermination
+❌ Period 296/371: NoTermination
+❌ Period 297/371: NoTermination
+❌ Period 298/371: NoTermination
+❌ Period 299/371: NoTermination
+❌ Period 300/371: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 300/371 (80.9%)
+已用: 55.9 分鐘, 預估剩餘: 13.2 分鐘
+GPU 記憶體: 2 MB
+成功率: 46.0% (138/300)
+────────────────────────────────────────────────────────────
+
+❌ Period 301/371: NoTermination
+❌ Period 302/371: NoTermination
+❌ Period 303/371: NoTermination
+❌ Period 304/371: NoTermination
+❌ Period 305/371: NoTermination
+❌ Period 306/371: NoTermination
+❌ Period 307/371: NoTermination
+❌ Period 308/371: NoTermination
+❌ Period 309/371: NoTermination
+❌ Period 310/371: NoTermination
+❌ Period 311/371: NoTermination
+❌ Period 312/371: NoTermination
+❌ Period 313/371: NoTermination
+❌ Period 314/371: NoTermination
+❌ Period 315/371: NoTermination
+❌ Period 316/371: NoTermination
+❌ Period 317/371: NoTermination
+❌ Period 318/371: NoTermination
+❌ Period 319/371: NoTermination
+❌ Period 320/371: NoTermination
+❌ Period 321/371: NoTermination
+❌ Period 322/371: NoTermination
+❌ Period 323/371: NoTermination
+❌ Period 324/371: NoTermination
+❌ Period 325/371: NoTermination
+❌ Period 326/371: NoTermination
+❌ Period 327/371: NoTermination
+❌ Period 328/371: NoTermination
+❌ Period 329/371: NoTermination
+❌ Period 330/371: NoTermination
+❌ Period 331/371: NoTermination
+❌ Period 332/371: NoTermination
+❌ Period 333/371: NoTermination
+❌ Period 334/371: NoTermination
+❌ Period 335/371: NoTermination
+❌ Period 336/371: NoTermination
+❌ Period 337/371: NoTermination
+❌ Period 338/371: NoTermination
+❌ Period 339/371: NoTermination
+❌ Period 340/371: NoTermination
+❌ Period 341/371: NoTermination
+❌ Period 342/371: NoTermination
+❌ Period 343/371: NoTermination
+❌ Period 344/371: NoTermination
+❌ Period 345/371: NoTermination
+❌ Period 346/371: NoTermination
+❌ Period 347/371: NoTermination
+❌ Period 348/371: NoTermination
+❌ Period 349/371: NoTermination
+❌ Period 350/371: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 350/371 (94.3%)
+已用: 59.4 分鐘, 預估剩餘: 3.6 分鐘
+GPU 記憶體: 2 MB
+成功率: 39.4% (138/350)
+────────────────────────────────────────────────────────────
+
+❌ Period 351/371: NoTermination
+❌ Period 352/371: NoTermination
+❌ Period 353/371: NoTermination
+❌ Period 354/371: NoTermination
+❌ Period 355/371: NoTermination
+❌ Period 356/371: NoTermination
+❌ Period 357/371: NoTermination
+❌ Period 358/371: NoTermination
+❌ Period 359/371: NoTermination
+❌ Period 360/371: NoTermination
+❌ Period 361/371: NoTermination
+❌ Period 362/371: NoTermination
+❌ Period 363/371: NoTermination
+❌ Period 364/371: NoTermination
+❌ Period 365/371: NoTermination
+❌ Period 366/371: NoTermination
+❌ Period 367/371: NoTermination
+❌ Period 368/371: NoTermination
+❌ Period 369/371: NoTermination
+❌ Period 370/371: NoTermination
+❌ Period 371/371: NoTermination
+
+================================================================================
+窗口 120d 完成
+================================================================================
+結束時間: 2026-03-17 11:42
+總時間: 60.9 分鐘 (1.02 小時)
+平均時間: 9.85s/period
+
+結果統計:
+  FeasibleFound: 6 (1.6%)
+  NoTermination: 231 (62.3%)
+  Optimal: 131 (35.3%)
+  ParseError: 2 (0.5%)
+  TimeLimit: 1 (0.3%)
+
+GPU 記憶體: 2 MB
+結果: results/cuopt/daily/omega_cuopt_120d.xlsx
+
+
+================================================================================
+窗口: 240d (240 days)
+總 periods: 365
+輸出: results/cuopt/daily/omega_cuopt_240d.xlsx
+================================================================================
+
+開始時間: 2026-03-17 11:42
+GPU 0 起始記憶體: 2 MB
+
+✅ Period 1/365: Optimal, 14.985s, MV=1.00
+✅ Period 2/365: Optimal, 13.773s, MV=1.00
+✅ Period 3/365: Optimal, 13.978s, MV=1.00
+✅ Period 4/365: Optimal, 14.436s, MV=1.00
+✅ Period 5/365: Optimal, 14.452s, MV=1.00
+✅ Period 6/365: Optimal, 14.515s, MV=1.00
+✅ Period 7/365: Optimal, 14.699s, MV=1.00
+✅ Period 8/365: Optimal, 14.524s, MV=1.00
+✅ Period 9/365: Optimal, 16.092s, MV=1.00
+✅ Period 10/365: Optimal, 14.045s, MV=1.00
+✅ Period 11/365: Optimal, 13.395s, MV=1.00
+✅ Period 12/365: Optimal, 13.601s, MV=1.00
+✅ Period 13/365: Optimal, 14.985s, MV=1.00
+✅ Period 14/365: Optimal, 16.109s, MV=1.00
+✅ Period 15/365: Optimal, 15.050s, MV=1.00
+✅ Period 16/365: Optimal, 13.510s, MV=1.00
+✅ Period 17/365: Optimal, 15.150s, MV=1.00
+✅ Period 18/365: Optimal, 13.845s, MV=1.00
+✅ Period 19/365: Optimal, 15.809s, MV=1.00
+✅ Period 20/365: Optimal, 20.079s, MV=1.00
+✅ Period 21/365: Optimal, 14.334s, MV=1.00
+✅ Period 22/365: Optimal, 14.393s, MV=1.00
+✅ Period 23/365: Optimal, 15.569s, MV=1.00
+✅ Period 24/365: Optimal, 15.711s, MV=1.00
+✅ Period 25/365: Optimal, 15.523s, MV=1.00
+✅ Period 26/365: Optimal, 16.230s, MV=1.00
+✅ Period 27/365: Optimal, 15.209s, MV=1.00
+✅ Period 28/365: Optimal, 16.123s, MV=1.00
+✅ Period 29/365: Optimal, 16.441s, MV=1.00
+✅ Period 30/365: Optimal, 15.521s, MV=1.00
+✅ Period 31/365: Optimal, 14.421s, MV=1.00
+✅ Period 32/365: Optimal, 15.831s, MV=1.00
+✅ Period 33/365: FeasibleFound, 14.424s, MV=1.00
+✅ Period 34/365: FeasibleFound, 15.775s, MV=1.00
+✅ Period 35/365: FeasibleFound, 14.750s, MV=1.00
+✅ Period 36/365: FeasibleFound, 16.574s, MV=1.00
+✅ Period 37/365: Optimal, 14.506s, MV=1.00
+✅ Period 38/365: Optimal, 17.637s, MV=1.00
+✅ Period 39/365: Optimal, 17.519s, MV=1.00
+✅ Period 40/365: Optimal, 15.632s, MV=1.00
+✅ Period 41/365: Optimal, 15.980s, MV=1.00
+✅ Period 42/365: Optimal, 15.178s, MV=1.00
+✅ Period 43/365: Optimal, 15.136s, MV=1.00
+✅ Period 44/365: Optimal, 15.772s, MV=1.00
+✅ Period 45/365: Optimal, 15.697s, MV=1.00
+✅ Period 46/365: Optimal, 15.402s, MV=1.00
+✅ Period 47/365: Optimal, 16.057s, MV=1.00
+✅ Period 48/365: Optimal, 15.842s, MV=1.00
+✅ Period 49/365: Optimal, 16.060s, MV=1.00
+✅ Period 50/365: Optimal, 16.084s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 50/365 (13.7%)
+已用: 16.4 分鐘, 預估剩餘: 103.1 分鐘
+GPU 記憶體: 2 MB
+成功率: 100.0% (50/50)
+────────────────────────────────────────────────────────────
+
+✅ Period 51/365: Optimal, 16.421s, MV=1.00
+✅ Period 52/365: Optimal, 16.670s, MV=1.00
+✅ Period 53/365: Optimal, 27.466s, MV=1.00
+✅ Period 54/365: Optimal, 18.096s, MV=1.00
+✅ Period 55/365: Optimal, 22.759s, MV=1.00
+✅ Period 56/365: Optimal, 20.258s, MV=1.00
+✅ Period 57/365: Optimal, 20.169s, MV=1.00
+✅ Period 58/365: Optimal, 30.788s, MV=1.00
+✅ Period 59/365: Optimal, 17.613s, MV=1.00
+✅ Period 60/365: Optimal, 17.926s, MV=1.00
+✅ Period 61/365: Optimal, 17.314s, MV=1.00
+✅ Period 62/365: Optimal, 17.750s, MV=1.00
+✅ Period 63/365: Optimal, 17.923s, MV=1.00
+✅ Period 64/365: Optimal, 17.526s, MV=1.00
+✅ Period 65/365: Optimal, 17.665s, MV=1.00
+✅ Period 66/365: Optimal, 17.743s, MV=1.00
+✅ Period 67/365: Optimal, 17.875s, MV=1.00
+✅ Period 68/365: Optimal, 17.966s, MV=1.00
+✅ Period 69/365: Optimal, 21.765s, MV=1.00
+✅ Period 70/365: Optimal, 22.926s, MV=1.00
+✅ Period 71/365: Optimal, 21.922s, MV=1.00
+✅ Period 72/365: Optimal, 23.032s, MV=1.00
+✅ Period 73/365: Optimal, 23.181s, MV=1.00
+✅ Period 74/365: Optimal, 23.052s, MV=1.00
+✅ Period 75/365: Optimal, 23.192s, MV=1.00
+✅ Period 76/365: Optimal, 22.962s, MV=1.00
+✅ Period 77/365: Optimal, 22.310s, MV=1.00
+✅ Period 78/365: Optimal, 22.572s, MV=1.00
+✅ Period 79/365: Optimal, 22.222s, MV=1.00
+✅ Period 80/365: Optimal, 22.744s, MV=1.00
+✅ Period 81/365: Optimal, 31.748s, MV=1.00
+✅ Period 82/365: Optimal, 31.803s, MV=1.00
+✅ Period 83/365: Optimal, 18.914s, MV=1.00
+✅ Period 84/365: Optimal, 22.662s, MV=1.00
+✅ Period 85/365: Optimal, 22.038s, MV=1.00
+✅ Period 86/365: Optimal, 21.533s, MV=1.00
+✅ Period 87/365: Optimal, 22.750s, MV=1.00
+✅ Period 88/365: Optimal, 22.915s, MV=1.00
+✅ Period 89/365: Optimal, 24.161s, MV=1.00
+✅ Period 90/365: Optimal, 23.170s, MV=1.00
+✅ Period 91/365: Optimal, 24.326s, MV=1.00
+✅ Period 92/365: Optimal, 24.258s, MV=1.00
+✅ Period 93/365: Optimal, 24.273s, MV=1.00
+✅ Period 94/365: Optimal, 24.667s, MV=1.00
+✅ Period 95/365: Optimal, 25.307s, MV=1.00
+✅ Period 96/365: Optimal, 24.113s, MV=1.00
+❌ Period 97/365: ParseError
+✅ Period 98/365: Optimal, 24.035s, MV=1.00
+✅ Period 99/365: Optimal, 20.681s, MV=1.00
+✅ Period 100/365: Optimal, 22.544s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 100/365 (27.4%)
+已用: 38.3 分鐘, 預估剩餘: 101.5 分鐘
+GPU 記憶體: 2 MB
+成功率: 99.0% (99/100)
+────────────────────────────────────────────────────────────
+
+✅ Period 101/365: Optimal, 21.360s, MV=1.00
+✅ Period 102/365: Optimal, 22.312s, MV=1.00
+✅ Period 103/365: Optimal, 22.056s, MV=1.00
+✅ Period 104/365: Optimal, 21.972s, MV=1.00
+✅ Period 105/365: Optimal, 24.635s, MV=1.00
+✅ Period 106/365: Optimal, 24.993s, MV=1.00
+✅ Period 107/365: Optimal, 24.933s, MV=1.00
+✅ Period 108/365: Optimal, 25.107s, MV=1.00
+✅ Period 109/365: Optimal, 24.436s, MV=1.00
+✅ Period 110/365: Optimal, 26.799s, MV=1.00
+✅ Period 111/365: Optimal, 23.159s, MV=1.00
+✅ Period 112/365: Optimal, 22.384s, MV=1.00
+✅ Period 113/365: Optimal, 22.509s, MV=1.00
+✅ Period 114/365: Optimal, 26.583s, MV=1.00
+✅ Period 115/365: Optimal, 26.809s, MV=1.00
+✅ Period 116/365: Optimal, 23.670s, MV=1.00
+✅ Period 117/365: Optimal, 23.681s, MV=1.00
+✅ Period 118/365: Optimal, 24.579s, MV=1.00
+✅ Period 119/365: Optimal, 24.186s, MV=1.00
+✅ Period 120/365: Optimal, 27.989s, MV=1.00
+✅ Period 121/365: Optimal, 27.599s, MV=1.00
+✅ Period 122/365: Optimal, 27.935s, MV=1.00
+✅ Period 123/365: Optimal, 27.413s, MV=1.00
+✅ Period 124/365: Optimal, 25.346s, MV=1.00
+✅ Period 125/365: Optimal, 25.439s, MV=1.00
+✅ Period 126/365: Optimal, 27.044s, MV=1.00
+✅ Period 127/365: Optimal, 26.215s, MV=1.00
+✅ Period 128/365: Optimal, 25.485s, MV=1.00
+✅ Period 129/365: Optimal, 28.611s, MV=1.00
+✅ Period 130/365: Optimal, 24.163s, MV=1.00
+✅ Period 131/365: Optimal, 24.199s, MV=1.00
+✅ Period 132/365: Optimal, 26.432s, MV=1.00
+✅ Period 133/365: Optimal, 25.695s, MV=1.00
+✅ Period 134/365: Optimal, 26.745s, MV=1.00
+✅ Period 135/365: TimeLimit, 23.839s, MV=nan
+❌ Period 136/365: NoTermination
+❌ Period 137/365: NoTermination
+❌ Period 138/365: NoTermination
+❌ Period 139/365: NoTermination
+❌ Period 140/365: NoTermination
+❌ Period 141/365: NoTermination
+❌ Period 142/365: NoTermination
+❌ Period 143/365: NoTermination
+❌ Period 144/365: NoTermination
+❌ Period 145/365: NoTermination
+❌ Period 146/365: NoTermination
+❌ Period 147/365: NoTermination
+❌ Period 148/365: NoTermination
+❌ Period 149/365: NoTermination
+❌ Period 150/365: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 150/365 (41.1%)
+已用: 57.4 分鐘, 預估剩餘: 82.3 分鐘
+GPU 記憶體: 2 MB
+成功率: 89.3% (134/150)
+────────────────────────────────────────────────────────────
+
+❌ Period 151/365: NoTermination
+❌ Period 152/365: NoTermination
+❌ Period 153/365: NoTermination
+❌ Period 154/365: NoTermination
+❌ Period 155/365: NoTermination
+❌ Period 156/365: NoTermination
+❌ Period 157/365: NoTermination
+❌ Period 158/365: NoTermination
+❌ Period 159/365: NoTermination
+❌ Period 160/365: NoTermination
+❌ Period 161/365: NoTermination
+❌ Period 162/365: NoTermination
+❌ Period 163/365: NoTermination
+❌ Period 164/365: NoTermination
+❌ Period 165/365: NoTermination
+❌ Period 166/365: NoTermination
+❌ Period 167/365: NoTermination
+❌ Period 168/365: NoTermination
+❌ Period 169/365: NoTermination
+❌ Period 170/365: NoTermination
+❌ Period 171/365: NoTermination
+❌ Period 172/365: NoTermination
+❌ Period 173/365: NoTermination
+❌ Period 174/365: NoTermination
+❌ Period 175/365: NoTermination
+❌ Period 176/365: NoTermination
+❌ Period 177/365: NoTermination
+❌ Period 178/365: NoTermination
+❌ Period 179/365: NoTermination
+❌ Period 180/365: NoTermination
+❌ Period 181/365: NoTermination
+❌ Period 182/365: NoTermination
+❌ Period 183/365: NoTermination
+❌ Period 184/365: NoTermination
+❌ Period 185/365: NoTermination
+❌ Period 186/365: NoTermination
+❌ Period 187/365: NoTermination
+❌ Period 188/365: NoTermination
+❌ Period 189/365: NoTermination
+❌ Period 190/365: NoTermination
+❌ Period 191/365: NoTermination
+❌ Period 192/365: NoTermination
+❌ Period 193/365: NoTermination
+❌ Period 194/365: NoTermination
+❌ Period 195/365: NoTermination
+❌ Period 196/365: NoTermination
+❌ Period 197/365: NoTermination
+❌ Period 198/365: NoTermination
+❌ Period 199/365: NoTermination
+❌ Period 200/365: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 200/365 (54.8%)
+已用: 63.5 分鐘, 預估剩餘: 52.4 分鐘
+GPU 記憶體: 2 MB
+成功率: 67.0% (134/200)
+────────────────────────────────────────────────────────────
+
+❌ Period 201/365: NoTermination
+❌ Period 202/365: NoTermination
+❌ Period 203/365: NoTermination
+❌ Period 204/365: NoTermination
+❌ Period 205/365: NoTermination
+❌ Period 206/365: NoTermination
+❌ Period 207/365: NoTermination
+❌ Period 208/365: NoTermination
+❌ Period 209/365: NoTermination
+❌ Period 210/365: NoTermination
+❌ Period 211/365: NoTermination
+❌ Period 212/365: NoTermination
+❌ Period 213/365: NoTermination
+❌ Period 214/365: NoTermination
+❌ Period 215/365: NoTermination
+❌ Period 216/365: NoTermination
+❌ Period 217/365: NoTermination
+❌ Period 218/365: NoTermination
+❌ Period 219/365: NoTermination
+❌ Period 220/365: NoTermination
+❌ Period 221/365: NoTermination
+❌ Period 222/365: NoTermination
+❌ Period 223/365: NoTermination
+❌ Period 224/365: NoTermination
+❌ Period 225/365: NoTermination
+❌ Period 226/365: NoTermination
+❌ Period 227/365: NoTermination
+❌ Period 228/365: NoTermination
+❌ Period 229/365: NoTermination
+❌ Period 230/365: NoTermination
+❌ Period 231/365: NoTermination
+❌ Period 232/365: NoTermination
+❌ Period 233/365: NoTermination
+❌ Period 234/365: NoTermination
+❌ Period 235/365: NoTermination
+❌ Period 236/365: NoTermination
+❌ Period 237/365: NoTermination
+❌ Period 238/365: NoTermination
+❌ Period 239/365: NoTermination
+❌ Period 240/365: NoTermination
+❌ Period 241/365: NoTermination
+❌ Period 242/365: NoTermination
+❌ Period 243/365: NoTermination
+❌ Period 244/365: NoTermination
+❌ Period 245/365: NoTermination
+❌ Period 246/365: NoTermination
+❌ Period 247/365: NoTermination
+❌ Period 248/365: NoTermination
+❌ Period 249/365: NoTermination
+❌ Period 250/365: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 250/365 (68.5%)
+已用: 70.1 分鐘, 預估剩餘: 32.2 分鐘
+GPU 記憶體: 2 MB
+成功率: 53.6% (134/250)
+────────────────────────────────────────────────────────────
+
+❌ Period 251/365: NoTermination
+❌ Period 252/365: NoTermination
+❌ Period 253/365: NoTermination
+❌ Period 254/365: NoTermination
+❌ Period 255/365: NoTermination
+❌ Period 256/365: NoTermination
+❌ Period 257/365: NoTermination
+❌ Period 258/365: NoTermination
+❌ Period 259/365: NoTermination
+❌ Period 260/365: NoTermination
+❌ Period 261/365: NoTermination
+❌ Period 262/365: NoTermination
+❌ Period 263/365: NoTermination
+❌ Period 264/365: NoTermination
+❌ Period 265/365: NoTermination
+❌ Period 266/365: NoTermination
+❌ Period 267/365: NoTermination
+❌ Period 268/365: NoTermination
+❌ Period 269/365: NoTermination
+❌ Period 270/365: NoTermination
+❌ Period 271/365: NoTermination
+❌ Period 272/365: NoTermination
+❌ Period 273/365: NoTermination
+❌ Period 274/365: NoTermination
+❌ Period 275/365: NoTermination
+❌ Period 276/365: NoTermination
+❌ Period 277/365: NoTermination
+❌ Period 278/365: NoTermination
+❌ Period 279/365: NoTermination
+❌ Period 280/365: NoTermination
+❌ Period 281/365: NoTermination
+❌ Period 282/365: NoTermination
+❌ Period 283/365: NoTermination
+❌ Period 284/365: NoTermination
+❌ Period 285/365: NoTermination
+❌ Period 286/365: NoTermination
+❌ Period 287/365: NoTermination
+❌ Period 288/365: NoTermination
+❌ Period 289/365: NoTermination
+❌ Period 290/365: NoTermination
+❌ Period 291/365: NoTermination
+❌ Period 292/365: NoTermination
+❌ Period 293/365: NoTermination
+❌ Period 294/365: NoTermination
+❌ Period 295/365: NoTermination
+❌ Period 296/365: NoTermination
+❌ Period 297/365: NoTermination
+❌ Period 298/365: NoTermination
+❌ Period 299/365: NoTermination
+❌ Period 300/365: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 300/365 (82.2%)
+已用: 75.9 分鐘, 預估剩餘: 16.4 分鐘
+GPU 記憶體: 2 MB
+成功率: 44.7% (134/300)
+────────────────────────────────────────────────────────────
+
+❌ Period 301/365: NoTermination
+❌ Period 302/365: NoTermination
+❌ Period 303/365: NoTermination
+❌ Period 304/365: NoTermination
+❌ Period 305/365: NoTermination
+❌ Period 306/365: NoTermination
+❌ Period 307/365: NoTermination
+❌ Period 308/365: NoTermination
+❌ Period 309/365: NoTermination
+❌ Period 310/365: NoTermination
+❌ Period 311/365: NoTermination
+❌ Period 312/365: NoTermination
+❌ Period 313/365: NoTermination
+❌ Period 314/365: NoTermination
+❌ Period 315/365: NoTermination
+❌ Period 316/365: NoTermination
+❌ Period 317/365: NoTermination
+❌ Period 318/365: NoTermination
+❌ Period 319/365: NoTermination
+❌ Period 320/365: NoTermination
+❌ Period 321/365: NoTermination
+❌ Period 322/365: NoTermination
+❌ Period 323/365: NoTermination
+❌ Period 324/365: NoTermination
+❌ Period 325/365: NoTermination
+❌ Period 326/365: NoTermination
+❌ Period 327/365: NoTermination
+❌ Period 328/365: NoTermination
+❌ Period 329/365: NoTermination
+❌ Period 330/365: NoTermination
+❌ Period 331/365: NoTermination
+❌ Period 332/365: NoTermination
+❌ Period 333/365: NoTermination
+❌ Period 334/365: NoTermination
+❌ Period 335/365: NoTermination
+❌ Period 336/365: NoTermination
+❌ Period 337/365: NoTermination
+❌ Period 338/365: NoTermination
+❌ Period 339/365: NoTermination
+❌ Period 340/365: NoTermination
+❌ Period 341/365: NoTermination
+❌ Period 342/365: NoTermination
+❌ Period 343/365: NoTermination
+❌ Period 344/365: NoTermination
+❌ Period 345/365: NoTermination
+❌ Period 346/365: NoTermination
+❌ Period 347/365: NoTermination
+❌ Period 348/365: NoTermination
+❌ Period 349/365: NoTermination
+❌ Period 350/365: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 350/365 (95.9%)
+已用: 81.1 分鐘, 預估剩餘: 3.5 分鐘
+GPU 記憶體: 2 MB
+成功率: 38.3% (134/350)
+────────────────────────────────────────────────────────────
+
+❌ Period 351/365: NoTermination
+❌ Period 352/365: NoTermination
+❌ Period 353/365: NoTermination
+❌ Period 354/365: NoTermination
+❌ Period 355/365: NoTermination
+❌ Period 356/365: NoTermination
+❌ Period 357/365: NoTermination
+❌ Period 358/365: NoTermination
+❌ Period 359/365: NoTermination
+❌ Period 360/365: NoTermination
+❌ Period 361/365: NoTermination
+❌ Period 362/365: NoTermination
+❌ Period 363/365: NoTermination
+❌ Period 364/365: NoTermination
+❌ Period 365/365: NoTermination
+
+================================================================================
+窗口 240d 完成
+================================================================================
+結束時間: 2026-03-17 13:05
+總時間: 82.6 分鐘 (1.38 小時)
+平均時間: 13.58s/period
+
+結果統計:
+  FeasibleFound: 4 (1.1%)
+  NoTermination: 230 (63.0%)
+  Optimal: 129 (35.3%)
+  ParseError: 1 (0.3%)
+  TimeLimit: 1 (0.3%)
+
+GPU 記憶體: 2 MB
+結果: results/cuopt/daily/omega_cuopt_240d.xlsx
+
+
+================================================================================
+窗口: 600d (600 days)
+總 periods: 347
+輸出: results/cuopt/daily/omega_cuopt_600d.xlsx
+================================================================================
+
+開始時間: 2026-03-17 13:05
+GPU 0 起始記憶體: 2 MB
+
+✅ Period 1/347: Optimal, 19.104s, MV=1.00
+✅ Period 2/347: Optimal, 22.022s, MV=1.00
+✅ Period 3/347: Optimal, 21.181s, MV=1.00
+✅ Period 4/347: Optimal, 20.157s, MV=1.00
+✅ Period 5/347: Optimal, 18.616s, MV=1.00
+✅ Period 6/347: Optimal, 20.235s, MV=1.00
+✅ Period 7/347: Optimal, 20.516s, MV=1.00
+✅ Period 8/347: Optimal, 19.672s, MV=1.00
+✅ Period 9/347: Optimal, 22.618s, MV=1.00
+✅ Period 10/347: Optimal, 21.249s, MV=1.00
+✅ Period 11/347: Optimal, 20.385s, MV=1.00
+✅ Period 12/347: Optimal, 20.846s, MV=1.00
+✅ Period 13/347: Optimal, 23.442s, MV=1.00
+✅ Period 14/347: Optimal, 23.180s, MV=1.00
+✅ Period 15/347: Optimal, 23.125s, MV=1.00
+✅ Period 16/347: Optimal, 21.256s, MV=1.00
+✅ Period 17/347: Optimal, 25.695s, MV=1.00
+✅ Period 18/347: Optimal, 22.259s, MV=1.00
+✅ Period 19/347: Optimal, 21.243s, MV=1.00
+✅ Period 20/347: Optimal, 25.532s, MV=1.00
+✅ Period 21/347: Optimal, 24.429s, MV=1.00
+✅ Period 22/347: Optimal, 28.661s, MV=1.00
+✅ Period 23/347: Optimal, 22.513s, MV=1.00
+✅ Period 24/347: Optimal, 27.450s, MV=1.00
+✅ Period 25/347: Optimal, 22.691s, MV=1.00
+✅ Period 26/347: Optimal, 22.199s, MV=1.00
+✅ Period 27/347: Optimal, 23.502s, MV=1.00
+✅ Period 28/347: Optimal, 22.527s, MV=1.00
+✅ Period 29/347: Optimal, 22.801s, MV=1.00
+✅ Period 30/347: Optimal, 24.904s, MV=1.00
+✅ Period 31/347: Optimal, 22.929s, MV=1.00
+✅ Period 32/347: Optimal, 23.515s, MV=1.00
+✅ Period 33/347: Optimal, 27.468s, MV=1.00
+✅ Period 34/347: Optimal, 31.717s, MV=1.00
+✅ Period 35/347: Optimal, 24.125s, MV=1.00
+✅ Period 36/347: Optimal, 24.418s, MV=1.00
+✅ Period 37/347: Optimal, 27.789s, MV=1.00
+✅ Period 38/347: Optimal, 25.942s, MV=1.00
+✅ Period 39/347: Optimal, 26.136s, MV=1.00
+✅ Period 40/347: Optimal, 27.701s, MV=1.00
+✅ Period 41/347: Optimal, 27.404s, MV=1.00
+✅ Period 42/347: Optimal, 27.208s, MV=1.00
+✅ Period 43/347: Optimal, 30.465s, MV=1.00
+✅ Period 44/347: Optimal, 29.599s, MV=1.00
+✅ Period 45/347: Optimal, 30.918s, MV=1.00
+✅ Period 46/347: Optimal, 27.842s, MV=1.00
+✅ Period 47/347: Optimal, 27.394s, MV=1.00
+✅ Period 48/347: Optimal, 27.750s, MV=1.00
+✅ Period 49/347: Optimal, 27.996s, MV=1.00
+✅ Period 50/347: Optimal, 27.991s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 50/347 (14.4%)
+已用: 26.9 分鐘, 預估剩餘: 159.6 分鐘
+GPU 記憶體: 2 MB
+成功率: 100.0% (50/50)
+────────────────────────────────────────────────────────────
+
+✅ Period 51/347: Optimal, 38.380s, MV=1.00
+✅ Period 52/347: Optimal, 38.760s, MV=1.00
+✅ Period 53/347: Optimal, 38.412s, MV=1.00
+✅ Period 54/347: Optimal, 37.178s, MV=1.00
+✅ Period 55/347: Optimal, 37.393s, MV=1.00
+✅ Period 56/347: Optimal, 37.871s, MV=1.00
+✅ Period 57/347: Optimal, 38.177s, MV=1.00
+✅ Period 58/347: Optimal, 37.911s, MV=1.00
+✅ Period 59/347: Optimal, 38.493s, MV=1.00
+✅ Period 60/347: Optimal, 39.268s, MV=1.00
+✅ Period 61/347: Optimal, 39.119s, MV=1.00
+✅ Period 62/347: Optimal, 39.471s, MV=1.00
+✅ Period 63/347: Optimal, 39.697s, MV=1.00
+✅ Period 64/347: Optimal, 41.064s, MV=1.00
+✅ Period 65/347: Optimal, 28.706s, MV=1.00
+✅ Period 66/347: Optimal, 39.769s, MV=1.00
+✅ Period 67/347: Optimal, 39.631s, MV=1.00
+✅ Period 68/347: Optimal, 39.903s, MV=1.00
+✅ Period 69/347: Optimal, 40.188s, MV=1.00
+✅ Period 70/347: Optimal, 40.099s, MV=1.00
+✅ Period 71/347: Optimal, 40.637s, MV=1.00
+✅ Period 72/347: Optimal, 41.293s, MV=1.00
+✅ Period 73/347: Optimal, 41.244s, MV=1.00
+✅ Period 74/347: Optimal, 29.216s, MV=1.00
+✅ Period 75/347: Optimal, 41.923s, MV=1.00
+✅ Period 76/347: Optimal, 42.226s, MV=1.00
+✅ Period 77/347: Optimal, 42.390s, MV=1.00
+✅ Period 78/347: Optimal, 42.768s, MV=1.00
+✅ Period 79/347: Optimal, 42.725s, MV=1.00
+✅ Period 80/347: Optimal, 43.125s, MV=1.00
+✅ Period 81/347: Optimal, 42.083s, MV=1.00
+✅ Period 82/347: Optimal, 43.274s, MV=1.00
+✅ Period 83/347: Optimal, 43.332s, MV=1.00
+✅ Period 84/347: Optimal, 43.398s, MV=1.00
+✅ Period 85/347: Optimal, 43.875s, MV=1.00
+✅ Period 86/347: Optimal, 43.921s, MV=1.00
+✅ Period 87/347: Optimal, 44.311s, MV=1.00
+✅ Period 88/347: Optimal, 44.254s, MV=1.00
+✅ Period 89/347: Optimal, 44.521s, MV=1.00
+✅ Period 90/347: Optimal, 44.435s, MV=1.00
+✅ Period 91/347: Optimal, 44.432s, MV=1.00
+✅ Period 92/347: Optimal, 45.723s, MV=1.00
+✅ Period 93/347: Optimal, 42.127s, MV=1.00
+✅ Period 94/347: Optimal, 41.137s, MV=1.00
+✅ Period 95/347: Optimal, 41.732s, MV=1.00
+✅ Period 96/347: Optimal, 41.005s, MV=1.00
+✅ Period 97/347: Optimal, 40.959s, MV=1.00
+✅ Period 98/347: Optimal, 40.830s, MV=1.00
+✅ Period 99/347: Optimal, 41.125s, MV=1.00
+✅ Period 100/347: Optimal, 47.257s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 100/347 (28.8%)
+已用: 67.4 分鐘, 預估剩餘: 166.5 分鐘
+GPU 記憶體: 2 MB
+成功率: 100.0% (100/100)
+────────────────────────────────────────────────────────────
+
+✅ Period 101/347: Optimal, 44.412s, MV=1.00
+✅ Period 102/347: Optimal, 42.856s, MV=1.00
+✅ Period 103/347: Optimal, 47.719s, MV=1.00
+✅ Period 104/347: Optimal, 48.064s, MV=1.00
+✅ Period 105/347: Optimal, 47.894s, MV=1.00
+✅ Period 106/347: Optimal, 43.834s, MV=1.00
+✅ Period 107/347: Optimal, 45.920s, MV=1.00
+✅ Period 108/347: Optimal, 48.630s, MV=1.00
+✅ Period 109/347: Optimal, 48.871s, MV=1.00
+✅ Period 110/347: Optimal, 35.629s, MV=1.00
+✅ Period 111/347: Optimal, 49.200s, MV=1.00
+✅ Period 112/347: Optimal, 49.466s, MV=1.00
+✅ Period 113/347: Optimal, 49.767s, MV=1.00
+✅ Period 114/347: Optimal, 49.979s, MV=1.00
+✅ Period 115/347: TimeLimit, 49.697s, MV=nan
+❌ Period 116/347: NoTermination
+❌ Period 117/347: NoTermination
+❌ Period 118/347: NoTermination
+❌ Period 119/347: NoTermination
+❌ Period 120/347: NoTermination
+❌ Period 121/347: NoTermination
+❌ Period 122/347: NoTermination
+❌ Period 123/347: NoTermination
+❌ Period 124/347: NoTermination
+❌ Period 125/347: NoTermination
+❌ Period 126/347: NoTermination
+❌ Period 127/347: NoTermination
+❌ Period 128/347: NoTermination
+❌ Period 129/347: NoTermination
+❌ Period 130/347: NoTermination
+❌ Period 131/347: NoTermination
+❌ Period 132/347: NoTermination
+❌ Period 133/347: NoTermination
+❌ Period 134/347: NoTermination
+❌ Period 135/347: NoTermination
+❌ Period 136/347: NoTermination
+❌ Period 137/347: NoTermination
+❌ Period 138/347: NoTermination
+❌ Period 139/347: NoTermination
+❌ Period 140/347: NoTermination
+❌ Period 141/347: NoTermination
+❌ Period 142/347: NoTermination
+❌ Period 143/347: NoTermination
+❌ Period 144/347: NoTermination
+❌ Period 145/347: NoTermination
+❌ Period 146/347: NoTermination
+❌ Period 147/347: NoTermination
+❌ Period 148/347: NoTermination
+❌ Period 149/347: NoTermination
+❌ Period 150/347: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 150/347 (43.2%)
+已用: 90.7 分鐘, 預估剩餘: 119.1 分鐘
+GPU 記憶體: 2 MB
+成功率: 76.7% (115/150)
+────────────────────────────────────────────────────────────
+
+❌ Period 151/347: NoTermination
+❌ Period 152/347: NoTermination
+❌ Period 153/347: NoTermination
+❌ Period 154/347: NoTermination
+❌ Period 155/347: NoTermination
+❌ Period 156/347: NoTermination
+❌ Period 157/347: NoTermination
+❌ Period 158/347: NoTermination
+❌ Period 159/347: NoTermination
+❌ Period 160/347: NoTermination
+❌ Period 161/347: NoTermination
+❌ Period 162/347: NoTermination
+❌ Period 163/347: NoTermination
+❌ Period 164/347: NoTermination
+❌ Period 165/347: NoTermination
+❌ Period 166/347: NoTermination
+❌ Period 167/347: NoTermination
+❌ Period 168/347: NoTermination
+❌ Period 169/347: NoTermination
+❌ Period 170/347: NoTermination
+❌ Period 171/347: NoTermination
+❌ Period 172/347: NoTermination
+❌ Period 173/347: NoTermination
+❌ Period 174/347: NoTermination
+❌ Period 175/347: NoTermination
+❌ Period 176/347: NoTermination
+❌ Period 177/347: NoTermination
+❌ Period 178/347: NoTermination
+❌ Period 179/347: NoTermination
+❌ Period 180/347: NoTermination
+❌ Period 181/347: NoTermination
+❌ Period 182/347: NoTermination
+❌ Period 183/347: NoTermination
+❌ Period 184/347: NoTermination
+❌ Period 185/347: NoTermination
+❌ Period 186/347: NoTermination
+❌ Period 187/347: NoTermination
+❌ Period 188/347: NoTermination
+❌ Period 189/347: NoTermination
+❌ Period 190/347: NoTermination
+❌ Period 191/347: NoTermination
+❌ Period 192/347: NoTermination
+❌ Period 193/347: NoTermination
+❌ Period 194/347: NoTermination
+❌ Period 195/347: NoTermination
+❌ Period 196/347: NoTermination
+❌ Period 197/347: NoTermination
+❌ Period 198/347: NoTermination
+❌ Period 199/347: NoTermination
+❌ Period 200/347: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 200/347 (57.6%)
+已用: 104.4 分鐘, 預估剩餘: 76.7 分鐘
+GPU 記憶體: 2 MB
+成功率: 57.5% (115/200)
+────────────────────────────────────────────────────────────
+
+❌ Period 201/347: NoTermination
+❌ Period 202/347: NoTermination
+❌ Period 203/347: NoTermination
+❌ Period 204/347: NoTermination
+❌ Period 205/347: NoTermination
+❌ Period 206/347: NoTermination
+❌ Period 207/347: NoTermination
+❌ Period 208/347: NoTermination
+❌ Period 209/347: NoTermination
+❌ Period 210/347: NoTermination
+❌ Period 211/347: NoTermination
+❌ Period 212/347: NoTermination
+❌ Period 213/347: NoTermination
+❌ Period 214/347: NoTermination
+❌ Period 215/347: NoTermination
+❌ Period 216/347: NoTermination
+❌ Period 217/347: NoTermination
+❌ Period 218/347: NoTermination
+❌ Period 219/347: NoTermination
+❌ Period 220/347: NoTermination
+❌ Period 221/347: NoTermination
+❌ Period 222/347: NoTermination
+❌ Period 223/347: NoTermination
+❌ Period 224/347: NoTermination
+❌ Period 225/347: NoTermination
+❌ Period 226/347: NoTermination
+❌ Period 227/347: NoTermination
+❌ Period 228/347: NoTermination
+❌ Period 229/347: NoTermination
+❌ Period 230/347: NoTermination
+❌ Period 231/347: NoTermination
+❌ Period 232/347: NoTermination
+❌ Period 233/347: NoTermination
+❌ Period 234/347: NoTermination
+❌ Period 235/347: NoTermination
+❌ Period 236/347: NoTermination
+❌ Period 237/347: NoTermination
+❌ Period 238/347: NoTermination
+❌ Period 239/347: NoTermination
+❌ Period 240/347: NoTermination
+❌ Period 241/347: NoTermination
+❌ Period 242/347: NoTermination
+❌ Period 243/347: NoTermination
+❌ Period 244/347: NoTermination
+❌ Period 245/347: NoTermination
+❌ Period 246/347: NoTermination
+❌ Period 247/347: NoTermination
+❌ Period 248/347: NoTermination
+❌ Period 249/347: NoTermination
+❌ Period 250/347: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 250/347 (72.0%)
+已用: 117.7 分鐘, 預估剩餘: 45.7 分鐘
+GPU 記憶體: 2 MB
+成功率: 46.0% (115/250)
+────────────────────────────────────────────────────────────
+
+❌ Period 251/347: NoTermination
+❌ Period 252/347: NoTermination
+❌ Period 253/347: NoTermination
+❌ Period 254/347: NoTermination
+❌ Period 255/347: NoTermination
+❌ Period 256/347: NoTermination
+❌ Period 257/347: NoTermination
+❌ Period 258/347: NoTermination
+❌ Period 259/347: NoTermination
+❌ Period 260/347: NoTermination
+❌ Period 261/347: NoTermination
+❌ Period 262/347: NoTermination
+❌ Period 263/347: NoTermination
+❌ Period 264/347: NoTermination
+❌ Period 265/347: NoTermination
+❌ Period 266/347: NoTermination
+❌ Period 267/347: NoTermination
+❌ Period 268/347: NoTermination
+❌ Period 269/347: NoTermination
+❌ Period 270/347: NoTermination
+❌ Period 271/347: NoTermination
+❌ Period 272/347: NoTermination
+❌ Period 273/347: NoTermination
+❌ Period 274/347: NoTermination
+❌ Period 275/347: NoTermination
+❌ Period 276/347: NoTermination
+❌ Period 277/347: NoTermination
+❌ Period 278/347: NoTermination
+❌ Period 279/347: NoTermination
+❌ Period 280/347: NoTermination
+❌ Period 281/347: NoTermination
+❌ Period 282/347: NoTermination
+❌ Period 283/347: NoTermination
+❌ Period 284/347: NoTermination
+❌ Period 285/347: NoTermination
+❌ Period 286/347: NoTermination
+❌ Period 287/347: NoTermination
+❌ Period 288/347: NoTermination
+❌ Period 289/347: NoTermination
+❌ Period 290/347: NoTermination
+❌ Period 291/347: NoTermination
+❌ Period 292/347: NoTermination
+❌ Period 293/347: NoTermination
+❌ Period 294/347: NoTermination
+❌ Period 295/347: NoTermination
+❌ Period 296/347: NoTermination
+❌ Period 297/347: NoTermination
+❌ Period 298/347: NoTermination
+❌ Period 299/347: NoTermination
+❌ Period 300/347: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 300/347 (86.5%)
+已用: 128.3 分鐘, 預估剩餘: 20.1 分鐘
+GPU 記憶體: 2 MB
+成功率: 38.3% (115/300)
+────────────────────────────────────────────────────────────
+
+❌ Period 301/347: NoTermination
+❌ Period 302/347: NoTermination
+❌ Period 303/347: NoTermination
+❌ Period 304/347: NoTermination
+❌ Period 305/347: NoTermination
+❌ Period 306/347: NoTermination
+❌ Period 307/347: NoTermination
+❌ Period 308/347: NoTermination
+❌ Period 309/347: NoTermination
+❌ Period 310/347: NoTermination
+❌ Period 311/347: NoTermination
+❌ Period 312/347: NoTermination
+❌ Period 313/347: NoTermination
+❌ Period 314/347: NoTermination
+❌ Period 315/347: NoTermination
+❌ Period 316/347: NoTermination
+❌ Period 317/347: NoTermination
+❌ Period 318/347: NoTermination
+❌ Period 319/347: NoTermination
+❌ Period 320/347: NoTermination
+❌ Period 321/347: NoTermination
+❌ Period 322/347: NoTermination
+❌ Period 323/347: NoTermination
+❌ Period 324/347: NoTermination
+❌ Period 325/347: NoTermination
+❌ Period 326/347: NoTermination
+❌ Period 327/347: NoTermination
+❌ Period 328/347: NoTermination
+❌ Period 329/347: NoTermination
+❌ Period 330/347: NoTermination
+❌ Period 331/347: NoTermination
+❌ Period 332/347: NoTermination
+❌ Period 333/347: NoTermination
+❌ Period 334/347: NoTermination
+❌ Period 335/347: NoTermination
+❌ Period 336/347: NoTermination
+❌ Period 337/347: NoTermination
+❌ Period 338/347: NoTermination
+❌ Period 339/347: NoTermination
+❌ Period 340/347: NoTermination
+❌ Period 341/347: NoTermination
+❌ Period 342/347: NoTermination
+❌ Period 343/347: NoTermination
+❌ Period 344/347: NoTermination
+❌ Period 345/347: NoTermination
+❌ Period 346/347: NoTermination
+❌ Period 347/347: NoTermination
+
+================================================================================
+窗口 600d 完成
+================================================================================
+結束時間: 2026-03-17 15:23
+總時間: 137.8 分鐘 (2.30 小時)
+平均時間: 23.83s/period
+
+結果統計:
+  NoTermination: 232 (66.9%)
+  Optimal: 114 (32.9%)
+  TimeLimit: 1 (0.3%)
+
+GPU 記憶體: 2 MB
+結果: results/cuopt/daily/omega_cuopt_600d.xlsx
+
+
+================================================================================
+窗口: 1200d (1200 days)
+總 periods: 317
+輸出: results/cuopt/daily/omega_cuopt_1200d.xlsx
+================================================================================
+
+開始時間: 2026-03-17 15:23
+GPU 0 起始記憶體: 2 MB
+
+✅ Period 1/317: Optimal, 27.952s, MV=1.00
+✅ Period 2/317: Optimal, 44.807s, MV=1.00
+✅ Period 3/317: Optimal, 36.745s, MV=1.00
+✅ Period 4/317: Optimal, 37.404s, MV=1.00
+✅ Period 5/317: Optimal, 36.939s, MV=1.00
+✅ Period 6/317: Optimal, 36.030s, MV=1.00
+✅ Period 7/317: Optimal, 36.430s, MV=1.00
+✅ Period 8/317: Optimal, 36.412s, MV=1.00
+✅ Period 9/317: Optimal, 31.862s, MV=1.00
+✅ Period 10/317: Optimal, 36.836s, MV=1.00
+✅ Period 11/317: Optimal, 36.846s, MV=1.00
+✅ Period 12/317: Optimal, 37.601s, MV=1.00
+✅ Period 13/317: Optimal, 37.168s, MV=1.00
+✅ Period 14/317: Optimal, 42.566s, MV=1.00
+✅ Period 15/317: Optimal, 37.830s, MV=1.00
+✅ Period 16/317: Optimal, 38.612s, MV=1.00
+✅ Period 17/317: Optimal, 38.796s, MV=1.00
+✅ Period 18/317: Optimal, 38.959s, MV=1.00
+✅ Period 19/317: Optimal, 38.968s, MV=1.00
+✅ Period 20/317: Optimal, 39.445s, MV=1.00
+✅ Period 21/317: Optimal, 50.103s, MV=1.00
+✅ Period 22/317: Optimal, 50.444s, MV=1.00
+✅ Period 23/317: Optimal, 50.624s, MV=1.00
+✅ Period 24/317: Optimal, 50.917s, MV=1.00
+✅ Period 25/317: Optimal, 51.073s, MV=1.00
+✅ Period 26/317: Optimal, 51.404s, MV=1.00
+✅ Period 27/317: Optimal, 51.738s, MV=1.00
+✅ Period 28/317: Optimal, 52.054s, MV=1.00
+✅ Period 29/317: Optimal, 52.035s, MV=1.00
+✅ Period 30/317: Optimal, 52.325s, MV=1.00
+✅ Period 31/317: Optimal, 52.721s, MV=1.00
+✅ Period 32/317: Optimal, 53.034s, MV=1.00
+✅ Period 33/317: Optimal, 35.882s, MV=1.00
+✅ Period 34/317: Optimal, 53.276s, MV=1.00
+✅ Period 35/317: Optimal, 35.957s, MV=1.00
+✅ Period 36/317: Optimal, 54.374s, MV=1.00
+✅ Period 37/317: Optimal, 54.571s, MV=1.00
+✅ Period 38/317: Optimal, 54.671s, MV=1.00
+✅ Period 39/317: Optimal, 55.098s, MV=1.00
+✅ Period 40/317: Optimal, 55.261s, MV=1.00
+✅ Period 41/317: Optimal, 55.347s, MV=1.00
+✅ Period 42/317: Optimal, 55.575s, MV=1.00
+✅ Period 43/317: Optimal, 56.525s, MV=1.00
+✅ Period 44/317: Optimal, 36.351s, MV=1.00
+✅ Period 45/317: Optimal, 56.958s, MV=1.00
+✅ Period 46/317: Optimal, 57.497s, MV=1.00
+✅ Period 47/317: Optimal, 57.659s, MV=1.00
+✅ Period 48/317: Optimal, 58.332s, MV=1.00
+✅ Period 49/317: Optimal, 58.431s, MV=1.00
+✅ Period 50/317: Optimal, 58.733s, MV=1.00
+
+────────────────────────────────────────────────────────────
+進度: 50/317 (15.8%)
+已用: 50.1 分鐘, 預估剩餘: 267.5 分鐘
+GPU 記憶體: 2 MB
+成功率: 100.0% (50/50)
+────────────────────────────────────────────────────────────
+
+✅ Period 51/317: Optimal, 59.055s, MV=1.00
+✅ Period 52/317: Optimal, 59.100s, MV=1.00
+✅ Period 53/317: Optimal, 59.486s, MV=1.00
+✅ Period 54/317: Optimal, 59.982s, MV=1.00
+✅ Period 55/317: Optimal, 60.309s, MV=1.00
+✅ Period 56/317: Optimal, 60.860s, MV=1.00
+✅ Period 57/317: Optimal, 36.864s, MV=1.00
+✅ Period 58/317: Optimal, 61.174s, MV=1.00
+✅ Period 59/317: Optimal, 61.498s, MV=1.00
+✅ Period 60/317: Optimal, 61.466s, MV=1.00
+✅ Period 61/317: Optimal, 61.320s, MV=1.00
+✅ Period 62/317: Optimal, 61.747s, MV=1.00
+✅ Period 63/317: Optimal, 46.151s, MV=1.00
+✅ Period 64/317: Optimal, 62.185s, MV=1.00
+✅ Period 65/317: Optimal, 62.681s, MV=1.00
+✅ Period 66/317: Optimal, 62.914s, MV=1.00
+✅ Period 67/317: Optimal, 63.126s, MV=1.00
+✅ Period 68/317: Optimal, 64.086s, MV=1.00
+✅ Period 69/317: Optimal, 63.897s, MV=1.00
+✅ Period 70/317: Optimal, 64.706s, MV=1.00
+✅ Period 71/317: Optimal, 64.899s, MV=1.00
+✅ Period 72/317: Optimal, 64.659s, MV=1.00
+✅ Period 73/317: Optimal, 64.716s, MV=1.00
+✅ Period 74/317: Optimal, 65.405s, MV=1.00
+✅ Period 75/317: Optimal, 65.826s, MV=1.00
+✅ Period 76/317: Optimal, 65.814s, MV=1.00
+✅ Period 77/317: Optimal, 66.158s, MV=1.00
+✅ Period 78/317: Optimal, 66.335s, MV=1.00
+✅ Period 79/317: Optimal, 66.778s, MV=1.00
+✅ Period 80/317: Optimal, 43.725s, MV=1.00
+✅ Period 81/317: Optimal, 67.025s, MV=1.00
+✅ Period 82/317: Optimal, 67.526s, MV=1.00
+✅ Period 83/317: Optimal, 67.981s, MV=1.00
+✅ Period 84/317: TimeLimit, 68.139s, MV=nan
+❌ Period 85/317: NoTermination
+❌ Period 86/317: NoTermination
+❌ Period 87/317: NoTermination
+❌ Period 88/317: NoTermination
+❌ Period 89/317: NoTermination
+❌ Period 90/317: NoTermination
+❌ Period 91/317: NoTermination
+❌ Period 92/317: NoTermination
+❌ Period 93/317: NoTermination
+❌ Period 94/317: NoTermination
+❌ Period 95/317: NoTermination
+❌ Period 96/317: NoTermination
+❌ Period 97/317: NoTermination
+❌ Period 98/317: NoTermination
+❌ Period 99/317: NoTermination
+❌ Period 100/317: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 100/317 (31.5%)
+已用: 100.6 分鐘, 預估剩餘: 218.3 分鐘
+GPU 記憶體: 2 MB
+成功率: 84.0% (84/100)
+────────────────────────────────────────────────────────────
+
+❌ Period 101/317: NoTermination
+❌ Period 102/317: NoTermination
+❌ Period 103/317: NoTermination
+❌ Period 104/317: NoTermination
+❌ Period 105/317: NoTermination
+❌ Period 106/317: NoTermination
+❌ Period 107/317: NoTermination
+❌ Period 108/317: NoTermination
+❌ Period 109/317: NoTermination
+❌ Period 110/317: NoTermination
+❌ Period 111/317: NoTermination
+❌ Period 112/317: NoTermination
+❌ Period 113/317: NoTermination
+❌ Period 114/317: NoTermination
+❌ Period 115/317: NoTermination
+❌ Period 116/317: NoTermination
+❌ Period 117/317: NoTermination
+❌ Period 118/317: NoTermination
+❌ Period 119/317: NoTermination
+❌ Period 120/317: NoTermination
+❌ Period 121/317: NoTermination
+❌ Period 122/317: NoTermination
+❌ Period 123/317: NoTermination
+❌ Period 124/317: NoTermination
+❌ Period 125/317: NoTermination
+❌ Period 126/317: NoTermination
+❌ Period 127/317: NoTermination
+❌ Period 128/317: NoTermination
+❌ Period 129/317: NoTermination
+❌ Period 130/317: NoTermination
+❌ Period 131/317: NoTermination
+❌ Period 132/317: NoTermination
+❌ Period 133/317: NoTermination
+❌ Period 134/317: NoTermination
+❌ Period 135/317: NoTermination
+❌ Period 136/317: NoTermination
+❌ Period 137/317: NoTermination
+❌ Period 138/317: NoTermination
+❌ Period 139/317: NoTermination
+❌ Period 140/317: NoTermination
+❌ Period 141/317: NoTermination
+❌ Period 142/317: NoTermination
+❌ Period 143/317: NoTermination
+❌ Period 144/317: NoTermination
+❌ Period 145/317: NoTermination
+❌ Period 146/317: NoTermination
+❌ Period 147/317: NoTermination
+❌ Period 148/317: NoTermination
+❌ Period 149/317: NoTermination
+❌ Period 150/317: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 150/317 (47.3%)
+已用: 126.4 分鐘, 預估剩餘: 140.7 分鐘
+GPU 記憶體: 2 MB
+成功率: 56.0% (84/150)
+────────────────────────────────────────────────────────────
+
+❌ Period 151/317: NoTermination
+❌ Period 152/317: NoTermination
+❌ Period 153/317: NoTermination
+❌ Period 154/317: NoTermination
+❌ Period 155/317: NoTermination
+❌ Period 156/317: NoTermination
+❌ Period 157/317: NoTermination
+❌ Period 158/317: NoTermination
+❌ Period 159/317: NoTermination
+❌ Period 160/317: NoTermination
+❌ Period 161/317: NoTermination
+❌ Period 162/317: NoTermination
+❌ Period 163/317: NoTermination
+❌ Period 164/317: NoTermination
+❌ Period 165/317: NoTermination
+❌ Period 166/317: NoTermination
+❌ Period 167/317: NoTermination
+❌ Period 168/317: NoTermination
+❌ Period 169/317: NoTermination
+❌ Period 170/317: NoTermination
+❌ Period 171/317: NoTermination
+❌ Period 172/317: NoTermination
+❌ Period 173/317: NoTermination
+❌ Period 174/317: NoTermination
+❌ Period 175/317: NoTermination
+❌ Period 176/317: NoTermination
+❌ Period 177/317: NoTermination
+❌ Period 178/317: NoTermination
+❌ Period 179/317: NoTermination
+❌ Period 180/317: NoTermination
+❌ Period 181/317: NoTermination
+❌ Period 182/317: NoTermination
+❌ Period 183/317: NoTermination
+❌ Period 184/317: NoTermination
+❌ Period 185/317: NoTermination
+❌ Period 186/317: NoTermination
+❌ Period 187/317: NoTermination
+❌ Period 188/317: NoTermination
+❌ Period 189/317: NoTermination
+❌ Period 190/317: NoTermination
+❌ Period 191/317: NoTermination
+❌ Period 192/317: NoTermination
+❌ Period 193/317: NoTermination
+❌ Period 194/317: NoTermination
+❌ Period 195/317: NoTermination
+❌ Period 196/317: NoTermination
+❌ Period 197/317: NoTermination
+❌ Period 198/317: NoTermination
+❌ Period 199/317: NoTermination
+❌ Period 200/317: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 200/317 (63.1%)
+已用: 153.9 分鐘, 預估剩餘: 90.0 分鐘
+GPU 記憶體: 2 MB
+成功率: 42.0% (84/200)
+────────────────────────────────────────────────────────────
+
+❌ Period 201/317: NoTermination
+❌ Period 202/317: NoTermination
+❌ Period 203/317: NoTermination
+❌ Period 204/317: NoTermination
+❌ Period 205/317: NoTermination
+❌ Period 206/317: NoTermination
+❌ Period 207/317: NoTermination
+❌ Period 208/317: NoTermination
+❌ Period 209/317: NoTermination
+❌ Period 210/317: NoTermination
+❌ Period 211/317: NoTermination
+❌ Period 212/317: NoTermination
+❌ Period 213/317: NoTermination
+❌ Period 214/317: NoTermination
+❌ Period 215/317: NoTermination
+❌ Period 216/317: NoTermination
+❌ Period 217/317: NoTermination
+❌ Period 218/317: NoTermination
+❌ Period 219/317: NoTermination
+❌ Period 220/317: NoTermination
+❌ Period 221/317: NoTermination
+❌ Period 222/317: NoTermination
+❌ Period 223/317: NoTermination
+❌ Period 224/317: NoTermination
+❌ Period 225/317: NoTermination
+❌ Period 226/317: NoTermination
+❌ Period 227/317: NoTermination
+❌ Period 228/317: NoTermination
+❌ Period 229/317: NoTermination
+❌ Period 230/317: NoTermination
+❌ Period 231/317: NoTermination
+❌ Period 232/317: NoTermination
+❌ Period 233/317: NoTermination
+❌ Period 234/317: NoTermination
+❌ Period 235/317: NoTermination
+❌ Period 236/317: NoTermination
+❌ Period 237/317: NoTermination
+❌ Period 238/317: NoTermination
+❌ Period 239/317: NoTermination
+❌ Period 240/317: NoTermination
+❌ Period 241/317: NoTermination
+❌ Period 242/317: NoTermination
+❌ Period 243/317: NoTermination
+❌ Period 244/317: NoTermination
+❌ Period 245/317: NoTermination
+❌ Period 246/317: NoTermination
+❌ Period 247/317: NoTermination
+❌ Period 248/317: NoTermination
+❌ Period 249/317: NoTermination
+❌ Period 250/317: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 250/317 (78.9%)
+已用: 178.4 分鐘, 預估剩餘: 47.8 分鐘
+GPU 記憶體: 2 MB
+成功率: 33.6% (84/250)
+────────────────────────────────────────────────────────────
+
+❌ Period 251/317: NoTermination
+❌ Period 252/317: NoTermination
+❌ Period 253/317: NoTermination
+❌ Period 254/317: NoTermination
+❌ Period 255/317: NoTermination
+❌ Period 256/317: NoTermination
+❌ Period 257/317: NoTermination
+❌ Period 258/317: NoTermination
+❌ Period 259/317: NoTermination
+❌ Period 260/317: NoTermination
+❌ Period 261/317: NoTermination
+❌ Period 262/317: NoTermination
+❌ Period 263/317: NoTermination
+❌ Period 264/317: NoTermination
+❌ Period 265/317: NoTermination
+❌ Period 266/317: NoTermination
+❌ Period 267/317: NoTermination
+❌ Period 268/317: NoTermination
+❌ Period 269/317: NoTermination
+❌ Period 270/317: NoTermination
+❌ Period 271/317: NoTermination
+❌ Period 272/317: NoTermination
+❌ Period 273/317: NoTermination
+❌ Period 274/317: NoTermination
+❌ Period 275/317: NoTermination
+❌ Period 276/317: NoTermination
+❌ Period 277/317: NoTermination
+❌ Period 278/317: NoTermination
+❌ Period 279/317: NoTermination
+❌ Period 280/317: NoTermination
+❌ Period 281/317: NoTermination
+❌ Period 282/317: NoTermination
+❌ Period 283/317: NoTermination
+❌ Period 284/317: NoTermination
+❌ Period 285/317: NoTermination
+❌ Period 286/317: NoTermination
+❌ Period 287/317: NoTermination
+❌ Period 288/317: NoTermination
+❌ Period 289/317: NoTermination
+❌ Period 290/317: NoTermination
+❌ Period 291/317: NoTermination
+❌ Period 292/317: NoTermination
+❌ Period 293/317: NoTermination
+❌ Period 294/317: NoTermination
+❌ Period 295/317: NoTermination
+❌ Period 296/317: NoTermination
+❌ Period 297/317: NoTermination
+❌ Period 298/317: NoTermination
+❌ Period 299/317: NoTermination
+❌ Period 300/317: NoTermination
+
+────────────────────────────────────────────────────────────
+進度: 300/317 (94.6%)
+已用: 197.4 分鐘, 預估剩餘: 11.2 分鐘
+GPU 記憶體: 2 MB
+成功率: 28.0% (84/300)
+────────────────────────────────────────────────────────────
+
+❌ Period 301/317: NoTermination
+❌ Period 302/317: NoTermination
+❌ Period 303/317: NoTermination
+❌ Period 304/317: NoTermination
+❌ Period 305/317: NoTermination
+❌ Period 306/317: NoTermination
+❌ Period 307/317: NoTermination
+❌ Period 308/317: NoTermination
+❌ Period 309/317: NoTermination
+❌ Period 310/317: NoTermination
+❌ Period 311/317: NoTermination
+❌ Period 312/317: NoTermination
+❌ Period 313/317: NoTermination
+❌ Period 314/317: NoTermination
+❌ Period 315/317: NoTermination
+❌ Period 316/317: NoTermination
+❌ Period 317/317: NoTermination
+
+================================================================================
+窗口 1200d 完成
+================================================================================
+結束時間: 2026-03-17 18:46
+總時間: 203.7 分鐘 (3.40 小時)
+平均時間: 38.56s/period
+
+結果統計:
+  NoTermination: 233 (73.5%)
+  Optimal: 83 (26.2%)
+  TimeLimit: 1 (0.3%)
+
+GPU 記憶體: 2 MB
+結果: results/cuopt/daily/omega_cuopt_1200d.xlsx
+
+
+================================================================================
+🎉 所有窗口執行完成！
+================================================================================
+完成時間: 2026-03-17 18:46
+總執行時間: 9.86 小時 (591.4 分鐘)
+================================================================================

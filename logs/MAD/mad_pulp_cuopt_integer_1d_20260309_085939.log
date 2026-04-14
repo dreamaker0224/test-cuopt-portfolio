@@ -1,0 +1,31 @@
+════════════════════════════════════════════════════════════════
+  MAD Portfolio Optimization - PuLP + cuOpt (Integer Variables)
+  Testing: Integer(lb=0, ub=1) vs Binary
+════════════════════════════════════════════════════════════════
+
+Configuration:
+  Docker Image: nvidia/cuopt:latest-cuda13.0-py3.13
+  Container:    cuopt-pulp-mad-integer
+  Window:       1d
+  Variable:     Integer(0,1) instead of Binary
+
+Preparing workspace...
+
+Starting Docker container with GPU support...
+
+════════════════════════════════════════════════════════════════
+  Installing PuLP...
+════════════════════════════════════════════════════════════════
+
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+PuLP installed successfully!
+
+════════════════════════════════════════════════════════════════
+  Running MAD Optimization with PuLP + cuOpt
+  Variable Type: Integer(0,1) instead of Binary
+════════════════════════════════════════════════════════════════
+
+/usr/local/lib/python3.13/dist-packages/cuopt/linear_programming/data_model/data_model.py:307: UserWarning: Casting variable_lower_bounds from int64 to float64
+  super().set_variable_lower_bounds(variable_lower_bounds)
+bash: line 15:    43 Segmentation fault      (core dumped) python3.13 mad_pulp_cuopt_integer.py 1d

@@ -1,0 +1,121 @@
+Installing dependencies...
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+════════════════════════════════════════════════════════════════
+  Running Gurobi vs cuOpt Comparison
+  Both solvers in same Docker environment
+════════════════════════════════════════════════════════════════
+
+================================================================================
+  Gurobi vs cuOpt Performance Comparison
+  Using PuLP for Fair Comparison
+================================================================================
+
+Configuration:
+  Problem: MAD Portfolio Optimization
+  Stocks: 150
+  Max assets (K): 40
+  Window size: 7 periods
+  Test periods: 100
+
+Solvers:
+  Gurobi: CPU-based, Binary variables
+  cuOpt:  GPU-based, Integer(0,1) variables
+
+================================================================================
+
+Loading data...
+Data shape: (5073, 150)
+
+Problem size:
+  Constraints: 317
+  Variables: 307 (150 integers)
+
+================================================================================
+
+Running Gurobi test...
+Restricted license - for non-production use only - expires 2027-11-29
+/usr/local/lib/python3.13/dist-packages/cuopt/linear_programming/data_model/data_model.py:307: UserWarning: Casting variable_lower_bounds from int64 to float64
+  super().set_variable_lower_bounds(variable_lower_bounds)
+  Period 6: ✅ 0.012s
+  Period 7: ✅ 0.010s
+  Period 8: ✅ 0.012s
+  Period 9: ✅ 0.010s
+  ... 4/100 periods (avg: 0.011s)
+  Period 10: ✅ 0.012s
+  Period 11: ✅ 0.013s
+  Period 12: ✅ 0.010s
+  Period 13: ✅ 0.011s
+  Period 14: ✅ 0.010s
+  Period 15: ✅ 0.011s
+  ... 14/100 periods (avg: 0.011s)
+  ... 24/100 periods (avg: 0.011s)
+  ... 34/100 periods (avg: 0.012s)
+  ... 44/100 periods (avg: 0.012s)
+  ... 54/100 periods (avg: 0.012s)
+  ... 64/100 periods (avg: 0.011s)
+  ... 74/100 periods (avg: 0.011s)
+  ... 84/100 periods (avg: 0.012s)
+  ... 94/100 periods (avg: 0.011s)
+
+Running cuOpt test...
+⚠️  Monitor GPU usage: nvidia-smi -l 1
+
+  Period 6: ✅ 0.446s
+  Period 7: ✅ 0.187s
+  Period 8: ✅ 0.229s
+  Period 9: ✅ 0.227s
+  ... 4/100 periods (avg: 0.272s)
+  Period 10: ✅ 0.284s
+  Period 11: ✅ 0.220s
+  Period 12: ✅ 0.480s
+  Period 13: ✅ 0.235s
+  Period 14: ✅ 0.313s
+  Period 15: ✅ 0.202s
+  ... 14/100 periods (avg: 0.281s)
+  ... 24/100 periods (avg: 0.311s)
+  ... 34/100 periods (avg: 0.312s)
+  ... 44/100 periods (avg: 0.293s)
+  ... 54/100 periods (avg: 0.280s)
+  ... 64/100 periods (avg: 0.275s)
+  ... 74/100 periods (avg: 0.272s)
+  ... 84/100 periods (avg: 0.270s)
+  ... 94/100 periods (avg: 0.266s)
+
+================================================================================
+  RESULTS
+================================================================================
+
+Gurobi (CPU-based):
+  Success rate: 100/100 (100.0%)
+  Average time: 0.0114s
+  Median time:  0.0110s
+  Std dev:      0.0021s
+  Min/Max:      0.0096s / 0.0264s
+
+cuOpt (GPU-based):
+  Success rate: 80/100 (80.0%)
+  Average time: 0.2720s
+  Median time:  0.2262s
+  Std dev:      0.1386s
+  Min/Max:      0.0754s / 0.7996s
+
+================================================================================
+  COMPARISON
+================================================================================
+
+  Gurobi is 23.77x FASTER than cuOpt
+
+  Time difference: 0.2606s per period
+  Total time saved over 100 periods: 20.62s
+
+================================================================================
+  RELIABILITY
+================================================================================
+
+  Gurobi: 100.0% success rate
+  cuOpt:  80.0% success rate
+
+  ⚠️  Gurobi is more reliable (+20 successful solves)
+
+================================================================================

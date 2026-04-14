@@ -1,0 +1,92 @@
+================================================================================
+  Mean-CVaR Portfolio Optimization - Gurobi
+  Window: 120d (120 periods)
+================================================================================
+開始時間: 2026-03-28 08:19:05
+
+載入數據: datasets/russell3000/us_stocks_30y_daily_returns.csv
+數據形狀: (7547, 1677) (7547 期 × 1677 股票)
+
+模型參數:
+  股票數: 1677
+  權重範圍: [0, 0.4]
+  最低回報: 0.0001
+  風險厭惡係數 λ: 0.5
+  CVaR 置信水平 α: 0.95
+  時間限制: 1800s
+  執行緒: 19
+
+測試單期 (period 0)...
+
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2787587
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 1800
+Set parameter Threads to value 19
+Set parameter DualReductions to value 0
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: AMD Ryzen 9 9900X 12-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 20 logical processors, using up to 19 threads
+
+Non-default parameters:
+TimeLimit  1800
+DualReductions  0
+Threads  19
+
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+Optimize a model with 122 rows, 1798 columns and 85954 nonzeros (Max)
+Model fingerprint: 0x4ed0fafa
+Model has 992 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [8e-07, 1e+00]
+  Objective range  [8e-07, 5e-01]
+  Bounds range     [4e-01, 4e-01]
+  RHS range        [1e-04, 1e+00]
+
+Presolve time: 0.01s
+Presolved: 122 rows, 1798 columns, 85954 nonzeros
+
+Concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Ordering time: 0.00s
+
+Barrier statistics:
+ Free vars  : 1
+ AA' NZ     : 7.381e+03
+ Factor NZ  : 7.503e+03 (roughly 1 MB of memory)
+ Factor Ops : 6.127e+05 (less than 1 second per iteration)
+ Threads    : 17
+
+Barrier performed 0 iterations in 0.02 seconds (0.02 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+
+Solved with dual simplex
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+     125    3.2866743e-03   0.000000e+00   0.000000e+00      0s
+
+Solved in 125 iterations and 0.02 seconds (0.03 work units)
+Optimal objective  3.286674348e-03
+================================================================================
+結果
+================================================================================
+狀態: Optimal
+求解時間: 0.02s
+建模時間: 0.00s
+變數: 1798
+約束: 122
+
+✓ 找到可行解
+目標值: 0.00328667
+期望回報: 0.004252
+CVaR: 0.001931
+VaR (ζ): 0.001931
+資產數: 32
+最大權重: 0.1770
+
+完成時間: 2026-03-28 08:19:06
+================================================================================

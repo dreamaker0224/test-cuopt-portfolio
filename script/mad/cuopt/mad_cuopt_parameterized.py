@@ -3,38 +3,44 @@
 Mean Absolute Deviation (MAD) Portfolio Optimization with Buy-in Thresholds
 NVIDIA cuOpt Implementation
 
-Model:
-    Minimize: MAD = (1/T) * Σ_t (d⁺_t + d⁻_t)
+Model (Paper Formulation - Konno & Yamazaki, 1991):
+    Minimize: MAD = (1/T) * Σ_t d_t
 
     Subject to:
-    - d⁺_t - d⁻_t = Σ_i (r_it - μ_i) * w_i,  ∀t  [EQUALITY constraint for numerical stability]
-    - Σ_i μ_i * w_i >= R_min (minimum return)
+    - d_t + Σ_i (r_it - R_i)w_i >= 0,  ∀t  [lower bound]
+    - d_t - Σ_i (r_it - R_i)w_i >= 0,  ∀t  [upper bound]
+    - Σ_i R_i * w_i >= R_min (minimum return)
     - Σ_i w_i = 1 (budget)
     - L * z_i <= w_i <= U * z_i,  ∀i (buy-in thresholds)
-    - z_i ∈ {0,1}, w_i >= 0, d⁺_t >= 0, d⁻_t >= 0
+    - z_i ∈ {0,1}, w_i >= 0, d_t >= 0
 
-Note: Using equality constraint (d⁺ - d⁻ = deviation) instead of inequality pair
-      (d >= deviation, d >= -deviation) for numerical stability in cuOpt.
-      See docs/MAD_CONSTRAINT_EQUIVALENCE_PROOF.md for mathematical proof.
+Note: Using two inequality constraints for absolute value linearization
+      as per the original paper, instead of equality constraint d+ - d- = deviation.
 
 Configuration: No cardinality constraint (K_MAX removed), U_MAX = 0.4
 """
 
+import os
+os.environ['CUDA_VISIBLE_DEVICES'] = '1'
+
 from cuopt.linear_programming.problem import Problem, INTEGER, CONTINUOUS, MINIMIZE
-from cuopt.linear_programming.solver_settings import SolverSettings
+from cuopt.linear_programming.solver_settings import SolverSettings, SolverMethod, PDLPSolverMode
+from cuopt.linear_programming.solver.solver_parameters import CUOPT_METHOD, CUOPT_PDLP_SOLVER_MODE
 import pandas as pd
 import numpy as np
 import time
 import sys
 import os
+from datetime import datetime
+from pathlib import Path
 
 # Parameters
 WINDOW_SIZES = {
-    '1d': 7,
-    '1w': 35,
-    '1m': 147,
-    '3m': 441,
-    '1y': 1764
+    '60d': 60,
+    '120d': 120,
+    '240d': 240,
+    '480d': 480,
+    '1200d': 1200,
 }
 
 # Model parameters
@@ -42,11 +48,13 @@ WINDOW_SIZES = {
 L_MIN = 0.01           # Minimum position size (buy-in threshold)
 U_MAX = 0.4            # Maximum position size (increased from 0.15)
 REQUIRED_RETURN = 0.0001  # Minimum required return
+TIME_LIMIT = 1800      # 30 minutes
+NUM_THREADS = 19
 
-DATA_FILE = '../../../datasets/sp500_2y_hourly_returns.csv'
+DATA_FILE = 'datasets/russell3000/us_stocks_30y_daily_returns.csv'
 
 def load_data():
-    """Load S&P 500 hourly returns data"""
+    """Load Russell 3000 daily returns data"""
     print(f"Loading data from {DATA_FILE}...")
     df = pd.read_csv(DATA_FILE, index_col=0, parse_dates=True)
     print(f"Data loaded: {df.shape} ({df.shape[0]} periods × {df.shape[1]} stocks)")
@@ -84,14 +92,13 @@ def solve_mad_period(period_idx, returns_window, stock_names):
     z = [problem.addVariable(vtype=INTEGER, lb=0, ub=1, name=f'z_{i}')
          for i in range(N)]
 
-    # Deviation variables - split into positive and negative parts for equality constraint
-    d_plus = [problem.addVariable(vtype=CONTINUOUS, lb=0, name=f'd_plus_{t}')
-              for t in range(T)]
-    d_minus = [problem.addVariable(vtype=CONTINUOUS, lb=0, name=f'd_minus_{t}')
-               for t in range(T)]
+    # Deviation variables - single variable for absolute value
+    # Paper formulation: d_t = |Σ_i (r_it - R_i)w_i|
+    d = [problem.addVariable(vtype=CONTINUOUS, lb=0, name=f'd_{t}')
+         for t in range(T)]
 
-    # Objective: Minimize MAD = (1/T) * Σ(d⁺ + d⁻)
-    objective = sum(d_plus[t] + d_minus[t] for t in range(T)) / T
+    # Objective: Minimize MAD = (1/T) * Σ d_t
+    objective = sum(d[t] for t in range(T)) / T
     problem.setObjective(objective, sense=MINIMIZE)
 
     # Constraints
@@ -112,24 +119,32 @@ def solve_mad_period(period_idx, returns_window, stock_names):
         problem.addConstraint(w[i] >= L_MIN * z[i], name=f'buy_in_lower_{i}')
         problem.addConstraint(w[i] <= U_MAX * z[i], name=f'buy_in_upper_{i}')
 
-    # 4. Absolute deviation constraints (EQUALITY version for numerical stability)
-    # Using d⁺ - d⁻ = deviation instead of d >= deviation, d >= -deviation
-    # This avoids the numerical instability that causes segfault in cuOpt
+    # 4. Absolute deviation constraints (PAPER FORMULATION - Two inequalities)
+    # d_t + Σ_i (r_it - R_i)w_i ≥ 0  [lower bound]
+    # d_t - Σ_i (r_it - R_i)w_i ≥ 0  [upper bound]
+    # At optimum: d_t = |Σ_i (r_it - R_i)w_i|
     for t in range(T):
         portfolio_deviation = sum(
             (returns_array[t, i] - avg_returns[i]) * w[i]
             for i in range(N)
         )
-        # Single equality constraint: d⁺[t] - d⁻[t] = portfolio_deviation
-        # At optimum: d⁺ + d⁻ = |portfolio_deviation|
+        # Lower bound: d_t ≥ -portfolio_deviation
         problem.addConstraint(
-            d_plus[t] - d_minus[t] == portfolio_deviation,
-            name=f'dev_{t}'
+            d[t] + portfolio_deviation >= 0,
+            name=f'dev_lower_{t}'
+        )
+        # Upper bound: d_t ≥ portfolio_deviation
+        problem.addConstraint(
+            d[t] - portfolio_deviation >= 0,
+            name=f'dev_upper_{t}'
         )
 
-    # Solver settings
+    # Solver settings (PDLP algorithm)
     settings = SolverSettings()
-    settings.set_parameter("time_limit", 300)  # 5 minutes
+    settings.set_parameter(CUOPT_METHOD, SolverMethod.PDLP)
+    settings.set_parameter(CUOPT_PDLP_SOLVER_MODE, PDLPSolverMode.Stable2)
+    settings.set_parameter("time_limit", TIME_LIMIT)
+    settings.set_parameter("num_cpu_threads", NUM_THREADS)
 
     # Solve
     problem.solve(settings)
@@ -139,168 +154,163 @@ def solve_mad_period(period_idx, returns_window, stock_names):
     # Extract results
     status = problem.Status.name
 
-    if status == "Optimal":
-        weights = np.array([w[i].getValue() for i in range(N)])
-        selections = np.array([z[i].getValue() for i in range(N)])
-        num_assets = int(np.sum(selections > 0.5))
-        portfolio_return = np.sum(avg_returns * weights)
-        mad_value = problem.ObjValue
+    result = {
+        'period': period_idx,
+        'status': status,
+        'solve_time': solve_time,
+    }
 
-        results = {
-            'period': period_idx,
-            'status': 'optimal',
-            'objective': mad_value,
-            'portfolio_return': portfolio_return,
-            'num_assets': num_assets,
-            'solve_time': solve_time,
-            'weights': weights,
-            'selections': selections
-        }
+    if status in ["Optimal", "FeasibleFound", "TimeLimit"]:
+        try:
+            weights = np.array([w[i].getValue() for i in range(N)])
+
+            # Check if we have a valid feasible solution
+            has_solution = not np.any(np.isnan(weights)) and np.sum(weights) > 1e-6
+
+            if not has_solution:
+                result['has_solution'] = False
+                return result
+
+            selections = np.array([z[i].getValue() for i in range(N)])
+            num_assets = int(np.sum(selections > 0.5))
+            portfolio_return = np.sum(avg_returns * weights)
+            mad_value = problem.ObjValue
+
+            result.update({
+                'objective': mad_value,
+                'portfolio_return': portfolio_return,
+                'num_assets': num_assets,
+                'weights': weights,
+                'selections': selections,
+                'has_solution': True
+            })
+        except Exception as e:
+            result['error'] = str(e)
+            result['has_solution'] = False
     else:
-        results = {
-            'period': period_idx,
-            'status': f'non-optimal ({status})',
-            'solve_time': solve_time
-        }
+        result['has_solution'] = False
 
-    return results
+def run_optimization(window_name, window_size, output_dir=None):
+    """Run MAD optimization for single period test (period 0)"""
 
-def run_optimization(window_name, window_size, output_dir='../../../results/cuopt/MAD'):
-    """Run MAD optimization for all periods with sliding window"""
+    # Create output directory (use absolute path based on script location)
+    if output_dir is None:
+        script_dir = Path(__file__).resolve().parent
+        output_dir = script_dir.parent.parent.parent / 'results' / 'mad' / 'cuopt'
 
-    print("=" * 80)
-    print(f"  Mean Absolute Deviation Portfolio Optimization - cuOpt")
-    print(f"  Window: {window_name} ({window_size} periods)")
-    print("=" * 80)
-    print()
-
-    # Create output directory
     os.makedirs(output_dir, exist_ok=True)
 
-    # Load data
-    df = load_data()
-    stock_names = df.columns.tolist()
-    N = len(stock_names)
-    M = len(df)
+    # Open output file for logging all output
+    output_file = Path(output_dir) / f"mad_cuopt_{window_name}.txt"
 
-    print(f"\nModel parameters:")
-    print(f"  Stocks: {N}")
-    print(f"  Max assets (K): {K_MAX}")
-    print(f"  Buy-in range: [{L_MIN}, {U_MAX}]")
-    print(f"  Min return: {REQUIRED_RETURN}")
-    print()
+    with open(output_file, 'w', encoding='utf-8') as f:
+        # Tee-like class to write to both file and stdout/stderr
+        class Tee:
+            def __init__(self, file, console):
+                self.file = file
+                self.console = console
 
-    num_periods = M - window_size
-    print(f"Optimizing {num_periods} periods...")
-    print()
+            def write(self, message):
+                self.file.write(message)
+                self.file.flush()
+                self.console.write(message)
+                self.console.flush()
 
-    # Run optimization
-    results = []
-    overall_start = time.time()
+            def flush(self):
+                self.file.flush()
+                self.console.flush()
 
-    for period_idx in range(num_periods):
-        start_idx = period_idx
-        end_idx = start_idx + window_size
-
-        if end_idx > M:
-            break
-
-        returns_window = df.iloc[start_idx:end_idx]
+        # Redirect stdout and stderr to both file and console
+        original_stdout = sys.stdout
+        original_stderr = sys.stderr
+        sys.stdout = Tee(f, original_stdout)
+        sys.stderr = Tee(f, original_stderr)
 
         try:
-            # Solve for this period
-            result = solve_mad_period(period_idx, returns_window, stock_names)
-            results.append(result)
+            print("=" * 80)
+            print(f"  Mean Absolute Deviation Portfolio Optimization - cuOpt (PDLP)")
+            print(f"  Window: {window_name} ({window_size} periods)")
+            print("=" * 80)
+            print(f"開始時間: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+            print()
 
-            # Progress update
-            if (period_idx + 1) % 100 == 0 or period_idx == 0:
-                elapsed = time.time() - overall_start
-                avg_time = elapsed / (period_idx + 1)
-                eta = avg_time * (num_periods - period_idx - 1)
+            # Load data
+            print(f"Loading data from {DATA_FILE}...")
+            df = pd.read_csv(DATA_FILE, index_col=0, parse_dates=True)
+            stock_names = df.columns.tolist()
+            N = len(stock_names)
+            M = len(df)
+            print(f"Data loaded: {df.shape} ({df.shape[0]} periods × {df.shape[1]} stocks)")
 
-                print(f"Period {period_idx + 1}/{num_periods} | "
-                      f"Status: {result['status']} | "
-                      f"Time: {result['solve_time']:.3f}s | "
-                      f"ETA: {eta/60:.1f}min")
+            print(f"\nModel parameters:")
+            print(f"  Stocks: {N}")
+            print(f"  Buy-in range: [{L_MIN}, {U_MAX}]")
+            print(f"  Min return: {REQUIRED_RETURN}")
+            print(f"  Algorithm: PDLP (Stable2)")
+            print(f"  Time limit: {TIME_LIMIT}s")
+            print(f"  Threads: {NUM_THREADS}")
+            print()
 
-        except Exception as e:
-            print(f"Period {period_idx + 1}: ERROR - {str(e)}")
-            results.append({
-                'period': period_idx,
-                'status': f'error: {str(e)}',
-                'solve_time': 0
-            })
-            # Continue to next period instead of stopping
-            continue
+            # Test single period (period 0)
+            print(f"Testing single period (period 0)...")
+            print()
 
-    total_time = time.time() - overall_start
+            start_idx = 0
+            end_idx = start_idx + window_size
 
-    # Summary
-    print()
-    print("=" * 80)
-    print("  Optimization Summary")
-    print("=" * 80)
+            if end_idx > M:
+                print(f"✗ Error: Window size {window_size} exceeds data length {M}")
+                return {
+                    'status': 'Error',
+                    'error': f'Window size exceeds data length'
+                }
 
-    optimal_count = sum(1 for r in results if r['status'] == 'optimal')
-    success_rate = optimal_count / len(results) * 100 if len(results) > 0 else 0
+            returns_window = df.iloc[start_idx:end_idx]
 
-    print(f"Total periods: {len(results)}")
-    print(f"Optimal solutions: {optimal_count} ({success_rate:.1f}%)")
-    print(f"Total time: {total_time:.2f}s ({total_time/60:.2f} minutes)")
-    if len(results) > 0:
-        print(f"Average time per period: {total_time/len(results):.3f}s")
+            try:
+                result = solve_mad_period(0, returns_window, stock_names)
 
-    # Save results to Excel
-    output_file = f"{output_dir}/mad_cuopt_{window_name}.xlsx"
+                # Print results
+                print("=" * 80)
+                print("Results")
+                print("=" * 80)
 
-    if optimal_count > 0:
-        # Create summary DataFrame
-        summary_data = []
-        for r in results:
-            if r['status'] == 'optimal':
-                summary_data.append({
-                    'Period': r['period'],
-                    'MAD': r['objective'],
-                    'Return': r['portfolio_return'],
-                    'Num_Assets': r['num_assets'],
-                    'Solve_Time': r['solve_time']
-                })
+                status = result['status']
+                solve_time = result['solve_time']
 
-        summary_df = pd.DataFrame(summary_data)
+                print(f"Status: {status}")
+                print(f"Solve time: {solve_time:.2f}s")
 
-        # Create weights DataFrame
-        weights_data = []
-        for r in results:
-            if r['status'] == 'optimal':
-                row_dict = {'Period': r['period']}
-                for i, stock in enumerate(stock_names):
-                    if r['weights'][i] > 1e-6:
-                        row_dict[stock] = r['weights'][i]
-                weights_data.append(row_dict)
+                # Check if solution found
+                has_solution = result.get('has_solution', 'objective' in result)
+                if not has_solution:
+                    print(f"\n⚠️ No feasible solution found")
+                elif 'objective' in result:
+                    print(f"\n✓ Feasible solution found")
+                    print(f"MAD: {result['objective']:.8f}")
+                    print(f"Return: {result['portfolio_return']:.6f}")
+                    print(f"Num Assets: {result['num_assets']}")
 
-        weights_df = pd.DataFrame(weights_data).fillna(0)
+                if 'error' in result:
+                    print(f"\n⚠️ Error: {result['error']}")
 
-        # Write to Excel
-        with pd.ExcelWriter(output_file, engine='openpyxl') as writer:
-            summary_df.to_excel(writer, sheet_name='Summary', index=False)
-            weights_df.to_excel(writer, sheet_name='Weights', index=False)
+            except Exception as e:
+                print(f"✗ Test failed: {e}")
+                result = {
+                    'status': 'Error',
+                    'error': str(e)
+                }
 
-        print(f"\nResults saved to: {output_file}")
+            print()
+            print(f"完成時間: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+            print("=" * 80)
 
-        # Statistics
-        print()
-        print("Portfolio statistics:")
-        print(f"  Average MAD: {summary_df['MAD'].mean():.6f}")
-        print(f"  Average return: {summary_df['Return'].mean():.6f}")
-        print(f"  Average number of assets: {summary_df['Num_Assets'].mean():.1f}")
-        print(f"  Min/Max assets: {summary_df['Num_Assets'].min()}/{summary_df['Num_Assets'].max()}")
-    else:
-        print("\n⚠️ No optimal solutions found!")
+        finally:
+            # Restore stdout and stderr
+            sys.stdout = original_stdout
+            sys.stderr = original_stderr
 
-    print()
-    print("=" * 80)
-
-    return results
+    return result
 
 def main():
     if len(sys.argv) < 2:

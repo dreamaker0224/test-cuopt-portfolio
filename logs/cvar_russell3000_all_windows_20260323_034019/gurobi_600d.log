@@ -1,0 +1,74 @@
+================================================================================
+CVaR Gurobi 測試 - Russell 3000 (600d 窗口)
+================================================================================
+測試時間: 2026-03-23 03:40:27
+
+Stocks (N): 974, Scenarios (T): 600
+Variables: 1575, Constraints: 602
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2787587
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 1800
+Set parameter Threads to value 10
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: AMD Ryzen 9 9900X 12-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 20 logical processors, using up to 10 threads
+
+Non-default parameters:
+TimeLimit  1800
+Threads  10
+
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+Optimize a model with 602 rows, 1575 columns and 466842 nonzeros (Min)
+Model fingerprint: 0xfeae23cc
+Model has 601 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [3e-06, 1e+00]
+  Objective range  [3e-02, 1e+00]
+  Bounds range     [4e-01, 4e-01]
+  RHS range        [1e-04, 1e+00]
+
+Presolve time: 0.06s
+Presolved: 602 rows, 1575 columns, 466842 nonzeros
+
+Concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Ordering time: 0.00s
+
+Barrier statistics:
+ Free vars  : 1
+ AA' NZ     : 1.809e+05
+ Factor NZ  : 1.815e+05 (roughly 2 MB of memory)
+ Factor Ops : 7.290e+07 (less than 1 second per iteration)
+ Threads    : 8
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   3.27874588e+00 -3.89600000e+01  1.60e+02 1.00e+00  2.98e-02     0s
+   1   1.76532787e+00 -3.93324028e+00  9.13e-01 2.38e-03  1.85e-03     0s
+   2   1.56488282e-01 -1.93358613e-02  7.75e-02 7.24e-08  5.63e-05     0s
+   3   2.02239784e-02 -2.82139392e-03  5.90e-03 1.62e-08  7.33e-06     0s
+   4   7.09265793e-03 -6.30246834e-04  1.31e-03 7.80e-09  2.46e-06     0s
+
+Barrier performed 4 iterations in 0.18 seconds (0.51 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+
+Solved with dual simplex
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+     929    3.0126273e-04   0.000000e+00   0.000000e+00      0s
+
+Solved in 929 iterations and 0.19 seconds (0.61 work units)
+Optimal objective  3.012627311e-04
+
+Status: 2, Solve Time: 0.19s
+Objective: 0.000301
+CVaR: 0.000299
+Return: 0.000100 (0.0100%)
+Assets: 95
+Build: 1.20s, Solve: 0.19s
+Iterations: 929

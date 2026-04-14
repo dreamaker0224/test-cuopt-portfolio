@@ -1,0 +1,157 @@
+$AHR: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1707316200 and endTime=1773644854. The requested range must be within the last 730 days.")
+
+1 Failed download:
+['AHR']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1707316200 and endTime=1773644854. The requested range must be within the last 730 days.")
+$BTSG: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1706279400 and endTime=1773644860. The requested range must be within the last 730 days.")
+
+1 Failed download:
+['BTSG']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1706279400 and endTime=1773644860. The requested range must be within the last 730 days.")
+$CAVA: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1686835800 and endTime=1773644865. The requested range must be within the last 730 days.")
+$CART: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1695130200 and endTime=1773644865. The requested range must be within the last 730 days.")
+
+2 Failed downloads:
+['CAVA']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1686835800 and endTime=1773644865. The requested range must be within the last 730 days.")
+['CART']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1695130200 and endTime=1773644865. The requested range must be within the last 730 days.")
+$FTRE: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1686922200 and endTime=1773644874. The requested range must be within the last 730 days.")
+
+1 Failed download:
+['FTRE']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1686922200 and endTime=1773644874. The requested range must be within the last 730 days.")
+$KNF: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1686058200 and endTime=1773644882. The requested range must be within the last 730 days.")
+$KGS: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1688045400 and endTime=1773644883. The requested range must be within the last 730 days.")
+$KVUE: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1683207000 and endTime=1773644884. The requested range must be within the last 730 days.")
+
+3 Failed downloads:
+['KNF']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1686058200 and endTime=1773644882. The requested range must be within the last 730 days.")
+['KGS']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1688045400 and endTime=1773644883. The requested range must be within the last 730 days.")
+['KVUE']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1683207000 and endTime=1773644884. The requested range must be within the last 730 days.")
+$NATL: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1697031000 and endTime=1773644888. The requested range must be within the last 730 days.")
+
+1 Failed download:
+['NATL']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1697031000 and endTime=1773644888. The requested range must be within the last 730 days.")
+$PHIN: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1687959000 and endTime=1773644893. The requested range must be within the last 730 days.")
+
+1 Failed download:
+['PHIN']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1687959000 and endTime=1773644893. The requested range must be within the last 730 days.")
+$SEZL: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1694611800 and endTime=1773644900. The requested range must be within the last 730 days.")
+
+1 Failed download:
+['SEZL']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1694611800 and endTime=1773644900. The requested range must be within the last 730 days.")
+$TLN: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1685712600 and endTime=1773644905. The requested range must be within the last 730 days.")
+
+1 Failed download:
+['TLN']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1685712600 and endTime=1773644905. The requested range must be within the last 730 days.")
+$VLTO: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1696426200 and endTime=1773644909. The requested range must be within the last 730 days.")
+$WS: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1701181800 and endTime=1773644910. The requested range must be within the last 730 days.")
+$VSTS: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1695821400 and endTime=1773644911. The requested range must be within the last 730 days.")
+
+3 Failed downloads:
+['VLTO']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1696426200 and endTime=1773644909. The requested range must be within the last 730 days.")
+['WS']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1701181800 and endTime=1773644910. The requested range must be within the last 730 days.")
+['VSTS']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1695821400 and endTime=1773644911. The requested range must be within the last 730 days.")
+======================================================================
+S&P 系列數據補充下載
+======================================================================
+時間: 2026-03-16 07:07
+
+讀取現有數據: ./datasets/russell3000/russell3000_2y_hourly_returns.csv
+  現有股票數: 966
+  時間點數: 5074
+
+
+獲取 S&P 500...
+  ✓ S&P 500: 503 支
+
+獲取 S&P 400 Mid Cap...
+  ✓ S&P 400 Mid Cap: 400 支
+
+獲取 S&P 600 Small Cap...
+  ✓ S&P 600 Small Cap: 603 支
+
+總共獲取: 1506 個 Ticker
+來源: S&P 500: 503 支, S&P 400 Mid Cap: 400 支, S&P 600 Small Cap: 603 支
+
+排除已有股票後: 662 支需要下載
+
+======================================================================
+開始下載新股票數據
+======================================================================
+
+批次 1/14 (1-50):
+  成功: 49/50
+  累計: 49/50
+
+批次 2/14 (51-100):
+  成功: 49/50
+  累計: 98/100
+
+批次 3/14 (101-150):
+  成功: 48/50
+  累計: 146/150
+
+批次 4/14 (151-200):
+  成功: 50/50
+  累計: 196/200
+
+批次 5/14 (201-250):
+  成功: 49/50
+  累計: 245/250
+
+批次 6/14 (251-300):
+  成功: 50/50
+  累計: 295/300
+
+批次 7/14 (301-350):
+  成功: 47/50
+  累計: 342/350
+
+批次 8/14 (351-400):
+  成功: 49/50
+  累計: 391/400
+
+批次 9/14 (401-450):
+  成功: 49/50
+  累計: 440/450
+
+批次 10/14 (451-500):
+  成功: 50/50
+  累計: 490/500
+
+批次 11/14 (501-550):
+  成功: 49/50
+  累計: 539/550
+
+批次 12/14 (551-600):
+  成功: 49/50
+  累計: 588/600
+
+批次 13/14 (601-650):
+  成功: 47/50
+  累計: 635/650
+
+批次 14/14 (651-662):
+  成功: 12/12
+  累計: 647/662
+
+
+======================================================================
+處理新數據
+======================================================================
+
+新數據維度: (5085, 647)
+共同時間點: 5074
+
+合併數據...
+合併後維度: (5074, 1613)
+✓ 已備份舊檔案: ./datasets/russell3000/russell3000_2y_hourly_returns_backup.csv
+✓ 已保存合併數據: ./datasets/russell3000/russell3000_2y_hourly_returns.csv
+✓ 報告: ./datasets/russell3000/russell3000_supplement_report_20260316_0708.txt
+
+======================================================================
+完成!
+======================================================================
+
+最終結果:
+  原有: 966 支
+  新增: 647 支
+  合併後: 1613 支
+  達成 2000 目標: ✗ 否 (差 387 支)

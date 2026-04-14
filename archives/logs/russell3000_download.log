@@ -1,0 +1,233 @@
+/home/justin/lab/lingo-to-cuopt-parser/script/get_data/russell3000-composition.py:38: FutureWarning: Passing literal html to 'read_html' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  tables = pd.read_html(response.text)
+/home/justin/lab/lingo-to-cuopt-parser/script/get_data/russell3000-composition.py:54: FutureWarning: Passing literal html to 'read_html' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  tables = pd.read_html(response.text)
+/home/justin/lab/lingo-to-cuopt-parser/script/get_data/russell3000-composition.py:115: FutureWarning: Passing literal html to 'read_html' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  tables = pd.read_html(response.text)
+/home/justin/lab/lingo-to-cuopt-parser/script/get_data/russell3000-composition.py:131: FutureWarning: Passing literal html to 'read_html' is deprecated and will be removed in a future version. To read from a literal string, wrap it in a 'StringIO' object.
+  tables = pd.read_html(response.text)
+$AS: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1706797800 and endTime=1773643312. The requested range must be within the last 730 days.")
+$ARM: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1694698200 and endTime=1773643312. The requested range must be within the last 730 days.")
+
+2 Failed downloads:
+['AS']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1706797800 and endTime=1773643312. The requested range must be within the last 730 days.")
+['ARM']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1694698200 and endTime=1773643312. The requested range must be within the last 730 days.")
+$BIRK: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1697031000 and endTime=1773643317. The requested range must be within the last 730 days.")
+
+1 Failed download:
+['BIRK']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1697031000 and endTime=1773643317. The requested range must be within the last 730 days.")
+$CART: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1695130200 and endTime=1773643321. The requested range must be within the last 730 days.")
+$CAVA: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1686835800 and endTime=1773643322. The requested range must be within the last 730 days.")
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: CHX"}}}
+$CHX: possibly delisted; no price data found  (period=730d) (Yahoo error = "No data found, symbol may be delisted")
+
+3 Failed downloads:
+['CART']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1695130200 and endTime=1773643321. The requested range must be within the last 730 days.")
+['CAVA']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1686835800 and endTime=1773643322. The requested range must be within the last 730 days.")
+['CHX']: possibly delisted; no price data found  (period=730d) (Yahoo error = "No data found, symbol may be delisted")
+$KVUE: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1683207000 and endTime=1773643352. The requested range must be within the last 730 days.")
+
+1 Failed download:
+['KVUE']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1683207000 and endTime=1773643352. The requested range must be within the last 730 days.")
+$LLYVA: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1691155800 and endTime=1773643357. The requested range must be within the last 730 days.")
+$LLYVK: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1691155800 and endTime=1773643357. The requested range must be within the last 730 days.")
+
+2 Failed downloads:
+['LLYVA', 'LLYVK']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1691155800 and endTime=1773643357. The requested range must be within the last 730 days.")
+$SN: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1690810200 and endTime=1773643379. The requested range must be within the last 730 days.")
+
+1 Failed download:
+['SN']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1690810200 and endTime=1773643379. The requested range must be within the last 730 days.")
+$TLN: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1685712600 and endTime=1773643385. The requested range must be within the last 730 days.")
+
+1 Failed download:
+['TLN']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1685712600 and endTime=1773643385. The requested range must be within the last 730 days.")
+$VLTO: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1696426200 and endTime=1773643394. The requested range must be within the last 730 days.")
+
+1 Failed download:
+['VLTO']: possibly delisted; no price data found  (period=730d) (Yahoo error = "1h data not available for startTime=1696426200 and endTime=1773643394. The requested range must be within the last 730 days.")
+======================================================================
+Multi-Index 股票數據下載器
+======================================================================
+時間: 2026-03-16 06:41
+目標: 至少 2000 支股票
+時間範圍: 730d
+時間間隔: 1h
+
+
+【策略 1】嘗試獲取 Russell 1000 + Russell 2000...
+  ✓ Russell 1000: 1005 支
+  ✓ Russell 2000: 11 支
+
+【策略 3】補充 NASDAQ 100 和 Dow Jones...
+  ✓ NASDAQ 100: 101 支
+  ✓ Dow Jones 30: 30 支
+
+======================================================================
+股票列表獲取完成
+======================================================================
+初始股票數: 1026
+數據來源: Russell 1000: 1005 支, Russell 2000: 11 支, NASDAQ 100: 101 支, Dow Jones 30: 30 支
+
+✓ Ticker 列表已保存: ./datasets/russell3000/russell3000_2y_hourly_tickers.csv
+
+======================================================================
+開始下載數據 (730d, 1h)
+======================================================================
+
+批次 1/21 (1-50):
+  範圍: A 到 AMCR...
+  成功: 50/50
+  累計: 50/50 (100.0%)
+
+批次 2/21 (51-100):
+  範圍: AMD 到 AYI...
+  成功: 48/50
+  累計: 98/100 (98.0%)
+
+批次 3/21 (101-150):
+  範圍: AZO 到 C...
+  成功: 49/50
+  累計: 147/150 (98.0%)
+
+批次 4/21 (151-200):
+  範圍: CACC 到 CMCSA...
+  成功: 47/50
+  累計: 194/200 (97.0%)
+
+批次 5/21 (201-250):
+  範圍: CME 到 CVX...
+  成功: 50/50
+  累計: 244/250 (97.6%)
+
+批次 6/21 (251-300):
+  範圍: CW 到 DXCM...
+  成功: 50/50
+  累計: 294/300 (98.0%)
+
+批次 7/21 (301-350):
+  範圍: EA 到 EXR...
+  成功: 50/50
+  累計: 344/350 (98.3%)
+
+批次 8/21 (351-400):
+  範圍: F 到 GD...
+  成功: 50/50
+  累計: 394/400 (98.5%)
+
+批次 9/21 (401-450):
+  範圍: GDDY 到 HLNE...
+  成功: 50/50
+  累計: 444/450 (98.7%)
+
+批次 10/21 (451-500):
+  範圍: HLT 到 J...
+  成功: 50/50
+  累計: 494/500 (98.8%)
+
+批次 11/21 (501-550):
+  範圍: JAZZ 到 LII...
+  成功: 49/50
+  累計: 543/550 (98.7%)
+
+批次 12/21 (551-600):
+  範圍: LIN 到 MIDD...
+  成功: 48/50
+  累計: 591/600 (98.5%)
+
+批次 13/21 (601-650):
+  範圍: MKC 到 NFLX...
+  成功: 50/50
+  累計: 641/650 (98.6%)
+
+批次 14/21 (651-700):
+  範圍: NI 到 OWL...
+  成功: 50/50
+  累計: 691/700 (98.7%)
+
+批次 15/21 (701-750):
+  範圍: OXY 到 PSTG...
+  成功: 50/50
+  累計: 741/750 (98.8%)
+
+批次 16/21 (751-800):
+  範圍: PSX 到 RRC...
+  成功: 50/50
+  累計: 791/800 (98.9%)
+
+批次 17/21 (801-850):
+  範圍: RRX 到 SON...
+  成功: 49/50
+  累計: 840/850 (98.8%)
+
+批次 18/21 (851-900):
+  範圍: SPG 到 TOL...
+  成功: 49/50
+  累計: 889/900 (98.8%)
+
+批次 19/21 (901-950):
+  範圍: TOST 到 VICI...
+  成功: 50/50
+  累計: 939/950 (98.8%)
+
+批次 20/21 (951-1000):
+  範圍: VIK 到 WSO...
+  成功: 49/50
+  累計: 988/1000 (98.8%)
+
+批次 21/21 (1001-1026):
+  範圍: WST 到 ZTS...
+  成功: 26/26
+  累計: 1014/1026 (98.8%)
+
+======================================================================
+數據處理
+======================================================================
+
+合併數據...
+  初始維度: (5075, 1014)
+  移除空行後: (5075, 1014)
+  存續過濾 (>80.0% 數據): (5075, 966)
+  填補缺失後: (5075, 966)
+
+計算 Returns...
+  Returns 維度: (5074, 966)
+
+  Returns 統計:
+    平均值: 0.000083
+    標準差: 0.008332
+    最小值: -0.533829
+    最大值: 1.453125
+
+======================================================================
+保存數據
+======================================================================
+
+✓ 收盤價: ./datasets/russell3000/russell3000_2y_hourly_close.csv
+✓ Returns: ./datasets/russell3000/russell3000_2y_hourly_returns.csv
+✓ 報告: ./datasets/russell3000/russell3000_2y_hourly_report_20260316_0641.txt
+
+======================================================================
+完成!
+======================================================================
+
+數據集組成:
+  • Russell 1000: 1005 支
+  • Russell 2000: 11 支
+  • NASDAQ 100: 101 支
+  • Dow Jones 30: 30 支
+
+最終結果:
+  初始 Ticker: 1026
+  成功下載: 1014
+  最終保留: 966 支股票
+  時間點數: 5074
+  達成目標: ✗ 否 (差 1034 支)
+
+檔案位置: ./datasets/russell3000
+  - russell3000_2y_hourly_close.csv
+  - russell3000_2y_hourly_returns.csv
+  - russell3000_2y_hourly_tickers.csv
+  - russell3000_2y_hourly_report_20260316_0641.txt
+
+數據與 omega portfolio 格式一致，可直接用於優化

@@ -1,0 +1,38 @@
+Setting parameter time_limit to 1.800000e+03
+Setting parameter num_cpu_threads to 10
+Setting parameter log_to_console to true
+Setting parameter mip_relative_gap to 1.000000e-02
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 8.66 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 3596 constraints, 3834 variables (1677 integers), and 413022 nonzeros
+Problem scaling:
+Objective coefficents range:          [4e-03, 4e-03]
+Constraint matrix coefficients range: [2e-19, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 1e+00]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 3596 constraints, 3834 variables, 225042 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 0 constraints, 240 variables, 188224 nonzeros
+Presolved problem: 3596 constraints, 3594 variables, 224798 nonzeros
+Papilo presolve time: 0.14
+Objective offset 0.000000 scaling_factor 1.000000
+Model fingerprint: 0x9ac9501
+Running presolve!
+After cuOpt presolve: 3596 constraints, 3594 variables, objective offset 0.000000.
+cuOpt presolve time: 1.13
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +0.0000000000000000e+00       2 1.00000000e+00 0.00e+00 1.33
+    1 +0.0000000000000000e+00      84 1.60403126e+00 0.00e+00 1.33
+ 1000 +0.0000000000000000e+00       3 1.36000000e+00 0.00e+00 1.46

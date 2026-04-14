@@ -1,0 +1,65 @@
+========== 開始時間: 2026-03-24 07:14:16 ==========
+================================================================================
+  Mean Absolute Deviation Portfolio Optimization - cuOpt (PDLP)
+  Window: 480d (480 periods)
+================================================================================
+開始時間: 2026-03-24 07:14:17
+
+Loading data from datasets/russell3000/us_stocks_30y_daily_returns.csv...
+Data loaded: (7547, 1677) (7547 periods × 1677 stocks)
+
+Model parameters:
+  Stocks: 1677
+  Buy-in range: [0.01, 0.4]
+  Min return: 0.0001
+  Algorithm: PDLP (Stable2)
+  Time limit: 1800s
+  Threads: 19
+
+Testing single period (period 0)...
+
+Setting parameter method to 1
+Setting parameter pdlp_solver_mode to 1
+Setting parameter time_limit to 1.800000e+03
+Setting parameter num_cpu_threads to 19
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 12.03 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: ffffffbdfffffffaffffffb7ffffff8e-fff
+
+Solving a problem with 4316 constraints, 3834 variables (1677 integers), and 1620942 nonzeros
+Problem scaling:
+Objective coefficents range:          [2e-03, 2e-03]
+Constraint matrix coefficients range: [4e-07, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 1e+00]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 4316 constraints, 3834 variables, 917490 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 0 constraints, 0 variables, 703452 nonzeros
+Presolved problem: 4316 constraints, 3834 variables, 917490 nonzeros
+Papilo presolve time: 0.36
+Objective offset 0.000000 scaling_factor 1.000000
+Model fingerprint: 0x43a98616
+Running presolve!
+After cuOpt presolve: 4316 constraints, 3834 variables, objective offset 0.000000.
+cuOpt presolve time: 1.73
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +0.0000000000000000e+00       2 1.00000001e+00 0.00e+00 2.23
+    1 +0.0000000000000000e+00     483 2.31772965e+00 0.00e+00 2.23
+
+========== 結束時間: 2026-03-24 07:14:24 ==========
+Exit Code: 139
+耗時: 8s
+
+✗ 480d 失敗 (exit code: 139)
+========== 系統日誌 ==========
+=============================

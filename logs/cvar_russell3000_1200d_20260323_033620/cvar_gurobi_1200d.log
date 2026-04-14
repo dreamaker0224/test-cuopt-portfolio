@@ -1,0 +1,148 @@
+================================================================================
+CVaR Gurobi 測試 - Russell 3000 (1200d 窗口，過濾零回報股票)
+================================================================================
+測試時間: 2026-03-23 03:36:23
+⏱️  Time Limit: 1800s (30 分鐘)
+
+📥 Loading Russell 3000 data...
+✅ Data loaded: 7547 天 × 1677 股票
+
+🔍 Filtering stocks...
+   原始股票數: 1677
+   過濾後股票數: 1107
+   移除零回報股票: 570
+
+📊 Problem Configuration:
+   Training window: 1996-03-15 00:00:00 to 2000-12-13 00:00:00
+   Stocks (N): 1107
+   Scenarios (T): 1200
+   Confidence level (α): 0.95
+   Weight bounds: [0.0, 0.4]
+   Minimum return: 0.0001
+
+📐 Problem Size:
+   Variables: 2308 (1107 weights + 1 VaR + 1200 scenarios)
+   Constraints: 1202 (1200 CVaR + 1 budget + 1 min return)
+
+🚀 Building CVaR model (LP)...
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2787587
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 1800
+Set parameter Threads to value 10
+   Creating variables...
+   Setting objective...
+   Adding constraints...
+      Adding CVaR constraints (T=1200)...
+         Progress: 200/1200 constraints added
+         Progress: 400/1200 constraints added
+         Progress: 600/1200 constraints added
+         Progress: 800/1200 constraints added
+         Progress: 1000/1200 constraints added
+         Progress: 1200/1200 constraints added
+
+✅ Model built in 3.22s
+
+🔍 Solving with Gurobi...
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: AMD Ryzen 9 9900X 12-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 20 logical processors, using up to 10 threads
+
+Non-default parameters:
+TimeLimit  1800
+Threads  10
+
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+Optimize a model with 1202 rows, 2308 columns and 1023178 nonzeros (Min)
+Model fingerprint: 0xe965ae34
+Model has 1201 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e-06, 1e+00]
+  Objective range  [2e-02, 1e+00]
+  Bounds range     [4e-01, 4e-01]
+  RHS range        [1e-04, 1e+00]
+
+Presolve time: 0.15s
+Presolved: 1202 rows, 2308 columns, 1023178 nonzeros
+
+Concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Ordering time: 0.02s
+
+Barrier statistics:
+ Free vars  : 1
+ AA' NZ     : 7.218e+05
+ Factor NZ  : 7.230e+05 (roughly 7 MB of memory)
+ Factor Ops : 5.796e+08 (less than 1 second per iteration)
+ Threads    : 8
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   2.36093628e+00 -4.42800000e+01  1.31e+02 1.00e+00  2.19e-02     0s
+   1   1.67087175e+00 -2.11258215e+00  1.41e+00 9.04e-03  8.98e-04     0s
+   2   4.94883238e-02 -3.35370558e-02  1.03e-02 2.37e-09  1.81e-05     0s
+   3   3.31360393e-02 -2.22942413e-02  6.36e-03 9.51e-09  1.20e-05     0s
+
+Barrier performed 3 iterations in 0.42 seconds (1.67 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+
+Solved with dual simplex
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    1348    4.7685598e-04   0.000000e+00   0.000000e+00      0s
+
+Solved in 1348 iterations and 0.43 seconds (1.49 work units)
+Optimal objective  4.768559815e-04
+
+================================================================================
+📊 Results
+================================================================================
+Status Code: 2
+Status: Optimal
+Solve Time: 0.44s
+
+📈 Solution Quality:
+   Objective: 0.000477
+   VaR (α=0.95): 0.000248
+   CVaR (empirical): 0.000466
+   Expected Return: 0.000100 (0.0100%)
+   Total Weight: 1.000000
+   Number of Assets: 96
+
+📊 Portfolio Concentration:
+   Max position: 0.4000 (40.00%)
+   Positions > 1%: 4
+   Positions > 5%: 3
+   Positions > 10%: 2
+
+📌 Top 10 Holdings:
+   IOO: 0.4000 (40.00%)
+   FLR: 0.4000 (40.00%)
+   ILV: 0.0803 (8.03%)
+   DAP: 0.0158 (1.58%)
+   ITGR: 0.0063 (0.63%)
+   ASR: 0.0050 (0.50%)
+   CWW: 0.0047 (0.47%)
+   CFFN: 0.0044 (0.44%)
+   CUK: 0.0044 (0.44%)
+   NOM: 0.0037 (0.37%)
+
+🎯 Status: ✅ Optimal
+
+⚡ Performance:
+   Model build time: 3.22s
+   Solve time: 0.44s
+   Total time: 3.66s
+   Time/constraint: 0.364 ms
+
+🔢 Gurobi Statistics:
+   Simplex iterations: 1348
+   Barrier iterations: 0
+
+================================================================================
+測試完成: 2026-03-23 03:36:27
+================================================================================

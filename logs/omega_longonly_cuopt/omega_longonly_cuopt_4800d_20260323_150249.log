@@ -1,0 +1,88 @@
+Setting parameter time_limit to 1.800000e+02
+Setting parameter num_cpu_threads to 10
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 8.83 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 8157 constraints, 8155 variables (1677 integers), and 8070940 nonzeros
+Problem scaling:
+Objective coefficents range:          [1e+00, 1e+00]
+Constraint matrix coefficients range: [7e-08, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 1e+00]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 8157 constraints, 8155 variables, 5968812 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 0 constraints, 1 variables, 2102129 nonzeros
+Presolved problem: 8157 constraints, 8154 variables, 5968811 nonzeros
+Papilo presolve time: 3.34
+Objective offset 0.000500 scaling_factor -1.000000
+Model fingerprint: 0x9f1e0a2d
+Running presolve!
+After cuOpt presolve: 8157 constraints, 8154 variables, objective offset 0.000500.
+cuOpt presolve time: 8.93
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +1.9085352916666662e-01    3680 5.02422733e+05 0.00e+00 13.15
+    1 +1.9057656458333339e-01    3534 4.63489108e+00 0.00e+00 13.17
+ 1000 +1.8913557246264182e-01    2571 1.39291651e+03 1.00e-07 13.74
+ 2000 +1.8905791721921850e-01    2535 4.74166127e+01 0.00e+00 14.70
+ 3000 +1.8903013447910205e-01    2687 1.95580482e+03 1.00e-07 16.01
+ 4000 +1.8895797695082167e-01    2702 3.85840362e+01 9.35e-08 17.70
+ 5000 +1.8889010959236471e-01    2790 3.82787485e+03 0.00e+00 19.58
+ 6000 +1.8889657828804843e-01    2672 4.33931165e+03 1.00e-07 21.51
+ 7000 +1.8886082120361988e-01    2321 5.36866123e+01 0.00e+00 23.66
+ 8000 +1.8884879309832628e-01    2243 7.58651518e+00 1.00e-07 25.76
+ 9000 +1.8949916541182490e-01    2870 4.69416317e+06 0.00e+00 83.55
+10000 +1.8949916541179462e-01    3046 4.45225133e+06 0.00e+00 176.90
+
+
+Root relaxation returned: TIME_LIMIT
+
+
+Time limit reached. Stopping the solver...
+Explored 0 nodes in 183.72s.
+Absolute Gap inf Objective -inf Upper Bound inf
+================================================================================
+  Omega Ratio Portfolio Optimization (Long-Only) - cuOpt
+  Window: 4800d (4800 periods)
+================================================================================
+開始時間: 2026-03-23 15:10:41
+
+載入數據: ../../../datasets/russell3000/us_stocks_30y_daily_returns.csv
+數據形狀: (7547, 1677) (7547 期 × 1677 股票)
+
+模型參數:
+  股票數: 1677
+  買入範圍: [0.01, 0.4]
+  最低回報: 0.001
+  時間限制: 180s
+  執行緒: 10
+
+測試單期 (period 0)...
+
+================================================================================
+結果
+================================================================================
+狀態: TimeLimit
+求解時間: 193.67s
+建模時間: 0.00s
+變數: 8155 (整數: 1677)
+約束: 8157
+
+Omega: nan
+回報率: nan
+資產數: 0
+最大權重: nan
+MIP Gap: N/A (cuOpt 不提供)
+
+完成時間: 2026-03-23 15:14:17
+================================================================================

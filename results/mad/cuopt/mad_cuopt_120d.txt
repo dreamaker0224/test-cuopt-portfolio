@@ -1,0 +1,26 @@
+================================================================================
+  Mean Absolute Deviation Portfolio Optimization - cuOpt (PDLP)
+  Window: 120d (120 periods)
+================================================================================
+開始時間: 2026-03-24 06:14:12
+
+Loading data from datasets/russell3000/us_stocks_30y_daily_returns.csv...
+Data loaded: (7547, 1677) (7547 periods × 1677 stocks)
+
+Model parameters:
+  Stocks: 1677
+  Buy-in range: [0.01, 0.4]
+  Min return: 0.0001
+  Algorithm: PDLP (Stable2)
+  Time limit: 1800s
+  Threads: 19
+
+Testing single period (period 0)...
+
+================================================================================
+Results
+================================================================================
+✗ Test failed: 'NoneType' object is not subscriptable
+
+完成時間: 2026-03-24 06:44:13
+================================================================================

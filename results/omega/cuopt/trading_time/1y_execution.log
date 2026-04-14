@@ -1,0 +1,103 @@
+Setting parameter time_limit to 3.000000e+02
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 0.34 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 4048 constraints, 5465 variables (946 integers), and 1602101 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [8e-08, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 4048 constraints, 5465 variables, 1585317 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 2 constraints, 2 variables, 19412 nonzeros
+Presolved problem: 4046 constraints, 5463 variables, 1582689 nonzeros
+Papilo presolve time: 1.08
+Objective offset 0.000500 scaling_factor -1.000000
+Model fingerprint: 0xef5742b1
+Running presolve!
+After cuOpt presolve: 4046 constraints, 5463 variables, objective offset 0.000500.
+cuOpt presolve time: 5.44
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +2.9933029846220247e-02    1112 1.22303685e+05 0.00e+00 7.16
+    1 +2.9324244438779769e-02     845 1.47954942e+00 0.00e+00 7.17
+ 1000 +2.8341145767668611e-02     741 6.47574560e+01 0.00e+00 7.42
+Failed to remove perturbation of 3.62e-05.
+
+
+Root relaxation solution found in 1785 iterations and 0.64s by Dual Simplex
+Root relaxation objective -9.22148282e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    -9.221484e-04       31      0   1.8e+03        -        7.80
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 23
+Size with cuts : 4047 constraints, 9510 variables, 1490598184 nonzeros
+Strong branching using 19 threads and 31 fractional variables
+Strong branching completed in 0.48s
+Exploring the B&B tree using 19 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+H                            -1.365248e-03    -9.221484e-04                                32.5%      9.06
+D        161          159    -9.442026e-04    -9.221480e-04        0     40   1.1e+02       2.3%     17.11
+D        168          148    -9.440818e-04    -9.221480e-04        0     42   1.1e+02       2.3%     17.68
+D        170          150    -9.438639e-04    -9.221480e-04        0     40   1.1e+02       2.3%     18.12
+D        177          153    -9.427172e-04    -9.221480e-04        0     38   1.0e+02       2.2%     19.37
+D        181          153    -9.421908e-04    -9.221480e-04        0     42   1.0e+02       2.1%     20.19
+D        181          153    -9.419052e-04    -9.221480e-04        0     42   1.0e+02       2.1%     20.34
+D        186          156    -9.415229e-04    -9.221507e-04        0     41   1.0e+02       2.1%     20.69
+D        215          183    -9.369029e-04    -9.221507e-04        0     39   1.0e+02       1.6%     21.83
+D        235          194    -9.368193e-04    -9.221507e-04        0     41   1.0e+02       1.6%     22.24
+D        366          221    -9.338885e-04    -9.221507e-04        0     34   8.9e+01       1.3%     25.20
+D        479          256    -9.334768e-04    -9.221507e-04        0     47   8.6e+01       1.2%     28.04
+D        510          261    -9.332589e-04    -9.221507e-04        0     36   8.4e+01       1.2%     28.72
+D        524          262    -9.330305e-04    -9.221507e-04        0     38   8.4e+01       1.2%     29.29
+D        540          268    -9.309167e-04    -9.221507e-04        0     40   8.4e+01       0.9%     30.38
+D        554          274    -9.308059e-04    -9.221507e-04        0     39   8.3e+01       0.9%     31.05
+D        582          284    -9.306963e-04    -9.221507e-04        0     36   8.4e+01       0.9%     32.09
+D        657          305    -9.272943e-04    -9.221507e-04        0     35   8.1e+01       0.6%     34.43
+D        661          298    -9.272083e-04    -9.221507e-04        0     35   8.0e+01       0.5%     34.59
+D        671          306    -9.270139e-04    -9.221507e-04        0     35   8.0e+01       0.5%     35.04
+D        685          306    -9.269456e-04    -9.221507e-04        0     36   8.0e+01       0.5%     36.05
+D        689          306    -9.269043e-04    -9.221507e-04        0     33   8.0e+01       0.5%     36.50
+D        695          308    -9.237247e-04    -9.221507e-04        0     32   7.9e+01       0.2%     36.98
+D        703          304    -9.236387e-04    -9.221507e-04        0     32   7.9e+01       0.2%     37.21
+         736          311    -9.236387e-04    -9.221507e-04       14     17   7.8e+01       0.2%     38.47
+D        738          311    -9.235103e-04    -9.221507e-04        0     32   7.8e+01       0.1%     39.50
+D        746          317    -9.225963e-04    -9.221507e-04        0     31   7.8e+01       0.0%     40.01
+D        749          310    -9.225963e-04    -9.221507e-04        0     31   7.8e+01       0.0%     40.16
+D        799          323    -9.224964e-04    -9.222178e-04        0     30   7.5e+01       0.0%     41.53
+D        805          326    -9.222945e-04    -9.222314e-04        0     31   7.5e+01       0.0%     41.86
+Explored 806 nodes in 41.93s.
+Absolute Gap 2.172561e-08 Objective -9.2229450445728003e-04 Upper Bound -9.2227277884896625e-04
+Optimal solution found within relative MIP gap tolerance (1.0e-04)
+Solution objective: -0.000922 , relative_mip_gap 0.000242 solution_bound -0.000922 presolve_time 6.522278 total_solve_time 42.864217 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 806 simplex_iterations 60149
+================================================================================
+Omega Portfolio Optimization (cuOpt GPU) - Window: 1y (1680 periods)
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+Data shape: (5073, 473) (5073 periods x 473 stocks)
+Number of optimization periods: 3393
+Logic: Use periods [i, i+1679] to optimize for period i+1680
+Output: results/cuopt/trading_time/omega_cuopt_1y.xlsx
+
+Starting rolling window optimization with cuOpt GPU...
+
+Period 1/3393: Training on 2023-04-04 14:30:00+00:00 to 2024-03-20 13:30:00+00:00, predict period 1681 ... Period 0: Optimization failed with status failed
+unsupported format string passed to NoneType.__format__

@@ -1,0 +1,999 @@
+================================================================================
+  Gurobi vs cuOpt Performance Comparison
+  Using PuLP for Fair Comparison
+================================================================================
+
+Configuration:
+  Problem: MAD Portfolio Optimization
+  Stocks: 50
+  Max assets (K): 20
+  Window size: 7 periods
+  Test periods: 100
+
+Solvers:
+  Gurobi: CPU-based, Binary variables
+  cuOpt:  GPU-based, Integer(0,1) variables
+
+================================================================================
+
+Loading data...
+Data shape: (5073, 50)
+
+Problem size:
+  Constraints: 117
+  Variables: 107 (50 integers)
+
+================================================================================
+
+Running Gurobi test...
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  Period 6: ❌ Failed
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  Period 7: ❌ Failed
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  Period 8: ❌ Failed
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  Period 9: ❌ Failed
+  ... 4/100 periods (avg: 0.000s)
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  Period 10: ❌ Failed
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  Period 11: ❌ Failed
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  Period 12: ❌ Failed
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  Period 13: ❌ Failed
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  Period 14: ❌ Failed
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  Period 15: ❌ Failed
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  ... 14/100 periods (avg: 0.000s)
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  ... 24/100 periods (avg: 0.000s)
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  ... 34/100 periods (avg: 0.000s)
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  ... 44/100 periods (avg: 0.000s)
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  ... 54/100 periods (avg: 0.000s)
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  ... 64/100 periods (avg: 0.000s)
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  ... 74/100 periods (avg: 0.000s)
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  ... 84/100 periods (avg: 0.000s)
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+  ... 94/100 periods (avg: 0.000s)
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+Set parameter WLSAccessID
+Exception ignored in: <function GUROBI.__del__ at 0x79c5b54ba980>
+Traceback (most recent call last):
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 172, in __del__
+    self.close()
+  File "/home/justin/.local/lib/python3.12/site-packages/pulp/apis/gurobi_api.py", line 182, in close
+    self.model.dispose()
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'dispose'
+/home/justin/.local/lib/python3.12/site-packages/cuopt/linear_programming/data_model/data_model.py:307: UserWarning: Casting variable_lower_bounds from int64 to float64
+  super().set_variable_lower_bounds(variable_lower_bounds)
+
+Running cuOpt test...
+⚠️  Monitor GPU usage: nvidia-smi -l 1
+
+  Period 6: ✅ 0.148s
+  Period 7: ✅ 0.055s
+  Period 8: ✅ 0.056s
+  Period 9: ✅ 0.055s
+  ... 4/100 periods (avg: 0.078s)
+  Period 10: ✅ 0.084s
+  Period 11: ✅ 0.053s
+  Period 12: ✅ 0.053s
+  Period 13: ✅ 0.053s
+  Period 14: ✅ 0.055s
+  Period 15: ✅ 0.056s
+  ... 14/100 periods (avg: 0.063s)
+  ... 24/100 periods (avg: 0.061s)
+  ... 34/100 periods (avg: 0.060s)
+  ... 44/100 periods (avg: 0.058s)
+  ... 54/100 periods (avg: 0.058s)
+  ... 64/100 periods (avg: 0.057s)
+  ... 74/100 periods (avg: 0.056s)
+  ... 84/100 periods (avg: 0.056s)
+  ... 94/100 periods (avg: 0.061s)
+
+================================================================================
+  RESULTS
+================================================================================
+
+Gurobi (CPU-based):
+  Success rate: 0/100 (0.0%)
+
+cuOpt (GPU-based):
+  Success rate: 61/100 (61.0%)
+  Average time: 0.0607s
+  Median time:  0.0534s
+  Std dev:      0.0395s
+  Min/Max:      0.0519s / 0.3510s
+
+================================================================================
+  RELIABILITY
+================================================================================
+
+  Gurobi: 0.0% success rate
+  cuOpt:  61.0% success rate
+
+  ⚠️  cuOpt is more reliable (+61 successful solves)
+
+================================================================================

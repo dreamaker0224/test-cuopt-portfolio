@@ -1,0 +1,131 @@
+測試摘要:
+=========================================
+
+窗口: 60d
+
+cuOpt 60d:
+📊 Results
+================================================================================
+Status: FeasibleFound
+Solve Time: 1800.30s
+
+📈 Solution Quality:
+   Objective (MAD): 0.000034
+   MAD (verified): 0.000034
+   Market Value: 1.000000
+   Expected Return: 0.001456
+   Number of Assets: 62
+
+Gurobi 60d:
+📊 Results
+================================================================================
+Status Code: 2
+Solve Time: 79.57s
+
+📈 Solution Quality:
+   Objective (MAD): 0.000000
+   Market Value: 1.000000
+   Expected Return: 0.002085
+   Number of Assets: 71
+
+
+=========================================
+
+窗口: 120d
+
+cuOpt 120d:
+
+Gurobi 120d:
+📊 Results
+================================================================================
+Status Code: 2
+Solve Time: 7.49s
+
+📈 Solution Quality:
+   Objective (MAD): 0.000040
+   Market Value: 1.000000
+   Expected Return: 0.000010
+   Number of Assets: 4
+
+
+=========================================
+
+窗口: 240d
+
+cuOpt 240d:
+
+Gurobi 240d:
+📊 Results
+================================================================================
+Status Code: 2
+Solve Time: 10.51s
+
+📈 Solution Quality:
+   Objective (MAD): 0.000020
+   Market Value: 1.000000
+   Expected Return: 0.000010
+   Number of Assets: 4
+
+
+=========================================
+
+窗口: 600d
+
+cuOpt 600d:
+📊 Results
+================================================================================
+Status: FeasibleFound
+Solve Time: 1800.26s
+
+📈 Solution Quality:
+   Objective (MAD): 0.000028
+   MAD (verified): 0.000028
+   Market Value: 1.000000
+   Expected Return: 0.000010
+   Number of Assets: 50
+
+Gurobi 600d:
+📊 Results
+================================================================================
+Status Code: 2
+Solve Time: 46.26s
+
+📈 Solution Quality:
+   Objective (MAD): 0.000028
+   Market Value: 1.000000
+   Expected Return: 0.000010
+   Number of Assets: 6
+
+
+=========================================
+
+窗口: 1200d
+
+cuOpt 1200d:
+📊 Results
+================================================================================
+Status: FeasibleFound
+Solve Time: 1800.37s
+
+📈 Solution Quality:
+   Objective (MAD): 0.000031
+   MAD (verified): 0.000030
+   Market Value: 1.000000
+   Expected Return: 0.000010
+   Number of Assets: 5
+
+Gurobi 1200d:
+📊 Results
+================================================================================
+Status Code: 2
+Solve Time: 39.82s
+
+📈 Solution Quality:
+   Objective (MAD): 0.000024
+   Market Value: 1.000000
+   Expected Return: 0.000010
+   Number of Assets: 4
+
+
+=========================================
+

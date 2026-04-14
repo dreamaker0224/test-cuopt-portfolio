@@ -1,0 +1,51 @@
+System Resources:
+  CPU Cores: 20
+  Available Memory: 19Gi
+
+Starting parallel optimization at Fri Mar  6 07:49:29 AM UTC 2026
+
+Launching 5 parallel optimization tasks...
+
+  ✓ Launched 1d (PID: 3520157)
+[1d] Starting optimization (Period=7)...
+  ✓ Launched 1w (PID: 3520162)
+[1w] Starting optimization (Period=35)...
+  ✓ Launched 1m (PID: 3520169)
+[1m] Starting optimization (Period=140)...
+  ✓ Launched 3m (PID: 3520176)
+[3m] Starting optimization (Period=420)...
+  ✓ Launched 1y (PID: 3520183)
+[1y] Starting optimization (Period=1680)...
+
+All tasks launched. Waiting for completion...
+
+[1d] ✓ Completed in 353s (5m)
+[1w] ✓ Completed in 689s (11m)
+[1m] ✓ Completed in 2208s (36m)
+[3m] ✓ Completed in 5199s (86m)
+[1y] ✓ Completed in 13515s (225m)
+
+╔══════════════════════════════════════════════════════════════════════╗
+║                  Parallel Execution Summary                           ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+  Total windows: 5
+  Successful: 5
+  Failed: 0
+  Total time: 13515s (225 minutes)
+
+  Results directory: results/gurobi/trading_time/
+  Log file: results/gurobi/trading_time/parallel_execution.log
+
+Completed files:
+  results/gurobi/trading_time/omega_gurobi_1d.xlsx (6.2M)
+  results/gurobi/trading_time/omega_gurobi_1m.xlsx (6.2M)
+  results/gurobi/trading_time/omega_gurobi_1w.xlsx (6.3M)
+  results/gurobi/trading_time/omega_gurobi_1y.xlsx (4.4M)
+  results/gurobi/trading_time/omega_gurobi_3m.xlsx (5.8M)
+
+Generating comparison summary...
+
+╔══════════════════════════════════════════════════════════════════════╗
+║                    All Tasks Complete!                                ║
+╚══════════════════════════════════════════════════════════════════════╝

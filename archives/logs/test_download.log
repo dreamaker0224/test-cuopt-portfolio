@@ -1,0 +1,17 @@
+======================================================================
+Russell 3000 數據抓取腳本
+======================================================================
+
+時間: 2026-03-16 06:14
+
+從 Wikipedia 獲取 ticker...
+  ✗ Russell 1000: Missing optional dependency 'lxml'.  Use pip or conda to install lxml.
+  ✗ Russell 2000: Missing optional dependency 'lxml'.  Use pip or conda to install lxml.
+
+總共 0 支唯一股票代碼
+
+✗ 錯誤: 無法獲取 ticker 列表
+
+建議:
+1. 使用 download_russell3000_list.py 下載列表
+2. 手動下載並用 --file 參數指定

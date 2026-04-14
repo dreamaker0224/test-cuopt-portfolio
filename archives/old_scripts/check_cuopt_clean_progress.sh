@@ -1,0 +1,40 @@
+#!/bin/bash
+# 檢查 cuOpt 清理數據集測試進度
+
+echo "=========================================="
+echo "cuOpt 清理數據集測試進度"
+echo "=========================================="
+echo "時間: $(date '+%Y-%m-%d %H:%M:%S')"
+echo
+
+# 檢查進程狀態
+PID=3548331
+if ps -p $PID > /dev/null; then
+    echo "✅ 主進程運行中 (PID: $PID)"
+
+    # 檢查當前求解的 period
+    CURRENT=$(ps aux | grep "solve_single_period_daily.py" | grep -v grep | head -1 | grep -oP "solve_single_period_daily.py \K\d+")
+    if [ -n "$CURRENT" ]; then
+        echo "📊 當前 period: $CURRENT"
+    fi
+else
+    echo "⚠️  主進程已結束"
+fi
+
+echo
+echo "=========================================="
+echo "Log 文件最後 30 行:"
+echo "=========================================="
+tail -30 run_cuopt_daily_clean.log
+
+echo
+echo "=========================================="
+echo "GPU 使用狀況:"
+echo "=========================================="
+nvidia-smi --query-gpu=index,memory.used,utilization.gpu,temperature.gpu --format=csv
+
+echo
+echo "=========================================="
+echo "已生成的結果文件:"
+echo "=========================================="
+ls -lh results/cuopt/daily_clean/*.xlsx 2>/dev/null || echo "尚未生成結果文件"

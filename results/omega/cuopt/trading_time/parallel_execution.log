@@ -1,0 +1,48 @@
+System Resources:
+  CPU Cores: 20
+  Available Memory: 15Gi
+  GPU Info:
+    NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 15578 MiB
+    NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 434 MiB
+
+Starting parallel optimization with cuOpt GPU at Sat Mar  7 08:35:44 AM UTC 2026
+
+Launching 5 parallel cuOpt GPU optimization tasks...
+
+[1d] Starting cuOpt GPU optimization (Period=7)...
+  ✓ Launched 1d (PID: 2218080)
+  ✓ Launched 1w (PID: 2218085)
+[1w] Starting cuOpt GPU optimization (Period=35)...
+  ✓ Launched 1m (PID: 2218092)
+[1m] Starting cuOpt GPU optimization (Period=140)...
+  ✓ Launched 3m (PID: 2218099)
+[3m] Starting cuOpt GPU optimization (Period=420)...
+  ✓ Launched 1y (PID: 2218106)
+[1y] Starting cuOpt GPU optimization (Period=1680)...
+
+All tasks launched. Waiting for completion...
+
+[1m] ✗ Failed with exit code 1
+[1w] ✗ Failed with exit code 1
+[3m] ✗ Failed with exit code 1
+[1y] ✗ Failed with exit code 1
+[1d] ✗ Failed with exit code 139
+
+╔══════════════════════════════════════════════════════════════════════╗
+║                  Parallel Execution Summary (cuOpt GPU)               ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+  Total windows: 5
+  Successful: 0
+  Failed: 5
+  Total time: 64s (1 minutes)
+
+  Results directory: results/cuopt/trading_time/
+  Log file: results/cuopt/trading_time/parallel_execution.log
+
+Completed files:
+
+
+╔══════════════════════════════════════════════════════════════════════╗
+║                    All Tasks Complete! (cuOpt GPU)                    ║
+╚══════════════════════════════════════════════════════════════════════╝

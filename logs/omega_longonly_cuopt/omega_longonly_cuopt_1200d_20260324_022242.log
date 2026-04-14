@@ -1,0 +1,88 @@
+================================================================================
+  Omega Ratio Portfolio Optimization (Long-Only) - cuOpt
+  Window: 1200d (1200 periods)
+================================================================================
+開始時間: 2026-03-24 02:23:34
+
+載入數據: datasets/russell3000/us_stocks_30y_daily_returns.csv
+數據形狀: (7547, 1677) (7547 期 × 1677 股票)
+
+模型參數:
+  股票數: 1677
+  買入範圍: [0.01, 0.4]
+  最低回報: 0.001
+  時間限制: 180s
+  執行緒: 10
+
+測試單期 (period 0)...
+
+Setting parameter time_limit to 1.800000e+02
+Setting parameter num_cpu_threads to 10
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 12.43 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 4557 constraints, 7909 variables (1677 integers), and 2029894 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [6e-07, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 1e+00]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 4557 constraints, 7909 variables, 1034918 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 0 constraints, 1 variables, 994977 nonzeros
+Presolved problem: 4557 constraints, 7908 variables, 1034917 nonzeros
+Papilo presolve time: 0.52
+Objective offset 0.000500 scaling_factor -1.000000
+Model fingerprint: 0x1afda513
+Running presolve!
+After cuOpt presolve: 4557 constraints, 7908 variables, objective offset 0.000500.
+cuOpt presolve time: 2.73
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +1.7187346666666681e-01    1421 1.43669609e+05 0.00e+00 3.42
+    1 +1.7143934166666683e-01     592 1.62134800e+00 0.00e+00 3.43
+ 1000 +1.6935419478269423e-01     650 6.38744096e+00 1.00e-07 3.71
+ 2000 +1.6970292132262182e-01    1017 3.17878878e+07 0.00e+00 4.24
+ 3000 -1.5915749266835666e+00     264 4.49723512e+05 0.00e+00 5.65
+ 4000 -1.6631818201158506e+00     121 1.46871161e+05 0.00e+00 6.89
+No entering variable found. Iter 4507
+Scaled infeasibility 1.226897e-08
+Dual infeasibility after removing perturbation 0.000000e+00
+Removed perturbation of 1.17e-04.
+Updated primal infeasibility: 2.041834e+02
+Continuing with perturbation removed and steepest edge norms reset
+No entering variable found. Iter 4507
+Scaled infeasibility 1.226897e-08
+Dual infeasibility 0.000000e+00
+Primal infeasibility 2.041834e+02
+Updates 19
+Steepest edge 1.226897e-08
+
+
+Root relaxation returned: INFEASIBLE
+
+
+MIP Infeasible
+================================================================================
+結果
+================================================================================
+狀態: Infeasible
+求解時間: 180.54s
+建模時間: 0.00s
+變數: 4555 (整數: 1677)
+約束: 4557
+
+⚠️ 未找到可行解 (達時限)
+
+完成時間: 2026-03-24 02:26:40
+================================================================================

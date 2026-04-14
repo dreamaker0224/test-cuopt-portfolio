@@ -1,0 +1,19 @@
+================================================================================
+  Mean Absolute Deviation Portfolio Optimization - Gurobi
+  Window: 1d (7 periods)
+================================================================================
+
+Loading data from ../../../datasets/russell3000/us_stocks_30y_daily_returns.csv...
+Data loaded: (7547, 1677) (7547 periods × 1677 stocks)
+
+Model parameters:
+  Stocks: 1677
+  Buy-in range: [0.01, 0.4]
+  Min return: 0.0001
+
+Optimizing 7540 periods...
+
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2787587
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com

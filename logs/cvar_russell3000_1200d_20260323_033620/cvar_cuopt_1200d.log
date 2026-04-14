@@ -1,0 +1,121 @@
+Setting parameter time_limit to 1.800000e+03
+Setting parameter num_cpu_threads to 10
+Setting parameter log_to_console to true
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 7.92 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 1202 constraints, 2308 variables (0 integers), and 1333014 nonzeros
+Problem scaling:
+Objective coefficents range:          [2e-02, 1e+00]
+Constraint matrix coefficients range: [1e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 4e-01]
+
+Using PSLP presolver
+PSLP Presolved problem: 1202 constraints, 2308 variables, 1333014 non-zeros
+PSLP presolve time: 0.07s
+Objective offset 0.000000 scaling_factor 1.000000
+Running concurrent (showing only PDLP log)
+
+   Iter    Primal Obj.      Dual Obj.    Gap        Primal Res.  Dual Res.   Time
+      0 +0.00000000e+00 +0.00000000e+00  0.00e+00   1.00e+00     1.15e+00   0.154s
+   1000 +4.56235518e-04 +4.72119011e-04  1.59e-05   3.01e-04     2.06e-04   0.418s
+   1200 +4.63970315e-04 +4.74003659e-04  1.00e-05   1.92e-04     1.30e-04   0.444s
+LP Solver status:                Optimal
+Primal objective:                +4.63970315e-04
+Dual objective:                  +4.74003659e-04
+Duality gap (abs/rel):           +1.00e-05 / +1.00e-05
+Primal infeasibility (abs/rel):  +1.92e-04 / +9.58e-05
+Dual infeasibility (abs/rel):    +1.30e-04 / +6.05e-05
+PDLP finished
+Status: Optimal   Objective: 4.63970315e-04  Iterations: 1200  Time: 0.448s
+PDLP finished. Telling others to stop
+Dual simplex finished in 0.45 seconds
+Barrier finished in 0.45 seconds
+Concurrent time: 0.452s
+Solved with PDLP
+================================================================================
+CVaR cuOpt 測試 - Russell 3000 (1200d 窗口，過濾零回報股票)
+================================================================================
+測試時間: 2026-03-23 03:36:21
+⏱️  Time Limit: 1800s (30 分鐘)
+
+📥 Loading Russell 3000 data...
+✅ Data loaded: 7547 天 × 1677 股票
+
+🔍 Filtering stocks...
+   原始股票數: 1677
+   過濾後股票數: 1107
+   移除零回報股票: 570
+
+📊 Problem Configuration:
+   Training window: 1996-03-15 00:00:00 to 2000-12-13 00:00:00
+   Stocks (N): 1107
+   Scenarios (T): 1200
+   Confidence level (α): 0.95
+   Weight bounds: [0.0, 0.4]
+   Minimum return: 0.0001
+
+📐 Problem Size:
+   Variables: 2308 (1107 weights + 1 VaR + 1200 scenarios)
+   Constraints: 1202 (1200 CVaR + 1 budget + 1 min return)
+
+🚀 Building CVaR model (LP)...
+   Creating variables...
+   Setting objective...
+   Adding constraints...
+      Adding CVaR constraints (T=1200)...
+         Progress: 200/1200 constraints added
+         Progress: 400/1200 constraints added
+         Progress: 600/1200 constraints added
+         Progress: 800/1200 constraints added
+         Progress: 1000/1200 constraints added
+         Progress: 1200/1200 constraints added
+
+✅ Model built in 0.16s
+
+🔍 Solving with cuOpt...
+
+================================================================================
+📊 Results
+================================================================================
+Status: Optimal
+Solve Time: 0.63s
+
+📈 Solution Quality:
+   Objective: 0.000464
+   VaR (α=0.95): 0.000243
+   CVaR (empirical): 0.000483
+   Expected Return: 0.000100 (0.0100%)
+   Total Weight: 1.000020
+   Number of Assets: 86
+
+📊 Portfolio Concentration:
+   Max position: 0.4000 (40.00%)
+   Positions > 1%: 4
+   Positions > 5%: 3
+   Positions > 10%: 2
+
+📌 Top 10 Holdings:
+   FLR: 0.4000 (40.00%)
+   IOO: 0.4000 (40.00%)
+   ILV: 0.0835 (8.35%)
+   DAP: 0.0137 (1.37%)
+   ITGR: 0.0065 (0.65%)
+   ASR: 0.0056 (0.56%)
+   CWW: 0.0045 (0.45%)
+   CUK: 0.0042 (0.42%)
+   NOM: 0.0040 (0.40%)
+   MET: 0.0039 (0.39%)
+
+⚡ Performance:
+   Model build time: 0.16s
+   Solve time: 0.63s
+   Total time: 0.79s
+   Time/constraint: 0.526 ms
+
+================================================================================
+測試完成: 2026-03-23 03:36:23
+================================================================================

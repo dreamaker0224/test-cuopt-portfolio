@@ -1,0 +1,72 @@
+========== 開始時間: 2026-03-24 11:37:38 ==========
+================================================================================
+  Omega Ratio Portfolio Optimization (Long-Only) - cuOpt (PDLP)
+  Window: 480d (480 periods)
+================================================================================
+開始時間: 2026-03-24 11:37:39
+
+載入數據: datasets/russell3000/us_stocks_30y_daily_returns.csv
+數據形狀: (7547, 1677) (7547 期 × 1677 股票)
+
+模型參數:
+  股票數: 1677
+  買入範圍: [0.01, 0.4]
+  最低回報: 0.0001
+  算法: PDLP (Stable2)
+  時間限制: 1800s
+  執行緒: 19
+
+測試單期 (period 0)...
+
+Setting parameter method to 1
+Setting parameter pdlp_solver_mode to 1
+Setting parameter time_limit to 1.800000e+03
+Setting parameter num_cpu_threads to 19
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 11.97 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: ffffffbdfffffffaffffffb7ffffff8e-fff
+
+Solving a problem with 3837 constraints, 7189 variables (1677 integers), and 821014 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [1e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 1e+00]
+
+Original problem: 3837 constraints, 7189 variables, 375123 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 0 constraints, 1 variables, 445892 nonzeros
+Presolved problem: 3837 constraints, 7188 variables, 375122 nonzeros
+Papilo presolve time: 0.17
+Objective offset 0.000500 scaling_factor -1.000000
+Model fingerprint: 0xd50e5060
+Running presolve!
+After cuOpt presolve: 3837 constraints, 7188 variables, objective offset 0.000500.
+cuOpt presolve time: 1.96
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +2.2499666666666668e-01    1030 1.19376061e+05 0.00e+00 2.23
+    1 +2.2439883333333338e-01     230 8.09916521e-01 0.00e+00 2.23
+Failed to remove perturbation of 1.59e-05.
+
+
+Root relaxation solution found in 504 iterations and 0.08s by Dual Simplex
+Root relaxation objective +4.31763168e-04
+
+
+terminate called without an active exception
+
+========== 結束時間: 2026-03-24 11:37:45 ==========
+Exit Code: 134
+耗時: 7s
+
+✗ 480d 失敗 (exit code: 134)
+========== 系統日誌 ==========
+=============================

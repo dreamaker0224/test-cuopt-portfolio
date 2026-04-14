@@ -1,0 +1,65 @@
+========== 開始時間: 2026-03-24 06:14:07 ==========
+================================================================================
+  Mean Absolute Deviation Portfolio Optimization - cuOpt (PDLP)
+  Window: 60d (60 periods)
+================================================================================
+開始時間: 2026-03-24 06:14:08
+
+Loading data from datasets/russell3000/us_stocks_30y_daily_returns.csv...
+Data loaded: (7547, 1677) (7547 periods × 1677 stocks)
+
+Model parameters:
+  Stocks: 1677
+  Buy-in range: [0.01, 0.4]
+  Min return: 0.0001
+  Algorithm: PDLP (Stable2)
+  Time limit: 1800s
+  Threads: 19
+
+Testing single period (period 0)...
+
+Setting parameter method to 1
+Setting parameter pdlp_solver_mode to 1
+Setting parameter time_limit to 1.800000e+03
+Setting parameter num_cpu_threads to 19
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 8.08 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: ffffffbdfffffffaffffffb7ffffff8e-fff
+
+Solving a problem with 3476 constraints, 3414 variables (1677 integers), and 211422 nonzeros
+Problem scaling:
+Objective coefficents range:          [2e-02, 2e-02]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 1e+00]
+
+Original problem: 3476 constraints, 3414 variables, 112686 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 0 constraints, 0 variables, 98736 nonzeros
+Presolved problem: 3476 constraints, 3414 variables, 112686 nonzeros
+Papilo presolve time: 0.07
+Objective offset 0.000000 scaling_factor 1.000000
+Model fingerprint: 0xa835c439
+Running presolve!
+After cuOpt presolve: 3476 constraints, 3414 variables, objective offset 0.000000.
+cuOpt presolve time: 1.00
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +0.0000000000000000e+00       2 1.00000001e+00 0.00e+00 1.12
+    1 +0.0000000000000000e+00      62 1.38150783e+00 0.00e+00 1.12
+ 1000 +0.0000000000000000e+00       3 1.36000001e+00 0.00e+00 1.20
+
+========== 結束時間: 2026-03-24 06:14:11 ==========
+Exit Code: 139
+耗時: 4s
+
+✗ 60d 失敗 (exit code: 139)
+========== 系統日誌 ==========
+=============================

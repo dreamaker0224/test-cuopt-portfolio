@@ -1,0 +1,89 @@
+================================================================================
+  Mean Absolute Deviation Portfolio Optimization - Gurobi
+  Window: 1d (7 periods)
+================================================================================
+
+Loading data from ../../../datasets/sp500_2y_hourly_returns.csv...
+Data loaded: (5073, 473) (5073 periods × 473 stocks)
+
+Model parameters:
+  Stocks: 473
+  Max assets (K): 50
+  Buy-in range: [0.01, 0.15]
+  Min return: 0.0001
+
+Optimizing 5066 periods...
+
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2787587
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+Period 1/5066 | Status: optimal | Time: 0.657s | ETA: 55.6min
+Period 100/5066 | Status: optimal | Time: 0.038s | ETA: 2.9min
+Period 200/5066 | Status: optimal | Time: 0.026s | ETA: 2.5min
+Period 300/5066 | Status: optimal | Time: 0.025s | ETA: 2.4min
+Period 400/5066 | Status: optimal | Time: 0.025s | ETA: 2.3min
+Period 500/5066 | Status: optimal | Time: 0.024s | ETA: 2.3min
+Period 600/5066 | Status: optimal | Time: 0.027s | ETA: 2.2min
+Period 700/5066 | Status: optimal | Time: 0.030s | ETA: 2.1min
+Period 800/5066 | Status: optimal | Time: 0.024s | ETA: 2.1min
+Period 900/5066 | Status: optimal | Time: 0.026s | ETA: 2.0min
+Period 1000/5066 | Status: optimal | Time: 0.026s | ETA: 1.9min
+Period 1100/5066 | Status: optimal | Time: 0.030s | ETA: 1.9min
+Period 1200/5066 | Status: optimal | Time: 0.024s | ETA: 1.8min
+Period 1300/5066 | Status: optimal | Time: 0.026s | ETA: 1.8min
+Period 1400/5066 | Status: optimal | Time: 0.025s | ETA: 1.7min
+Period 1500/5066 | Status: optimal | Time: 0.024s | ETA: 1.7min
+Period 1600/5066 | Status: optimal | Time: 0.024s | ETA: 1.7min
+Period 1700/5066 | Status: optimal | Time: 0.025s | ETA: 1.6min
+Period 1800/5066 | Status: optimal | Time: 0.035s | ETA: 1.6min
+Period 1900/5066 | Status: optimal | Time: 0.023s | ETA: 1.5min
+Period 2000/5066 | Status: optimal | Time: 0.026s | ETA: 1.5min
+Period 2100/5066 | Status: optimal | Time: 0.026s | ETA: 1.4min
+Period 2200/5066 | Status: optimal | Time: 0.027s | ETA: 1.4min
+Period 2300/5066 | Status: optimal | Time: 0.025s | ETA: 1.3min
+Period 2400/5066 | Status: optimal | Time: 0.030s | ETA: 1.3min
+Period 2500/5066 | Status: optimal | Time: 0.025s | ETA: 1.2min
+Period 2600/5066 | Status: optimal | Time: 0.025s | ETA: 1.2min
+Period 2700/5066 | Status: optimal | Time: 0.027s | ETA: 1.1min
+Period 2800/5066 | Status: optimal | Time: 0.027s | ETA: 1.1min
+Period 2900/5066 | Status: optimal | Time: 0.032s | ETA: 1.0min
+Period 3000/5066 | Status: optimal | Time: 0.026s | ETA: 1.0min
+Period 3100/5066 | Status: optimal | Time: 0.028s | ETA: 0.9min
+Period 3200/5066 | Status: optimal | Time: 0.031s | ETA: 0.9min
+Period 3300/5066 | Status: optimal | Time: 0.027s | ETA: 0.8min
+Period 3400/5066 | Status: optimal | Time: 0.026s | ETA: 0.8min
+Period 3500/5066 | Status: optimal | Time: 0.020s | ETA: 0.7min
+Period 3600/5066 | Status: optimal | Time: 0.029s | ETA: 0.7min
+Period 3700/5066 | Status: optimal | Time: 0.029s | ETA: 0.6min
+Period 3800/5066 | Status: optimal | Time: 0.030s | ETA: 0.6min
+Period 3900/5066 | Status: optimal | Time: 0.026s | ETA: 0.6min
+Period 4000/5066 | Status: optimal | Time: 0.029s | ETA: 0.5min
+Period 4100/5066 | Status: optimal | Time: 0.028s | ETA: 0.5min
+Period 4200/5066 | Status: optimal | Time: 0.026s | ETA: 0.4min
+Period 4300/5066 | Status: optimal | Time: 0.031s | ETA: 0.4min
+Period 4400/5066 | Status: optimal | Time: 0.025s | ETA: 0.3min
+Period 4500/5066 | Status: optimal | Time: 0.028s | ETA: 0.3min
+Period 4600/5066 | Status: optimal | Time: 0.025s | ETA: 0.2min
+Period 4700/5066 | Status: optimal | Time: 0.028s | ETA: 0.2min
+Period 4800/5066 | Status: optimal | Time: 0.023s | ETA: 0.1min
+Period 4900/5066 | Status: optimal | Time: 0.027s | ETA: 0.1min
+Period 5000/5066 | Status: optimal | Time: 0.025s | ETA: 0.0min
+
+================================================================================
+  Optimization Summary
+================================================================================
+Total periods: 5066
+Optimal solutions: 5065 (100.0%)
+Total time: 143.70s (2.39 minutes)
+Average time per period: 0.028s
+
+Results saved to: ../../../results/gurobi/MAD/mad_gurobi_1d.xlsx
+
+Portfolio statistics:
+  Average MAD: 0.000031
+  Average return: 0.000453
+  Average number of assets: 10.6
+  Min/Max assets: 7/22
+
+================================================================================

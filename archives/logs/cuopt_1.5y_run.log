@@ -1,0 +1,91 @@
+================================================================================
+cuOpt 1.5y 窗口測試
+================================================================================
+開始時間: 2026-03-13 04:42:23
+窗口大小: 2520 periods
+輸出: results/cuopt/trading_time/omega_cuopt_1.5y.xlsx
+================================================================================
+
+================================================================================
+cuOpt 執行 - 1.5y (Window Size: 2520)
+================================================================================
+開始時間: 2026-03-13 04:42:23
+範圍: Period 1 ~ 2553
+總數: 2553 periods
+輸出: results/cuopt/trading_time/omega_cuopt_1.5y.xlsx
+GPU: 只使用 GPU 0 (CUDA_VISIBLE_DEVICES=0)
+Threads: 4
+
+GPU 記憶體起始: 2 MB
+
+--------------------------------------------------------------------------------
+✅ Period 1/2553: Optimal, 9.364s
+❌ Period 2/2553: ParseError
+✅ Period 3/2553: Optimal, 0.764s
+✅ Period 4/2553: Optimal, 0.789s
+❌ Period 5/2553: ParseError
+❌ Period 6/2553: ParseError
+✅ Period 7/2553: Optimal, 0.778s
+✅ Period 8/2553: Optimal, 0.793s
+❌ Period 9/2553: ParseError
+✅ Period 10/2553: Optimal, 0.790s
+❌ Period 11/2553: ParseError
+✅ Period 12/2553: Optimal, 0.652s
+✅ Period 13/2553: Optimal, 0.786s
+✅ Period 14/2553: Optimal, 0.777s
+❌ Period 15/2553: ParseError
+❌ Period 16/2553: ParseError
+❌ Period 17/2553: ParseError
+✅ Period 18/2553: Optimal, 0.791s
+❌ Period 19/2553: ParseError
+✅ Period 20/2553: Optimal, 0.812s
+✅ Period 21/2553: Optimal, 0.812s
+✅ Period 22/2553: Optimal, 0.806s
+✅ Period 23/2553: Optimal, 0.789s
+✅ Period 24/2553: Optimal, 0.731s
+❌ Period 25/2553: ParseError
+❌ Period 26/2553: ParseError
+❌ Period 27/2553: ParseError
+❌ Period 28/2553: ParseError
+❌ Period 29/2553: ParseError
+❌ Period 30/2553: ParseError
+✅ Period 31/2553: Optimal, 0.778s
+✅ Period 32/2553: Optimal, 0.784s
+❌ Period 33/2553: ParseError
+❌ Period 34/2553: ParseError
+❌ Period 35/2553: ParseError
+✅ Period 36/2553: Optimal, 0.822s
+✅ Period 37/2553: Optimal, 0.746s
+✅ Period 38/2553: Optimal, 1.600s
+❌ Period 39/2553: ParseError
+❌ Period 40/2553: ParseError
+✅ Period 41/2553: Optimal, 0.737s
+✅ Period 42/2553: Optimal, 1.679s
+❌ Period 43/2553: ParseError
+✅ Period 44/2553: Optimal, 0.758s
+❌ Period 45/2553: ParseError
+✅ Period 46/2553: Optimal, 0.759s
+❌ Period 47/2553: ParseError
+✅ Period 48/2553: Optimal, 0.810s
+❌ Period 49/2553: ParseError
+❌ Period 50/2553: ParseError
+
+  進度: 50/2553 (2.0%)
+  已用時間: 2.3 分鐘
+  預估剩餘: 113.3 分鐘
+  GPU 記憶體: 2 → 2 MB (+0 MB)
+  統計: Optimal=25, FeasibleFound=0, 失敗=0
+--------------------------------------------------------------------------------
+❌ Period 51/2553: ParseError
+❌ Period 52/2553: ParseError
+✅ Period 53/2553: Optimal, 0.769s
+❌ Period 54/2553: ParseError
+❌ Period 55/2553: ParseError
+✅ Period 56/2553: Optimal, 0.628s
+✅ Period 57/2553: Optimal, 0.676s
+❌ Period 58/2553: ParseError
+✅ Period 59/2553: Optimal, 0.652s
+❌ Period 60/2553: ParseError
+❌ Period 61/2553: ParseError
+✅ Period 62/2553: Optimal, 0.789s
+✅ Period 63/2553: Optimal, 0.632s

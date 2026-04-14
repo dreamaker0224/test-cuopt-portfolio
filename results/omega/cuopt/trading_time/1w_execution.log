@@ -1,0 +1,72 @@
+Setting parameter time_limit to 3.000000e+02
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 0.27 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 2403 constraints, 3820 variables (946 integers), and 42641 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [1e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 2403 constraints, 3820 variables, 42327 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 1 constraints, 1 variables, 1296 nonzeros
+Presolved problem: 2402 constraints, 3819 variables, 41345 nonzeros
+Papilo presolve time: 0.06
+Objective offset 0.000500 scaling_factor -1.000000
+Model fingerprint: 0x18000ba6
+Running presolve!
+After cuOpt presolve: 2402 constraints, 3819 variables, objective offset 0.000500.
+cuOpt presolve time: 3.27
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +9.8888934771428558e-02     321 9.45610052e+04 0.00e+00 3.42
+    1 +9.7534671199999992e-02      16 1.00410732e+00 0.00e+00 3.42
+
+
+Root relaxation solution found in 20 iterations and 0.01s by Dual Simplex
+Root relaxation objective +5.57479963e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    +5.574800e-04        2      0   2.1e+01        -        3.46
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 3
+Size with cuts : 2403 constraints, 6222 variables, 390741288 nonzeros
+Strong branching using 19 threads and 2 fractional variables
+Strong branching completed in 0.01s
+Exploring the B&B tree using 19 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          4            0    +5.574800e-04    +5.574800e-04        0      2   1.4e+01       0.0%      3.52
+Explored 4 nodes in 3.52s.
+Absolute Gap -3.312999e-04 Objective 5.5747996252897693e-04 Upper Bound 2.2618010015938825e-04
+Optimal solution found.
+Solution objective: 0.000557 , relative_mip_gap 0.594281 solution_bound 0.000226 presolve_time 3.330123 total_solve_time 6.289492 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 4 simplex_iterations 54
+================================================================================
+Omega Portfolio Optimization (cuOpt GPU) - Window: 1w (35 periods)
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+Data shape: (5073, 473) (5073 periods x 473 stocks)
+Number of optimization periods: 5038
+Logic: Use periods [i, i+34] to optimize for period i+35
+Output: results/cuopt/trading_time/omega_cuopt_1w.xlsx
+
+Starting rolling window optimization with cuOpt GPU...
+
+Period 1/5038: Training on 2023-04-04 14:30:00+00:00 to 2023-04-12 13:30:00+00:00, predict period 36 ... Period 0: Optimization failed with status failed
+unsupported format string passed to NoneType.__format__

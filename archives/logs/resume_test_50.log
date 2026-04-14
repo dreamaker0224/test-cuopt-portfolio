@@ -1,0 +1,2817 @@
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.48 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 260 constraints, 408 variables (100 integers), and 1715 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [6e-20, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 260 constraints, 408 variables, 1713 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 1 constraints, 1 variables, 112 nonzeros
+Presolved problem: 259 constraints, 407 variables, 1603 nonzeros
+Papilo presolve time: 0.03
+Objective offset 0.000500 scaling_factor -1.000000
+Model fingerprint: 0x52e9f536
+Running presolve!
+After cuOpt presolve: 259 constraints, 407 variables, objective offset 0.000500.
+cuOpt presolve time: 0.05
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +3.5090763285714283e-02      36 1.05700337e+03 0.00e+00 0.12
+    1 +3.2395710785714280e-02       4 1.00005542e+00 0.00e+00 0.12
+
+
+Root relaxation solution found in 7 iterations and 0.00s by Dual Simplex
+Root relaxation objective +9.69571257e-03
+
+
+Optimal solution found at root node. Objective 9.6957125714285698e-03. Time 0.12.
+Solution objective: 0.009696 , relative_mip_gap 0.000000 solution_bound 0.009696 presolve_time 0.079048 total_solve_time 0.136822 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 7
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [1e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.010562 scaling_factor -1.000000
+Model fingerprint: 0xc1c00a3e
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.010562.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9918038995642853e+01      56 2.54202610e+03 0.00e+00 0.04
+    1 +4.9912762329940854e+01     103 1.02610327e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 94 iterations and 0.00s by Dual Simplex
+Root relaxation objective +1.00077385e-02
+
+
+Optimal solution found at root node. Objective 1.0007738500000071e-02. Time 0.04.
+Solution objective: 0.010008 , relative_mip_gap 0.000000 solution_bound 0.010008 presolve_time 0.028587 total_solve_time 0.055831 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 94
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.27 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [1e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.010162 scaling_factor -1.000000
+Model fingerprint: 0x5eaf1f86
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.010162.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9928511673571450e+01      56 2.44403989e+03 0.00e+00 0.04
+    1 +4.9923445680632547e+01     102 1.02585793e+02 0.00e+00 0.04
+Removed perturbation of 2.20e-06.
+
+
+Root relaxation solution found in 155 iterations and 0.00s by Dual Simplex
+Root relaxation objective +9.26846986e-03
+
+
+Optimal solution found at root node. Objective 9.2684698571430663e-03. Time 0.05.
+Solution objective: 0.009268 , relative_mip_gap 0.000000 solution_bound 0.009268 presolve_time 0.027699 total_solve_time 0.055553 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 155
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.27 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.009306 scaling_factor -1.000000
+Model fingerprint: 0xd8916556
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.009306.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9914004632428572e+01      57 2.44404032e+03 0.00e+00 0.04
+    1 +4.9908762423184186e+01     103 1.02587324e+02 0.00e+00 0.04
+Removed perturbation of 2.50e-06.
+
+
+Root relaxation solution found in 161 iterations and 0.00s by Dual Simplex
+Root relaxation objective +8.09722850e-03
+
+
+Optimal solution found at root node. Objective 8.0972285000001920e-03. Time 0.05.
+Solution objective: 0.008097 , relative_mip_gap 0.000000 solution_bound 0.008097 presolve_time 0.027248 total_solve_time 0.055009 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 161
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.008777 scaling_factor -1.000000
+Model fingerprint: 0x94508f61
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.008777.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9905316351142858e+01      59 2.34806488e+03 0.00e+00 0.04
+    1 +4.9899407306691486e+01     104 1.02599292e+02 0.00e+00 0.04
+Removed perturbation of 2.30e-06.
+
+
+Root relaxation solution found in 157 iterations and 0.00s by Dual Simplex
+Root relaxation objective +7.56848793e-03
+
+
+Optimal solution found at root node. Objective 7.5684879285716792e-03. Time 0.05.
+Solution objective: 0.007568 , relative_mip_gap 0.000000 solution_bound 0.007568 presolve_time 0.027515 total_solve_time 0.054985 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 157
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.009206 scaling_factor -1.000000
+Model fingerprint: 0x2f54a20e
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.009206.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9898160164285727e+01      59 2.44404070e+03 0.00e+00 0.04
+    1 +4.9891691341920392e+01     105 1.02600163e+02 0.00e+00 0.04
+Removed perturbation of 2.45e-06.
+
+
+Root relaxation solution found in 159 iterations and 0.00s by Dual Simplex
+Root relaxation objective +8.42615679e-03
+
+
+Optimal solution found at root node. Objective 8.4261567857144507e-03. Time 0.04.
+Solution objective: 0.008426 , relative_mip_gap 0.000000 solution_bound 0.008426 presolve_time 0.027139 total_solve_time 0.054959 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 159
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.000819 scaling_factor -1.000000
+Model fingerprint: 0x4c89f586
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.000819.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9862236364642854e+01      62 2.54152441e+03 0.00e+00 0.04
+    1 +4.9857903495485743e+01     107 1.02605701e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 110 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.89585056e-03
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    -1.895851e-03    -1.895851e-03        0      0   1.1e+02       0.0%      0.04
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective -1.8958505566378210e-03. Time 0.04.
+Explored 0 nodes in 0.04s.
+Absolute Gap 0.000000e+00 Objective -1.8958505566378210e-03 Upper Bound -1.8958505566378210e-03
+Optimal solution found.
+Solution objective: -0.001896 , relative_mip_gap 0.000000 solution_bound -0.001896 presolve_time 0.027258 total_solve_time 0.054558 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 111
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.000475 scaling_factor -1.000000
+Model fingerprint: 0x8e1da944
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.000475.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9868536048839630e+01      60 2.54174800e+03 0.00e+00 0.04
+    1 +4.9864419647857986e+01     106 1.02236444e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 99 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.14701585e-03
+
+
+Optimal solution found at root node. Objective -1.1470158453140708e-03. Time 0.04.
+Solution objective: -0.001147 , relative_mip_gap 0.000000 solution_bound -0.001147 presolve_time 0.028146 total_solve_time 0.055471 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 99
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.000107 scaling_factor -1.000000
+Model fingerprint: 0xd1f7a638
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.000107.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9876067070685437e+01      58 2.53963003e+03 0.00e+00 0.04
+    1 +4.9872036803900556e+01     104 1.02083454e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 98 iterations and 0.00s by Dual Simplex
+Root relaxation objective -6.07341544e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    -6.073415e-04        1      0   9.9e+01        -        0.04
+Gomory    cuts : 0
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 2
+Size with cuts : 260 constraints, 567 variables, 524952620 nonzeros
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          2            0    -6.129912e-04    -6.073415e-04        0      1   5.2e+01       0.9%      0.04
+B          6            0    -6.078981e-04    -6.078856e-04        0      3   1.9e+01       0.0%      0.05
+Explored 6 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective -6.0789810397724961e-04 Upper Bound -6.0789810397724961e-04
+Optimal solution found.
+Solution objective: -0.000608 , relative_mip_gap 0.000000 solution_bound -0.000608 presolve_time 0.027078 total_solve_time 0.054888 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 6 simplex_iterations 113
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.000236 scaling_factor -1.000000
+Model fingerprint: 0xb7163269
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.000236.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9871273573231711e+01      59 2.74300750e+03 0.00e+00 0.04
+    1 +4.9867145025832222e+01     106 1.02093171e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 100 iterations and 0.00s by Dual Simplex
+Root relaxation objective -8.68580006e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    -8.685800e-04    -8.685800e-04        0      0   1.0e+02       0.0%      0.05
+Gomory    cuts : 0
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective -8.6858000610401268e-04. Time 0.05.
+Explored 0 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective -8.6858000610401268e-04 Upper Bound -8.6858000610401268e-04
+Optimal solution found.
+Solution objective: -0.000869 , relative_mip_gap 0.000000 solution_bound -0.000869 presolve_time 0.029623 total_solve_time 0.057608 max constraint violation 0.000000 max int violation 0.000003 max var bounds violation 0.000000 nodes 0 simplex_iterations 101
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [7e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.000320 scaling_factor -1.000000
+Model fingerprint: 0x6bfe4723
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.000320.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9870613180555907e+01      60 2.74300762e+03 0.00e+00 0.05
+    1 +4.9866299674765123e+01     106 1.02093570e+02 0.00e+00 0.05
+
+
+Root relaxation solution found in 102 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.03642924e-03
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    -1.036429e-03    -1.036429e-03        0      0   1.0e+02       0.0%      0.05
+Gomory    cuts : 0
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective -1.0364292397610831e-03. Time 0.05.
+Explored 0 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective -1.0364292397610831e-03 Upper Bound -1.0364292397610831e-03
+Optimal solution found.
+Solution objective: -0.001036 , relative_mip_gap 0.000000 solution_bound -0.001036 presolve_time 0.027639 total_solve_time 0.059153 max constraint violation 0.000000 max int violation 0.000003 max var bounds violation 0.000000 nodes 0 simplex_iterations 103
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.000286 scaling_factor -1.000000
+Model fingerprint: 0x8157fa9f
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.000286.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9878360057236890e+01      58 2.63951937e+03 0.00e+00 0.04
+    1 +4.9873892430422579e+01     104 1.02080979e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 102 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.00174534e-03
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    -1.001759e-03        1      0   1.0e+02        -        0.04
+Gomory    cuts : 0
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 2
+Size with cuts : 260 constraints, 567 variables, 470117244 nonzeros
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          2            0    -1.016159e-03    -1.001759e-03        0      1   6.0e+01       1.4%      0.04
+B          2            0    -1.001759e-03    -1.001759e-03        0      1   6.0e+01       0.0%      0.04
+Explored 2 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective -1.0017594421072693e-03 Upper Bound -1.0017594421072693e-03
+Optimal solution found.
+Solution objective: -0.001002 , relative_mip_gap 0.000000 solution_bound -0.001002 presolve_time 0.027547 total_solve_time 0.055421 max constraint violation 0.000000 max int violation 0.000003 max var bounds violation 0.000000 nodes 2 simplex_iterations 121
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000214 scaling_factor -1.000000
+Model fingerprint: 0x6a7eb1ff
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000214.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9886903893651699e+01      58 2.44153983e+03 0.00e+00 0.04
+    1 +4.9881904077518243e+01     103 1.02079796e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 96 iterations and 0.00s by Dual Simplex
+Root relaxation objective -2.14024679e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    -2.140378e-04        1      0   9.7e+01        -        0.04
+Gomory    cuts : 0
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 2
+Size with cuts : 260 constraints, 567 variables, 539094060 nonzeros
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          1            1    -2.140389e-04    -2.140378e-04        0      1   9.9e+01       0.0%      0.04
+Explored 2 nodes in 0.04s.
+Absolute Gap 0.000000e+00 Objective -2.1403892997332933e-04 Upper Bound -2.1403892997332933e-04
+Optimal solution found.
+Solution objective: -0.000214 , relative_mip_gap 0.000000 solution_bound -0.000214 presolve_time 0.027241 total_solve_time 0.054647 max constraint violation 0.000000 max int violation 0.000003 max var bounds violation 0.000000 nodes 2 simplex_iterations 117
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.001691 scaling_factor -1.000000
+Model fingerprint: 0xaf0ba1bc
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.001691.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9882662254962781e+01      58 2.53952543e+03 0.00e+00 0.04
+    1 +4.9877449374308377e+01     103 1.02102734e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 101 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.43952272e-03
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    -1.439523e-03    -1.439523e-03        0      0   1.0e+02       0.0%      0.04
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective -1.4395227165529424e-03. Time 0.04.
+Explored 0 nodes in 0.04s.
+Absolute Gap 0.000000e+00 Objective -1.4395227165529424e-03 Upper Bound -1.4395227165529424e-03
+Optimal solution found.
+Solution objective: -0.001440 , relative_mip_gap 0.000000 solution_bound -0.001440 presolve_time 0.027113 total_solve_time 0.054490 max constraint violation 0.000000 max int violation 0.000003 max var bounds violation 0.000000 nodes 0 simplex_iterations 102
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.002376 scaling_factor -1.000000
+Model fingerprint: 0x2e6a779e
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.002376.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9887989535619283e+01      57 2.54089990e+03 0.00e+00 0.04
+    1 +4.9883171041061502e+01     103 1.02088114e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 117 iterations and 0.00s by Dual Simplex
+Root relaxation objective +2.37683034e-03
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    +2.376830e-03    +2.376830e-03        0      0   1.2e+02       0.0%      0.04
+Gomory    cuts : 0
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective 2.3768303438273545e-03. Time 0.04.
+Explored 0 nodes in 0.04s.
+Absolute Gap 0.000000e+00 Objective 2.3768303438273545e-03 Upper Bound 2.3768303438273545e-03
+Optimal solution found.
+Solution objective: 0.002377 , relative_mip_gap 0.000000 solution_bound 0.002377 presolve_time 0.026335 total_solve_time 0.053222 max constraint violation 0.000000 max int violation 0.000003 max var bounds violation 0.000000 nodes 0 simplex_iterations 118
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [7e-11, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.004483 scaling_factor -1.000000
+Model fingerprint: 0x1cc64d12
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.004483.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9884635690220477e+01      57 2.54223380e+03 0.00e+00 0.04
+    1 +4.9879703733128835e+01     104 1.02579092e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 109 iterations and 0.00s by Dual Simplex
+Root relaxation objective +4.27887975e-03
+
+
+Optimal solution found at root node. Objective 4.2788797487020337e-03. Time 0.04.
+Solution objective: 0.004279 , relative_mip_gap 0.000000 solution_bound 0.004279 presolve_time 0.026963 total_solve_time 0.054375 max constraint violation 0.000000 max int violation 0.000008 max var bounds violation 0.000000 nodes 0 simplex_iterations 109
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [3e-10, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2007 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -472 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2487 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.005396 scaling_factor -1.000000
+Model fingerprint: 0xd7cfa1c6
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.005396.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9893220148544543e+01      56 2.54201911e+03 0.00e+00 0.04
+    1 +4.9887565378419026e+01     103 1.02577506e+02 0.00e+00 0.04
+Removed perturbation of 2.10e-06.
+
+
+Root relaxation solution found in 148 iterations and 0.00s by Dual Simplex
+Root relaxation objective +5.18640872e-03
+
+
+Optimal solution found at root node. Objective 5.1864087154204772e-03. Time 0.04.
+Solution objective: 0.005186 , relative_mip_gap 0.000000 solution_bound 0.005186 presolve_time 0.027431 total_solve_time 0.054795 max constraint violation 0.000000 max int violation 0.000003 max var bounds violation 0.000000 nodes 0 simplex_iterations 148
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2007 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -476 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2491 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.006239 scaling_factor -1.000000
+Model fingerprint: 0x52871593
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.006239.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9908029682488440e+01      55 2.54201781e+03 0.00e+00 0.04
+    1 +4.9902480894240199e+01     102 1.02575220e+02 0.00e+00 0.04
+Removed perturbation of 2.40e-06.
+
+
+Root relaxation solution found in 156 iterations and 0.00s by Dual Simplex
+Root relaxation objective +6.23869352e-03
+
+
+Optimal solution found at root node. Objective 6.2386935170070205e-03. Time 0.04.
+Solution objective: 0.006239 , relative_mip_gap 0.000000 solution_bound 0.006239 presolve_time 0.026583 total_solve_time 0.053897 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 156
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [6e-20, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2005 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -468 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2483 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.006127 scaling_factor -1.000000
+Model fingerprint: 0xf075142
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.006127.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9904328174557968e+01      54 2.54201782e+03 0.00e+00 0.04
+    1 +4.9898459547751962e+01     103 1.02575319e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 90 iterations and 0.00s by Dual Simplex
+Root relaxation objective +6.05100984e-03
+
+
+Optimal solution found at root node. Objective 6.0510098357063665e-03. Time 0.04.
+Solution objective: 0.006051 , relative_mip_gap 0.000000 solution_bound 0.006051 presolve_time 0.028031 total_solve_time 0.055162 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 90
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [3e-20, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2005 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -464 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2479 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.006159 scaling_factor -1.000000
+Model fingerprint: 0xdffee107
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.006159.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9903242191512682e+01      54 2.54201782e+03 0.00e+00 0.04
+    1 +4.9897835287817934e+01     103 1.02575319e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 90 iterations and 0.00s by Dual Simplex
+Root relaxation objective +6.08317851e-03
+
+
+Optimal solution found at root node. Objective 6.0831785134197666e-03. Time 0.04.
+Solution objective: 0.006083 , relative_mip_gap 0.000000 solution_bound 0.006083 presolve_time 0.028292 total_solve_time 0.055790 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 90
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [3e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2003 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -468 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2483 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.004498 scaling_factor -1.000000
+Model fingerprint: 0xe72f4af4
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.004498.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9885376754240234e+01      57 2.54352770e+03 0.00e+00 0.04
+    1 +4.9880433638948460e+01     103 1.02832793e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 88 iterations and 0.00s by Dual Simplex
+Root relaxation objective +4.42179433e-03
+
+
+Optimal solution found at root node. Objective 4.4217943289730412e-03. Time 0.04.
+Solution objective: 0.004422 , relative_mip_gap 0.000000 solution_bound 0.004422 presolve_time 0.027154 total_solve_time 0.054632 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 88
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [3e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2003 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -468 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2483 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.002407 scaling_factor -1.000000
+Model fingerprint: 0x1c09d9f4
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.002407.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9870026780329475e+01      58 2.54354554e+03 0.00e+00 0.04
+    1 +4.9862297343960400e+01     105 1.02942930e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 92 iterations and 0.00s by Dual Simplex
+Root relaxation objective +1.72157341e-03
+
+
+Optimal solution found at root node. Objective 1.7215734118122418e-03. Time 0.04.
+Solution objective: 0.001722 , relative_mip_gap 0.000000 solution_bound 0.001722 presolve_time 0.028867 total_solve_time 0.056968 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 92
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [3e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2003 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -468 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2483 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.002518 scaling_factor -1.000000
+Model fingerprint: 0xf65915fa
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.002518.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9875594296689876e+01      56 2.64353543e+03 0.00e+00 0.04
+    1 +4.9867513526729773e+01     104 1.02937692e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 91 iterations and 0.00s by Dual Simplex
+Root relaxation objective +1.83252327e-03
+
+
+Optimal solution found at root node. Objective 1.8325232722053136e-03. Time 0.04.
+Solution objective: 0.001833 , relative_mip_gap 0.000000 solution_bound 0.001833 presolve_time 0.028593 total_solve_time 0.056073 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 91
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [1e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.001078 scaling_factor -1.000000
+Model fingerprint: 0x69d2e4b4
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.001078.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9868763026199019e+01      58 2.64153327e+03 0.00e+00 0.04
+    1 +4.9859628343610488e+01     105 1.02952347e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 98 iterations and 0.00s by Dual Simplex
+Root relaxation objective +7.50595714e-05
+
+
+Optimal solution found at root node. Objective 7.5059571428708104e-05. Time 0.04.
+Solution objective: 0.000075 , relative_mip_gap 0.000000 solution_bound 0.000075 presolve_time 0.027243 total_solve_time 0.054562 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 98
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [3e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2007 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -476 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2491 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000429 scaling_factor -1.000000
+Model fingerprint: 0xe298c0c8
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000429.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9868787615857144e+01      58 2.64153327e+03 0.00e+00 0.04
+    1 +4.9858598192595295e+01     105 1.02953108e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 107 iterations and 0.00s by Dual Simplex
+Root relaxation objective -5.89478786e-04
+
+
+Optimal solution found at root node. Objective -5.8947878571421997e-04. Time 0.04.
+Solution objective: -0.000589 , relative_mip_gap 0.000000 solution_bound -0.000589 presolve_time 0.027996 total_solve_time 0.055785 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 107
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [3e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000090 scaling_factor -1.000000
+Model fingerprint: 0x4c3a797e
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000090.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9866804305928575e+01      59 2.74353510e+03 0.00e+00 0.04
+    1 +4.9858617914350020e+01     104 1.02952205e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 94 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.26671579e-03
+
+
+Optimal solution found at root node. Objective -1.2667157857142531e-03. Time 0.04.
+Solution objective: -0.001267 , relative_mip_gap 0.000000 solution_bound -0.001267 presolve_time 0.027095 total_solve_time 0.054499 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 94
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2007 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -476 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2491 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000133 scaling_factor -1.000000
+Model fingerprint: 0x626c0a3e
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000133.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9866078505071435e+01      59 2.74353512e+03 0.00e+00 0.04
+    1 +4.9859183269184904e+01     104 1.02951832e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 96 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.22428507e-03
+
+
+Optimal solution found at root node. Objective -1.2242850714285424e-03. Time 0.04.
+Solution objective: -0.001224 , relative_mip_gap 0.000000 solution_bound -0.001224 presolve_time 0.028120 total_solve_time 0.055558 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 96
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [4e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.001306 scaling_factor -1.000000
+Model fingerprint: 0x415213de
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.001306.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9861382248785716e+01      59 2.84902470e+03 0.00e+00 0.05
+    1 +4.9850710887475245e+01     104 1.03360468e+02 0.00e+00 0.05
+
+
+Root relaxation solution found in 111 iterations and 0.00s by Dual Simplex
+Root relaxation objective -3.23404845e-03
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    -3.234048e-03    -3.234048e-03        0      0   1.1e+02       0.0%      0.05
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective -3.2340484508022551e-03. Time 0.05.
+Explored 0 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective -3.2340484508022551e-03 Upper Bound -3.2340484508022551e-03
+Optimal solution found.
+Solution objective: -0.003234 , relative_mip_gap 0.000000 solution_bound -0.003234 presolve_time 0.027596 total_solve_time 0.061990 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 112
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [5e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.000393 scaling_factor -1.000000
+Model fingerprint: 0x7e7cf4c0
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.000393.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9871050765785057e+01      59 2.84874337e+03 0.00e+00 0.04
+    1 +4.9860108342477318e+01     104 1.02754938e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 100 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.02348189e-03
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          2            0    -1.027712e-03    -1.023482e-03        0      1   5.6e+01       0.4%      0.04
+B         12            0    -1.026115e-03    -1.025857e-03        0      6   1.1e+01       0.0%      0.05
+Explored 12 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective -1.0261146850511938e-03 Upper Bound -1.0261146850511938e-03
+Optimal solution found.
+Solution objective: -0.001026 , relative_mip_gap 0.000000 solution_bound -0.001026 presolve_time 0.028117 total_solve_time 0.056263 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 12 simplex_iterations 135
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [3e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.000558 scaling_factor -1.000000
+Model fingerprint: 0xe47efbca
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.000558.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9863956405885091e+01      61 2.84853745e+03 0.00e+00 0.04
+    1 +4.9851119565508057e+01     105 1.02810103e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 100 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.19288684e-03
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    -1.192887e-03    -1.192887e-03        0      0   1.0e+02       0.0%      0.04
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective -1.1928868375554375e-03. Time 0.04.
+Explored 0 nodes in 0.04s.
+Absolute Gap 0.000000e+00 Objective -1.1928868375554375e-03 Upper Bound -1.1928868375554375e-03
+Optimal solution found.
+Solution objective: -0.001193 , relative_mip_gap 0.000000 solution_bound -0.001193 presolve_time 0.028303 total_solve_time 0.055641 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 101
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [1e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2007 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -476 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2491 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.000214 scaling_factor -1.000000
+Model fingerprint: 0x16673512
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.000214.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9849047520594084e+01      63 2.95600161e+03 0.00e+00 0.04
+    1 +4.9835414523039958e+01     105 1.02997558e+02 0.00e+00 0.04
+Removed perturbation of 1.60e-06.
+
+
+Root relaxation solution found in 127 iterations and 0.00s by Dual Simplex
+Root relaxation objective -6.49029321e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          2            0    -6.506434e-04    -6.490293e-04        0      1   6.9e+01       0.2%      0.04
+B          6            0    -6.497495e-04    -6.496027e-04        0      3   2.5e+01       0.0%      0.05
+Explored 6 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective -6.4974946282732727e-04 Upper Bound -6.4974946282732727e-04
+Optimal solution found.
+Solution objective: -0.000650 , relative_mip_gap 0.000000 solution_bound -0.000650 presolve_time 0.028142 total_solve_time 0.056096 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 6 simplex_iterations 149
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [4e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.000604 scaling_factor -1.000000
+Model fingerprint: 0x2ed5ff76
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.000604.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9834458873392165e+01      65 3.06535547e+03 0.00e+00 0.04
+    1 +4.9820026300565651e+01     106 1.03068685e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 111 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.19780995e-03
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    -1.197810e-03    -1.197810e-03        0      0   1.1e+02       0.0%      0.05
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective -1.1978099464994146e-03. Time 0.05.
+Explored 0 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective -1.1978099464994146e-03 Upper Bound -1.1978099464994146e-03
+Optimal solution found.
+Solution objective: -0.001198 , relative_mip_gap 0.000000 solution_bound -0.001198 presolve_time 0.028889 total_solve_time 0.056786 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 112
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [5e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2009 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -480 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2495 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000468 scaling_factor -1.000000
+Model fingerprint: 0x4e82ab57
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000468.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9838738764222136e+01      68 3.29034025e+03 0.00e+00 0.04
+    1 +4.9824723187159996e+01     106 1.02997226e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 108 iterations and 0.00s by Dual Simplex
+Root relaxation objective +3.29941000e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          1            1    +3.292013e-04    +3.299410e-04        0      1   1.2e+02       0.2%      0.05
+Explored 2 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective 3.2920128647537841e-04 Upper Bound 3.2920128647537841e-04
+Optimal solution found.
+Solution objective: 0.000329 , relative_mip_gap 0.000000 solution_bound 0.000329 presolve_time 0.028606 total_solve_time 0.056373 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 2 simplex_iterations 129
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000228 scaling_factor -1.000000
+Model fingerprint: 0xd21bbfce
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000228.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9832499173724905e+01      69 3.29015480e+03 0.00e+00 0.04
+    1 +4.9817466683410544e+01     107 1.03021087e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 107 iterations and 0.00s by Dual Simplex
+Root relaxation objective -2.84246542e-05
+
+
+Optimal solution found at root node. Objective -2.8424654182564602e-05. Time 0.04.
+Solution objective: -0.000028 , relative_mip_gap 0.000000 solution_bound -0.000028 presolve_time 0.027934 total_solve_time 0.055090 max constraint violation 0.000000 max int violation 0.000004 max var bounds violation 0.000000 nodes 0 simplex_iterations 107
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [5e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000947 scaling_factor -1.000000
+Model fingerprint: 0x203cce78
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000947.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9856632053760350e+01      68 3.06882475e+03 0.00e+00 0.04
+    1 +4.9849934033849934e+01     106 1.02326099e+02 0.00e+00 0.04
+Removed perturbation of 1.10e-06.
+
+
+Root relaxation solution found in 118 iterations and 0.00s by Dual Simplex
+Root relaxation objective +6.92599835e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    +6.925998e-04        1      0   1.2e+02        -        0.05
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 4
+Size with cuts : 260 constraints, 567 variables, 470064732 nonzeros
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          2            2    +6.903347e-04    +6.925998e-04        0      1   6.2e+01       0.3%      0.05
+B          4            0    +6.924901e-04    +6.924901e-04        0      2   3.2e+01       0.0%      0.05
+Explored 4 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective 6.9249006977770426e-04 Upper Bound 6.9249006977770426e-04
+Optimal solution found.
+Solution objective: 0.000692 , relative_mip_gap 0.000000 solution_bound 0.000692 presolve_time 0.028873 total_solve_time 0.057185 max constraint violation 0.000000 max int violation 0.000004 max var bounds violation 0.000000 nodes 4 simplex_iterations 127
+================================================================================
+  cuOpt - Resume from Crash with GPU Cleanup
+================================================================================
+Start from Period: 3254
+Max periods to run: 50 (then restart)
+Stocks: 50, Window: 7, Threads: 4
+Existing data: debug_cuopt_run_until_crash.xlsx
+Output: debug_cuopt_resumed.xlsx
+
+Loading data...
+Data: (5073, 50)
+Will run: Period 3254 ~ 3303 (50 periods)
+
+📊 Excel initialized: debug_cuopt_resumed.xlsx
+
+
+============================================================
+Period 3254/5066
+============================================================
+✅ Optimal: 0.157s, Obj=0.009696, Return=0.021504
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3255/5066
+============================================================
+✅ Optimal: 0.062s, Obj=0.010008, Return=0.022123
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3256/5066
+============================================================
+✅ Optimal: 0.062s, Obj=0.009268, Return=0.021325
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3257/5066
+============================================================
+✅ Optimal: 0.061s, Obj=0.008097, Return=0.019612
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3258/5066
+============================================================
+✅ Optimal: 0.061s, Obj=0.007568, Return=0.018555
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3259/5066
+============================================================
+✅ Optimal: 0.062s, Obj=0.008426, Return=0.019413
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3260/5066
+============================================================
+✅ Optimal: 0.061s, Obj=-0.001896, Return=0.000708
+   Portfolio: 2 long, 0 short
+
+============================================================
+Period 3261/5066
+============================================================
+✅ Optimal: 0.062s, Obj=-0.001147, Return=0.001653
+   Portfolio: 2 long, 0 short
+
+============================================================
+Period 3262/5066
+============================================================
+✅ Optimal: 0.061s, Obj=-0.000608, Return=0.000791
+   Portfolio: 2 long, 0 short
+
+============================================================
+Period 3263/5066
+============================================================
+✅ Optimal: 0.064s, Obj=-0.000869, Return=0.000527
+   Portfolio: 3 long, 0 short
+
+============================================================
+Period 3264/5066
+============================================================
+✅ Optimal: 0.065s, Obj=-0.001036, Return=0.000359
+   Portfolio: 3 long, 0 short
+
+============================================================
+Period 3265/5066
+============================================================
+✅ Optimal: 0.062s, Obj=-0.001002, Return=0.000429
+   Portfolio: 3 long, 0 short
+
+============================================================
+Period 3266/5066
+============================================================
+✅ Optimal: 0.061s, Obj=-0.000214, Return=0.001428
+   Portfolio: 3 long, 0 short
+
+============================================================
+Period 3267/5066
+============================================================
+✅ Optimal: 0.061s, Obj=-0.001440, Return=0.004104
+   Portfolio: 3 long, 0 short
+
+============================================================
+Period 3268/5066
+============================================================
+✅ Optimal: 0.059s, Obj=0.002377, Return=0.010637
+   Portfolio: 2 long, 0 short
+
+============================================================
+Period 3269/5066
+============================================================
+✅ Optimal: 0.061s, Obj=0.004279, Return=0.009988
+   Portfolio: 2 long, 0 short
+
+============================================================
+Period 3270/5066
+============================================================
+✅ Optimal: 0.061s, Obj=0.005186, Return=0.011792
+   Portfolio: 2 long, 0 short
+
+============================================================
+Period 3271/5066
+============================================================
+✅ Optimal: 0.060s, Obj=0.006239, Return=0.013477
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3272/5066
+============================================================
+✅ Optimal: 0.061s, Obj=0.006051, Return=0.013254
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3273/5066
+============================================================
+✅ Optimal: 0.062s, Obj=0.006083, Return=0.013318
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3274/5066
+============================================================
+✅ Optimal: 0.061s, Obj=0.004422, Return=0.009995
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3275/5066
+============================================================
+✅ Optimal: 0.063s, Obj=0.001722, Return=0.005814
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3276/5066
+============================================================
+✅ Optimal: 0.062s, Obj=0.001833, Return=0.006036
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3277/5066
+============================================================
+✅ Optimal: 0.062s, Obj=0.000075, Return=0.003155
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3278/5066
+============================================================
+✅ Optimal: 0.062s, Obj=-0.000589, Return=0.001858
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3279/5066
+============================================================
+✅ Optimal: 0.061s, Obj=-0.001267, Return=0.001181
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3280/5066
+============================================================
+✅ Optimal: 0.062s, Obj=-0.001224, Return=0.001265
+   Portfolio: 1 long, 0 short
+
+============================================================
+Period 3281/5066
+============================================================
+✅ Optimal: 0.069s, Obj=-0.003234, Return=0.000010
+   Portfolio: 2 long, 0 short
+
+============================================================
+Period 3282/5066
+============================================================
+✅ Optimal: 0.063s, Obj=-0.001026, Return=0.000219
+   Portfolio: 2 long, 0 short
+
+============================================================
+Period 3283/5066
+============================================================
+✅ Optimal: 0.062s, Obj=-0.001193, Return=0.000936
+   Portfolio: 3 long, 0 short
+
+============================================================
+Period 3284/5066
+============================================================
+✅ Optimal: 0.063s, Obj=-0.000650, Return=0.000574
+   Portfolio: 3 long, 0 short
+
+============================================================
+Period 3285/5066
+============================================================
+✅ Optimal: 0.063s, Obj=-0.001198, Return=0.002221
+   Portfolio: 4 long, 0 short
+
+============================================================
+Period 3286/5066
+============================================================
+✅ Optimal: 0.063s, Obj=0.000329, Return=0.001942
+   Portfolio: 4 long, 0 short
+
+============================================================
+Period 3287/5066
+============================================================
+✅ Optimal: 0.061s, Obj=-0.000028, Return=0.001456
+   Portfolio: 5 long, 0 short
+
+============================================================
+Period 3288/5066
+============================================================
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [6e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000678 scaling_factor -1.000000
+Model fingerprint: 0x30909aa9
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000678.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9864879990019986e+01      65 2.95584975e+03 0.00e+00 0.04
+    1 +4.9858840028129414e+01     105 1.02309962e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 102 iterations and 0.00s by Dual Simplex
+Root relaxation objective +1.01671855e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    +1.016719e-04        1      0   1.0e+02        -        0.04
+Gomory    cuts : 0
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 4
+Size with cuts : 260 constraints, 567 variables, 539098508 nonzeros
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          1            1    +1.016550e-04    +1.016719e-04        0      1   1.0e+02       0.0%      0.04
+Explored 2 nodes in 0.04s.
+Absolute Gap 0.000000e+00 Objective 1.0165498501879457e-04 Upper Bound 1.0165498501879457e-04
+Optimal solution found.
+Solution objective: 0.000102 , relative_mip_gap 0.000000 solution_bound 0.000102 presolve_time 0.027453 total_solve_time 0.055621 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 2 simplex_iterations 112
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [1e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2011 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000604 scaling_factor -1.000000
+Model fingerprint: 0xaa7b45c0
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000604.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9872689873753437e+01      61 2.74288473e+03 0.00e+00 0.04
+    1 +4.9867115879270365e+01     104 1.02257427e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 97 iterations and 0.00s by Dual Simplex
+Root relaxation objective +2.84732990e-05
+
+
+Optimal solution found at root node. Objective 2.8473298956904801e-05. Time 0.04.
+Solution objective: 0.000028 , relative_mip_gap 0.000000 solution_bound 0.000028 presolve_time 0.028892 total_solve_time 0.058193 max constraint violation 0.000000 max int violation 0.000001 max var bounds violation 0.000000 nodes 0 simplex_iterations 97
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [1e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2013 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -488 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2503 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000548 scaling_factor -1.000000
+Model fingerprint: 0xb5afb115
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000548.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9892732239832668e+01      59 2.63933365e+03 0.00e+00 0.04
+    1 +4.9887552590264832e+01     103 1.01922449e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 98 iterations and 0.00s by Dual Simplex
+Root relaxation objective -8.40077678e-05
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    -8.400777e-05        1      0   9.9e+01        -        0.04
+Gomory    cuts : 0
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 3
+Size with cuts : 260 constraints, 567 variables, 496329628 nonzeros
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          1            1    -8.401227e-05    -8.400777e-05        0      1   1.0e+02       0.0%      0.05
+Explored 2 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective -8.4012266871275791e-05 Upper Bound -8.4012266871275791e-05
+Optimal solution found.
+Solution objective: -0.000084 , relative_mip_gap 0.000000 solution_bound -0.000084 presolve_time 0.028652 total_solve_time 0.056261 max constraint violation 0.000001 max int violation 0.000000 max var bounds violation 0.000000 nodes 2 simplex_iterations 102
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2013 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -488 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2503 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000491 scaling_factor -1.000000
+Model fingerprint: 0x36494984
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000491.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9893481101717327e+01      59 2.63933179e+03 0.00e+00 0.04
+    1 +4.9888228578875520e+01     103 1.01914990e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 100 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.61218522e-04
+
+
+Optimal solution found at root node. Objective -1.6121852182991627e-04. Time 0.04.
+Solution objective: -0.000161 , relative_mip_gap 0.000000 solution_bound -0.000161 presolve_time 0.028360 total_solve_time 0.056053 max constraint violation 0.000000 max int violation 0.000001 max var bounds violation 0.000000 nodes 0 simplex_iterations 100
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-20, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2013 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -484 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2499 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000423 scaling_factor -1.000000
+Model fingerprint: 0x80e3a4d0
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000423.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9883174894167105e+01      60 2.63933662e+03 0.00e+00 0.04
+    1 +4.9877703668584729e+01     104 1.01935172e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 107 iterations and 0.00s by Dual Simplex
+Root relaxation objective -2.94429641e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          2            0    -2.944760e-04    -2.944296e-04        0      1   6.2e+01       0.0%      0.04
+Explored 2 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective -2.9447603702422278e-04 Upper Bound -2.9447603702422278e-04
+Optimal solution found.
+Solution objective: -0.000294 , relative_mip_gap 0.000000 solution_bound -0.000294 presolve_time 0.027544 total_solve_time 0.055224 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 2 simplex_iterations 125
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [9e-07, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2015 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -492 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2507 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000480 scaling_factor -1.000000
+Model fingerprint: 0xd2db5cfb
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000480.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9881728362596128e+01      60 2.63934335e+03 0.00e+00 0.04
+    1 +4.9876695024491596e+01     104 1.01939864e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 101 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.76283661e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    -1.762837e-04        1      0   1.0e+02        -        0.04
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 2
+Size with cuts : 260 constraints, 567 variables, 496310860 nonzeros
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          1            1    -1.762853e-04    -1.762837e-04        0      1   1.0e+02       0.0%      0.04
+Explored 2 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective -1.7628525724944065e-04 Upper Bound -1.7628525724944065e-04
+Optimal solution found.
+Solution objective: -0.000176 , relative_mip_gap 0.000000 solution_bound -0.000176 presolve_time 0.027622 total_solve_time 0.055478 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 2 simplex_iterations 114
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [9e-07, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2015 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -492 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2507 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000330 scaling_factor -1.000000
+Model fingerprint: 0xa3b76fd0
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000330.
+cuOpt presolve time: 0.02
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9864300819500926e+01      67 3.06666502e+03 0.00e+00 0.04
+    1 +4.9858378103979760e+01     106 1.02173604e+02 0.00e+00 0.04
+Removed perturbation of 1.20e-06.
+
+
+Root relaxation solution found in 124 iterations and 0.00s by Dual Simplex
+Root relaxation objective -3.13927991e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    -3.139280e-04    -3.139280e-04        0      0   1.2e+02       0.0%      0.04
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective -3.1392799108251605e-04. Time 0.04.
+Explored 0 nodes in 0.04s.
+Absolute Gap 0.000000e+00 Objective -3.1392799108251605e-04 Upper Bound -3.1392799108251605e-04
+Optimal solution found.
+Solution objective: -0.000314 , relative_mip_gap 0.000000 solution_bound -0.000314 presolve_time 0.027295 total_solve_time 0.054653 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 125
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [9e-07, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2015 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -492 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2507 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.001009 scaling_factor -1.000000
+Model fingerprint: 0xbd151d62
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.001009.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9860191097832590e+01      68 3.06829543e+03 0.00e+00 0.04
+    1 +4.9852827300575207e+01     106 1.02173908e+02 0.00e+00 0.04
+Removed perturbation of 1.50e-06.
+
+
+Root relaxation solution found in 126 iterations and 0.00s by Dual Simplex
+Root relaxation objective +7.61962344e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    +7.619623e-04    +7.619623e-04        0      0   1.3e+02       0.0%      0.05
+Gomory    cuts : 1
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective 7.6196234422461228e-04. Time 0.05.
+Explored 0 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective 7.6196234422461228e-04 Upper Bound 7.6196234422461228e-04
+Optimal solution found.
+Solution objective: 0.000762 , relative_mip_gap 0.000000 solution_bound 0.000762 presolve_time 0.030412 total_solve_time 0.057761 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 127
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [9e-07, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2015 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -492 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2507 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000922 scaling_factor -1.000000
+Model fingerprint: 0x5a6c07d5
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000922.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9862153754696102e+01      66 2.95885016e+03 0.00e+00 0.04
+    1 +4.9856102175461345e+01     106 1.02172487e+02 0.00e+00 0.04
+Removed perturbation of 1.70e-06.
+
+
+Root relaxation solution found in 141 iterations and 0.00s by Dual Simplex
+Root relaxation objective +5.57184633e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    +5.571846e-04        1      0   1.4e+02        -        0.05
+Gomory    cuts : 0
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 2
+Size with cuts : 260 constraints, 567 variables, 524972636 nonzeros
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          1            1    +5.570809e-04    +5.571846e-04        0      1   1.6e+02       0.0%      0.05
+Explored 2 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective 5.5708090197602637e-04 Upper Bound 5.5708090197602637e-04
+Optimal solution found.
+Solution objective: 0.000557 , relative_mip_gap 0.000000 solution_bound 0.000557 presolve_time 0.029206 total_solve_time 0.057904 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 2 simplex_iterations 182
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [9e-07, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2015 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -492 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2507 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000864 scaling_factor -1.000000
+Model fingerprint: 0x6ff43b34
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000864.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9864674173538504e+01      64 2.85139955e+03 0.00e+00 0.04
+    1 +4.9858282779962202e+01     105 1.02170706e+02 0.00e+00 0.04
+Removed perturbation of 1.80e-06.
+
+
+Root relaxation solution found in 139 iterations and 0.00s by Dual Simplex
+Root relaxation objective +4.41543417e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    +4.415434e-04    +4.415434e-04        0      0   1.4e+02       0.0%      0.05
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective 4.4154341686377893e-04. Time 0.05.
+Explored 0 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective 4.4154341686377893e-04 Upper Bound 4.4154341686377893e-04
+Optimal solution found.
+Solution objective: 0.000442 , relative_mip_gap 0.000000 solution_bound 0.000442 presolve_time 0.028186 total_solve_time 0.056902 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 140
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [9e-07, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2013 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -488 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2503 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000739 scaling_factor -1.000000
+Model fingerprint: 0x10852233
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000739.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9867241922547649e+01      65 2.95884122e+03 0.00e+00 0.04
+    1 +4.9861948178766127e+01     105 1.02142840e+02 0.00e+00 0.04
+Removed perturbation of 1.40e-06.
+
+
+Root relaxation solution found in 131 iterations and 0.00s by Dual Simplex
+Root relaxation objective +1.90830970e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    +1.908310e-04        1      0   1.3e+02        -        0.04
+Gomory    cuts : 0
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 3
+Size with cuts : 260 constraints, 567 variables, 496353996 nonzeros
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          1            1    +1.908304e-04    +1.908310e-04        0      1   1.3e+02       0.0%      0.04
+Explored 2 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective 1.9083044328342127e-04 Upper Bound 1.9083044328342127e-04
+Optimal solution found.
+Solution objective: 0.000191 , relative_mip_gap 0.000000 solution_bound 0.000191 presolve_time 0.028009 total_solve_time 0.055588 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 2 simplex_iterations 150
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [8e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2013 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -488 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2503 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000739 scaling_factor -1.000000
+Model fingerprint: 0x728b0577
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000739.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9885418579507146e+01      61 2.54099679e+03 0.00e+00 0.04
+    1 +4.9879613203493555e+01     103 1.02118462e+02 0.00e+00 0.04
+Removed perturbation of 1.10e-06.
+
+
+Root relaxation solution found in 122 iterations and 0.00s by Dual Simplex
+Root relaxation objective +1.92264792e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    +1.922648e-04    +1.922648e-04        0      0   1.2e+02       0.0%      0.04
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective 1.9226479186403326e-04. Time 0.04.
+Explored 0 nodes in 0.04s.
+Absolute Gap 0.000000e+00 Objective 1.9226479186403326e-04 Upper Bound 1.9226479186403326e-04
+Optimal solution found.
+Solution objective: 0.000192 , relative_mip_gap 0.000000 solution_bound 0.000192 presolve_time 0.027650 total_solve_time 0.055108 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 123
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2013 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -488 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2503 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.000750 scaling_factor -1.000000
+Model fingerprint: 0xf37bd16b
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.000750.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9880987476457975e+01      61 2.54100466e+03 0.00e+00 0.04
+    1 +4.9874579193964195e+01     103 1.02163445e+02 0.00e+00 0.04
+Removed perturbation of 1.30e-06.
+
+
+Root relaxation solution found in 124 iterations and 0.00s by Dual Simplex
+Root relaxation objective +2.13518834e-04
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    +2.135188e-04    +2.135188e-04        0      0   1.2e+02       0.0%      0.04
+Gomory    cuts : 0
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective 2.1351883404976436e-04. Time 0.04.
+Explored 0 nodes in 0.04s.
+Absolute Gap 0.000000e+00 Objective 2.1351883404976436e-04 Upper Bound 2.1351883404976436e-04
+Optimal solution found.
+Solution objective: 0.000214 , relative_mip_gap 0.000000 solution_bound 0.000214 presolve_time 0.027470 total_solve_time 0.055013 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 125
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [2e-05, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2013 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -488 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2503 nonzeros
+Papilo presolve time: 0.00
+Objective offset 0.001079 scaling_factor -1.000000
+Model fingerprint: 0xeafb2d60
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset 0.001079.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9901936703162320e+01      61 2.34538489e+03 0.00e+00 0.04
+    1 +4.9890821250183514e+01     103 1.01940324e+02 0.00e+00 0.04
+Removed perturbation of 1.50e-06.
+
+
+Root relaxation solution found in 120 iterations and 0.00s by Dual Simplex
+Root relaxation objective -1.06185743e-03
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0             -inf    -1.061857e-03        1      0   1.2e+02        -        0.04
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 2
+Size with cuts : 260 constraints, 567 variables, 524842092 nonzeros
+Strong branching using 4 threads and 1 fractional variables
+Strong branching completed in 0.00s
+Exploring the B&B tree using 4 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+B          1            1    -1.061858e-03    -1.061857e-03        0      1   1.2e+02       0.0%      0.04
+Explored 2 nodes in 0.05s.
+Absolute Gap 0.000000e+00 Objective -1.0618575590310439e-03 Upper Bound -1.0618575590310439e-03
+Optimal solution found.
+Solution objective: -0.001062 , relative_mip_gap 0.000000 solution_bound -0.001062 presolve_time 0.028435 total_solve_time 0.055984 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 2 simplex_iterations 126
+Setting parameter time_limit to 3.000000e+02
+Setting parameter num_cpu_threads to 4
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 13.28 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 360 constraints, 408 variables (100 integers), and 2015 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-03, 1e+00]
+Constraint matrix coefficients range: [4e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [1e+00, 1e+10]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Original problem: 360 constraints, 408 variables, 2013 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 101 constraints, 101 variables, -488 nonzeros
+Presolved problem: 259 constraints, 307 variables, 2503 nonzeros
+Papilo presolve time: 0.00
+Objective offset -0.001809 scaling_factor -1.000000
+Model fingerprint: 0x66dff92e
+Running presolve!
+After cuOpt presolve: 259 constraints, 307 variables, objective offset -0.001809.
+cuOpt presolve time: 0.03
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +4.9901630092119348e+01      59 2.25309055e+03 0.00e+00 0.04
+    1 +4.9894052908958983e+01     103 1.02140009e+02 0.00e+00 0.04
+
+
+Root relaxation solution found in 100 iterations and 0.00s by Dual Simplex
+Root relaxation objective +1.58049436e-03
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    +1.580494e-03    +1.580494e-03        0      0   1.0e+02       0.0%      0.04
+Gomory    cuts : 0
+MIR       cuts : 1
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Optimal solution found at root node. Objective 1.5804943605019278e-03. Time 0.04.
+Explored 0 nodes in 0.04s.
+Absolute Gap 0.000000e+00 Objective 1.5804943605019278e-03 Upper Bound 1.5804943605019278e-03
+Optimal solution found.
+Solution objective: 0.001580 , relative_mip_gap 0.000000 solution_bound 0.001580 presolve_time 0.028109 total_solve_time 0.055779 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 0 simplex_iterations 101
+✅ Optimal: 0.064s, Obj=0.000692, Return=0.003460
+   Portfolio: 6 long, 0 short
+
+============================================================
+Period 3289/5066
+============================================================
+✅ Optimal: 0.063s, Obj=0.000102, Return=0.002356
+   Portfolio: 5 long, 0 short
+
+============================================================
+Period 3290/5066
+============================================================
+✅ Optimal: 0.065s, Obj=0.000028, Return=0.002208
+   Portfolio: 5 long, 0 short
+
+============================================================
+Period 3291/5066
+============================================================
+✅ Optimal: 0.063s, Obj=-0.000084, Return=0.002096
+   Portfolio: 5 long, 0 short
+
+============================================================
+Period 3292/5066
+============================================================
+✅ Optimal: 0.063s, Obj=-0.000161, Return=0.001982
+   Portfolio: 5 long, 0 short
+
+============================================================
+Period 3293/5066
+============================================================
+✅ Optimal: 0.062s, Obj=-0.000294, Return=0.001891
+   Portfolio: 5 long, 0 short
+
+============================================================
+Period 3294/5066
+============================================================
+✅ Optimal: 0.062s, Obj=-0.000176, Return=0.001960
+   Portfolio: 5 long, 0 short
+
+============================================================
+Period 3295/5066
+============================================================
+✅ Optimal: 0.061s, Obj=-0.000314, Return=0.002311
+   Portfolio: 5 long, 0 short
+
+============================================================
+Period 3296/5066
+============================================================
+✅ Optimal: 0.064s, Obj=0.000762, Return=0.003143
+   Portfolio: 4 long, 0 short
+
+============================================================
+Period 3297/5066
+============================================================
+✅ Optimal: 0.064s, Obj=0.000557, Return=0.002844
+   Portfolio: 4 long, 0 short
+
+============================================================
+Period 3298/5066
+============================================================
+✅ Optimal: 0.064s, Obj=0.000442, Return=0.002728
+   Portfolio: 4 long, 0 short
+
+============================================================
+Period 3299/5066
+============================================================
+✅ Optimal: 0.062s, Obj=0.000191, Return=0.002477
+   Portfolio: 4 long, 0 short
+
+============================================================
+Period 3300/5066
+============================================================
+✅ Optimal: 0.061s, Obj=0.000192, Return=0.002479
+   Portfolio: 4 long, 0 short
+
+============================================================
+Period 3301/5066
+============================================================
+✅ Optimal: 0.061s, Obj=0.000214, Return=0.002500
+   Portfolio: 4 long, 0 short
+
+============================================================
+Period 3302/5066
+============================================================
+✅ Optimal: 0.063s, Obj=-0.001062, Return=0.005739
+   Portfolio: 2 long, 0 short
+
+============================================================
+Period 3303/5066
+============================================================
+✅ Optimal: 0.062s, Obj=0.001580, Return=0.009416
+   Portfolio: 1 long, 0 short
+🧹 Garbage collected at Period 3303
+
+================================================================================
+  ✅ Completed Period 3254 ~ 3303 successfully
+================================================================================
+
+📊 Results saved to: debug_cuopt_resumed.xlsx
+💡 To continue: python3 /home/justin/lab/lingo-to-cuopt-parser/script/cuopt/omega_cuopt_resume_from_crash.py 3304 500
+

@@ -4,9 +4,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**Purpose**: Compare GPU-based (NVIDIA cuOpt) vs CPU-based (Gurobi) MILP solvers for Omega Ratio portfolio optimization.
+**Purpose**: Compare GPU-based (NVIDIA cuOpt) vs CPU-based (Gurobi) MILP solvers for portfolio optimization problems.
 
-**Core Finding**: cuOpt achieves 27-67% faster solve times on large problems (≥140h windows) but is 3-8× slower on small problems due to process startup overhead. Overall success rate: 97.5% (23,083 optimizations).
+**Models Implemented**:
+1. **Omega Ratio**: Risk-adjusted returns optimization (主要模型)
+2. **MAD (Mean Absolute Deviation)**: Downside risk minimization
+3. **Mean-CVaR**: Conditional Value-at-Risk optimization
+4. **CVaR**: Value-at-Risk with sliding windows
+
+**Core Finding** (Omega Ratio model):
+- cuOpt achieves 27-67% faster solve times on large problems (≥140h windows)
+- cuOpt is 3-8× slower on small problems due to process startup overhead
+- Overall success rate: 97.5% (23,083 optimizations)
 
 **Key Trade-off**:
 - Gurobi: 100% success rate, provides MIP gap guarantees, better for small problems
@@ -55,26 +64,54 @@ Orchestrator (run_all_periods_isolated.py)
 
 ```
 script/
-  ├── gurobi/           # Gurobi optimization scripts
-  │   ├── omega_gurobi_parameterized.py  # Main script, accepts window_name + window_size
-  │   └── batch_run_trading_time.sh      # Run all 5 windows sequentially
-  └── cuopt/            # cuOpt optimization scripts
-      ├── omega_cuopt_parameterized.py   # cuOpt optimization (similar interface)
-      └── omega_cuopt_4threads.py        # 4-thread version
-
-run_all_periods_isolated.py       # Orchestrator for process-isolated execution
-solve_single_period.py             # Single period solver (7h window)
-solve_single_period_flexible.py   # Flexible window size solver
+  ├── omega/                        # Omega Ratio 模型
+  │   ├── cuopt/                   # cuOpt 實現
+  │   │   ├── omega_cuopt_parameterized.py
+  │   │   ├── omega_cuopt_4threads.py
+  │   │   └── omega_longonly_cuopt.py
+  │   └── gurobi/                  # Gurobi 實現
+  │       ├── omega_gurobi_parameterized.py
+  │       └── omega_longonly_gurobi.py
+  ├── mad/                         # MAD 模型
+  │   ├── cuopt/
+  │   │   └── mad_cuopt_parameterized.py
+  │   └── gurobi/
+  │       └── mad_gurobi_parameterized.py
+  ├── mean-cvar/                   # Mean-CVaR 模型
+  │   ├── cuopt/
+  │   └── gurobi/
+  ├── cvar/                        # CVaR 模型（共用模組）
+  ├── vrp/                         # VRP 模型
+  │   ├── cuopt/
+  │   └── gurobi/
+  ├── get_data/                    # 資料下載腳本
+  └── utils/                       # 工具腳本和 Shell 檔案
+      ├── batch_run_trading_time.sh
+      ├── run_omega_longonly_cuopt_all.sh
+      ├── run_mad_cuopt_all.sh
+      └── ... (所有執行腳本)
 
 results/
-  ├── gurobi/trading_time/          # Gurobi Excel results (.xlsx)
-  ├── cuopt/trading_time/           # cuOpt Excel results + comparison reports (.md)
-  └── README.md                     # Results organization guide
+  ├── omega/                       # Omega 結果
+  │   ├── cuopt/
+  │   ├── gurobi/
+  │   ├── docs/                    # Omega 文檔
+  │   └── mps/                     # MPS 測試檔案
+  ├── mad/                         # MAD 結果
+  │   ├── cuopt/
+  │   ├── gurobi/
+  │   └── docs/                    # MAD 文檔
+  ├── mean-cvar/                   # Mean-CVaR 結果
+  ├── cvar/                        # CVaR 結果
+  │   ├── cuopt/
+  │   ├── gurobi/
+  │   └── docs/
+  └── docs/                        # 通用文檔
 
 docs/
-  ├── CUOPT_SUBPROCESS_STRATEGY.md  # Complete subprocess isolation documentation
-  ├── GPU_MEMORY_SOLUTION.md        # GPU memory leak solution
-  └── CUOPT_FAILURE_ANALYSIS.md     # Failure root cause analysis
+  ├── CUOPT_SUBPROCESS_STRATEGY.md  # cuOpt 子程序隔離策略
+  ├── GPU_MEMORY_SOLUTION.md        # GPU 記憶體洩漏解決方案
+  └── CUOPT_FAILURE_ANALYSIS.md     # cuOpt 失敗原因分析
 
 datasets/
   └── sp500_2y_hourly_returns.csv   # 5,073 periods × 473 stocks
@@ -82,48 +119,98 @@ datasets/
 
 ## Running Optimizations
 
-### Gurobi (CPU-based)
+### Omega Ratio Model
+
+#### Gurobi (CPU-based)
 
 **Single window**:
 ```bash
-python script/gurobi/omega_gurobi_parameterized.py 1d 7
-python script/gurobi/omega_gurobi_parameterized.py 1m 140
+python script/omega/gurobi/omega_gurobi_parameterized.py 1d 7
+python script/omega/gurobi/omega_gurobi_parameterized.py 1m 140
 ```
 
 **All windows** (sequential, ~6 hours):
 ```bash
-cd script/gurobi
-bash batch_run_trading_time.sh
+bash script/utils/batch_run_trading_time.sh
 ```
 
-**Output**: `results/gurobi/trading_time/omega_gurobi_{window}.xlsx`
+**Output**: `results/omega/gurobi/omega_gurobi_{window}.xlsx`
 
-### cuOpt (GPU-based)
+#### cuOpt (GPU-based)
 
 **Important**: Must use process isolation strategy to avoid GPU memory leaks.
 
 **Process-isolated execution** (recommended):
 ```bash
 # Run all 5,066 periods for 1d window with subprocess isolation
-python run_all_periods_isolated.py
+python script/omega/cuopt/run_all_periods_isolated.py
 
 # Or use the flexible solver for different windows
-python solve_single_period_flexible.py <period> <window_size> [prev_weights_json]
+python script/omega/cuopt/solve_single_period_flexible.py <period> <window_size> [prev_weights_json]
 ```
 
 **Direct execution** (single window, use with caution):
 ```bash
-python script/cuopt/omega_cuopt_parameterized.py 1d 7
+python script/omega/cuopt/omega_cuopt_parameterized.py 1d 7
 # Warning: May encounter GPU memory accumulation on large runs
 ```
 
 **Shell wrapper scripts**:
 ```bash
-./run_omega_cuopt_safe.sh        # Safe execution with monitoring
-./run_omega_cuopt_4threads.sh    # 4-thread version
+bash script/utils/run_omega_longonly_cuopt_all.sh  # Long-only version
+bash script/utils/run_omega_cuopt_all.sh           # Full version
 ```
 
-**Output**: `results/cuopt/trading_time/omega_cuopt_{window}.xlsx`
+**Output**: `results/omega/cuopt/omega_cuopt_{window}.xlsx`
+
+### MAD Model
+
+**Gurobi**:
+```bash
+python script/mad/gurobi/mad_gurobi_parameterized.py <window_name> <window_size>
+# Or run all windows:
+bash script/utils/run_mad_gurobi_all.sh
+```
+
+**cuOpt**:
+```bash
+python script/mad/cuopt/mad_cuopt_parameterized.py <window_name> <window_size>
+# Or run all windows:
+bash script/utils/run_mad_cuopt_all.sh
+```
+
+**Output**: `results/mad/{solver}/mad_{solver}_{window}.txt`
+
+### Mean-CVaR Model
+
+**Gurobi**:
+```bash
+python script/mean-cvar/gurobi/mean_cvar_gurobi_sliding.py
+# Or run all:
+bash script/utils/run_mean_cvar_gurobi_all.sh
+```
+
+**cuOpt**:
+```bash
+python script/mean-cvar/cuopt/mean_cvar_cuopt_sliding.py
+# Or run all:
+bash script/utils/run_mean_cvar_cuopt_all.sh
+```
+
+**Output**: `results/mean-cvar/{solver}/mean_cvar_{solver}_{window}.xlsx`
+
+### CVaR Model
+
+**Sliding window tests**:
+```bash
+# cuOpt with different window sizes
+bash script/utils/cvar_run_all_sliding_windows.sh
+
+# Gurobi sliding windows
+python script/cvar/cvar_gurobi_sliding_window.py
+```
+
+**Output**: `results/cvar/{solver}/cvar_{solver}_{window}.xlsx`
 
 ## Key Configuration Parameters
 
@@ -164,17 +251,30 @@ Each optimization produces an Excel file with sheets:
 
 ### Comparison Reports
 
-Located in `results/cuopt/trading_time/`:
+**Omega Ratio 比較報告** (位於 `results/omega/docs/`):
+1. **cuOpt_vs_Gurobi_詳細比較報告.md**: 完整性能比較
+   - 不同視窗大小的求解時間比較
+   - MIP gap 分析 (Gurobi 提供 gap，cuOpt 不提供)
+   - 成功率、品質指標、成本分析
 
-1. **cuOpt_vs_Gurobi_詳細比較報告.md**: Full performance comparison
-   - Solve time comparison by window size
-   - MIP gap analysis (Gurobi provides gap, cuOpt doesn't)
-   - Success rate, quality metrics, cost analysis
+2. **cuopt_性能與質量分析報告.md**: cuOpt 專門分析
+   - 跨視窗大小的性能表現
+   - 子程序隔離開銷分析
+   - 1y 視窗失敗分析 (15.8% 失敗率)
 
-2. **cuopt_性能與質量分析報告.md**: cuOpt-specific analysis
-   - Performance across window sizes
-   - Subprocess isolation overhead breakdown
-   - Failure analysis for 1y window (15.8% failure rate)
+**MAD 模型報告** (位於 `results/mad/docs/`):
+- MAD_cuOpt_vs_Gurobi_詳細比較報告.md
+- MAD_三方比較報告.md
+- MAD_性能比較報告.md
+
+**CVaR 模型報告** (位於 `results/cvar/docs/`):
+- CVaR_cuOpt_vs_Gurobi_詳細比較報告.md
+- CVaR_三方比較報告.md
+
+**通用文檔** (位於 `results/docs/`):
+- FOLDER_REORGANIZATION_REPORT_20260414.md (資料夾整理報告)
+- DATA_CLEANING_REPORT.md
+- PROJECT_ORGANIZATION_SUMMARY.md
 
 ## Understanding cuOpt Solve Status
 

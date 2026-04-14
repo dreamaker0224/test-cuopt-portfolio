@@ -1,0 +1,6 @@
+cuopt-bug-repo/
+
+# Large dataset files (>100MB)
+archive/datasets/russell3000/*.csv
+datasets/russell3000/*.csv
+nvidia_issue_mre/*.csv

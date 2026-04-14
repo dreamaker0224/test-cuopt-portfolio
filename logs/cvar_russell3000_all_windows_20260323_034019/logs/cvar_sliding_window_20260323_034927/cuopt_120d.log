@@ -1,0 +1,5 @@
+================================================================================
+CVaR Sliding Window - cuOpt | Window: 120d | Rebalance: 20d
+================================================================================
+開始: 2026-03-23 03:49:29
+[Errno 2] No such file or directory: 'datasets/russell3000/us_stocks_30y_daily_returns.csv'

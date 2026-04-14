@@ -1,0 +1,11 @@
+================================================================================
+  Mean Absolute Deviation Portfolio Optimization - cuOpt
+  Window: 60d (60 periods)
+================================================================================
+
+Loading data from ../../../datasets/russell3000/us_stocks_30y_daily_returns.csv...
+Data loaded: (7547, 1677) (7547 periods × 1677 stocks)
+
+Model parameters:
+  Stocks: 1677
+name 'K_MAX' is not defined

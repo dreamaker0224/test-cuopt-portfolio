@@ -1,0 +1,78 @@
+========== 開始時間: 2026-03-28 08:19:08 ==========
+================================================================================
+  Mean-CVaR Portfolio Optimization - cuOpt (PDLP)
+  Window: 120d (120 periods)
+================================================================================
+開始時間: 2026-03-28 08:19:08
+
+載入數據: datasets/russell3000/us_stocks_30y_daily_returns.csv
+數據形狀: (7547, 1677) (7547 期 × 1677 股票)
+
+模型參數:
+  股票數: 1677
+  權重範圍: [0, 0.4]
+  最低回報: 0.0001
+  風險厭惡係數 λ: 0.5
+  CVaR 置信水平 α: 0.95
+  算法: PDLP (Stable2)
+  時間限制: 1800s
+  執行緒: 19
+
+測試單期 (period 0)...
+
+Setting parameter method to 1
+Setting parameter pdlp_solver_mode to 1
+Setting parameter time_limit to 1.800000e+03
+Setting parameter num_cpu_threads to 19
+cuOpt version: 25.10.1, git hash: 876fcfc, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 2.47 GiB
+CUDA 13.0, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: ffffffbdfffffffaffffffb7ffffff8e-fff
+
+Solving a problem with 122 constraints, 1798 variables (0 integers), and 204834 nonzeros
+Problem scaling:
+Objective coefficents range:          [8e-07, 5e-01]
+Constraint matrix coefficients range: [8e-07, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 4e-01]
+Warning: input problem contains a large range of coefficients: consider reformulating to avoid numerical difficulties.
+
+Third-party presolve is disabled, skipping
+Objective offset -0.000000 scaling_factor -1.000000
+   Iter    Primal Obj.      Dual Obj.    Gap        Primal Res.  Dual Res.   Time
+      0 -0.00000000e+00 +3.68047000e-01  3.68e-01   1.00e+00     0.00e+00   0.123s
+      1 +6.84446683e-05 +4.98805202e+01  4.99e+01   9.73e-01     0.00e+00   0.133s
+    760 +3.28211291e-03 +3.38059607e-03  9.85e-05   1.11e-04     0.00e+00   0.183s
+LP Solver status:                Optimal
+Primal objective:                +3.28211291e-03
+Dual objective:                  +3.38059607e-03
+Duality gap (abs/rel):           +9.85e-05 / +9.78e-05
+Primal infeasibility (abs/rel):  +1.11e-04 / +5.53e-05
+Dual infeasibility (abs/rel):    +0.00e+00 / +0.00e+00
+PDLP finished
+Status: Optimal   Objective: 3.28211291e-03  Iterations: 760  Time: 0.155s, Total time 0.187s
+================================================================================
+結果
+================================================================================
+狀態: Optimal
+求解時間: 0.23s
+建模時間: 0.00s
+變數: 1798
+約束: 122
+
+✓ 找到可行解
+目標值: 0.00328211
+期望回報: 0.004111
+CVaR: 0.001657
+VaR (ζ): 0.001657
+資產數: 37
+最大權重: 0.1185
+
+完成時間: 2026-03-28 08:19:10
+================================================================================
+
+========== 結束時間: 2026-03-28 08:19:10 ==========
+Exit Code: 0
+耗時: 2s
+
+✓ 120d 完成 (耗時: 2s)

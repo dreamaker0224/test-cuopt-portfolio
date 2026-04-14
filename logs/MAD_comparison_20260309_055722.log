@@ -1,0 +1,86 @@
+════════════════════════════════════════════════════════════════
+  MAD Portfolio Optimization: Gurobi vs cuOpt Comparison
+  Window: 1d (7 periods)
+════════════════════════════════════════════════════════════════
+
+────────────────────────────────────────────────────────────────
+  Part 1/2: Running Gurobi MAD Optimization
+────────────────────────────────────────────────────────────────
+
+================================================================================
+  Mean Absolute Deviation Portfolio Optimization - Gurobi
+  Window: 1d (7 periods)
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+Traceback (most recent call last):
+  File "/home/justin/lab/lingo-to-cuopt-parser/script/gurobi/MAD/mad_gurobi_parameterized.py", line 302, in <module>
+    main()
+  File "/home/justin/lab/lingo-to-cuopt-parser/script/gurobi/MAD/mad_gurobi_parameterized.py", line 297, in main
+    results = run_optimization(window_name, window_size)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/lab/lingo-to-cuopt-parser/script/gurobi/MAD/mad_gurobi_parameterized.py", line 170, in run_optimization
+    df = load_data()
+         ^^^^^^^^^^^
+  File "/home/justin/lab/lingo-to-cuopt-parser/script/gurobi/MAD/mad_gurobi_parameterized.py", line 47, in load_data
+    df = pd.read_csv(DATA_FILE, index_col=0, parse_dates=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/pandas/io/common.py", line 873, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'datasets/sp500_2y_hourly_returns.csv'
+
+✓ Gurobi optimization completed successfully
+  Time: 1s
+  Log: logs/MAD/mad_gurobi_1d_20260309_055722.log
+
+
+────────────────────────────────────────────────────────────────
+  Part 2/2: Running cuOpt MAD Optimization
+────────────────────────────────────────────────────────────────
+
+================================================================================
+  Mean Absolute Deviation Portfolio Optimization - cuOpt
+  Window: 1d (7 periods)
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+[Errno 2] No such file or directory: 'datasets/sp500_2y_hourly_returns.csv'
+
+✓ cuOpt optimization completed successfully
+  Time: 0s
+  Log: logs/MAD/mad_cuopt_1d_20260309_055722.log
+
+
+════════════════════════════════════════════════════════════════
+  Performance Comparison Results
+════════════════════════════════════════════════════════════════
+
+Execution Summary:
+  Gurobi: 1s (0m 1s)
+  cuOpt:  0s (0m 0s)
+
+Result files:
+  ✗ Gurobi: No result file generated
+  ✗ cuOpt:  No result file generated
+
+Log files:
+  Gurobi: logs/MAD/mad_gurobi_1d_20260309_055722.log
+  cuOpt:  logs/MAD/mad_cuopt_1d_20260309_055722.log
+
+════════════════════════════════════════════════════════════════
+  Comparison complete!
+════════════════════════════════════════════════════════════════
+

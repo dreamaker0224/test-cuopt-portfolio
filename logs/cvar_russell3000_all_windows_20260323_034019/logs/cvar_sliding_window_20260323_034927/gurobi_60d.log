@@ -1,0 +1,26 @@
+================================================================================
+CVaR Sliding Window - Gurobi | Window: 60d | Rebalance: 20d
+================================================================================
+開始: 2026-03-23 03:49:29
+Traceback (most recent call last):
+  File "/home/justin/lab/lingo-to-cuopt-parser/logs/cvar_russell3000_all_windows_20260323_034019/script/cvar/cvar_gurobi_sliding_window.py", line 168, in <module>
+    run_sliding_window('datasets/russell3000/us_stocks_30y_daily_returns.csv', int(sys.argv[1]), 20, 600)
+  File "/home/justin/lab/lingo-to-cuopt-parser/logs/cvar_russell3000_all_windows_20260323_034019/script/cvar/cvar_gurobi_sliding_window.py", line 99, in run_sliding_window
+    df = pd.read_csv(data_file, index_col=0, parse_dates=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/pandas/io/common.py", line 873, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'datasets/russell3000/us_stocks_30y_daily_returns.csv'

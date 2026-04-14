@@ -1,0 +1,64 @@
+════════════════════════════════════════════════════════════════
+  cuOpt Small Scale Test
+  Finding stable problem size
+════════════════════════════════════════════════════════════════
+
+Original problem: 473 stocks → FAILED (memory explosion)
+Testing: 20, 50, 100, 150 stocks
+
+Config: tiny
+
+Installing dependencies...
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+Running small scale test...
+
+/usr/local/lib/python3.13/dist-packages/cuopt/linear_programming/data_model/data_model.py:307: UserWarning: Casting variable_lower_bounds from int64 to float64
+  super().set_variable_lower_bounds(variable_lower_bounds)
+================================================================================
+  MAD Portfolio Optimization - Small Scale cuOpt Test
+  Finding stable problem size for cuOpt
+================================================================================
+
+Original problem: 473 stocks (946 integer variables) → FAILED
+Testing smaller scales...
+
+
+================================================================================
+  Testing: TINY
+  Stocks: 20, K_MAX: 10
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+Selected 20 stocks from 473 total
+Data shape: (5073, 20)
+Problem size:
+  Constraints: 57
+  Variables: 47 (20 integers)
+  Window size: 7 periods
+
+Running 10 test periods...
+
+  Period 6: ❌ Not Solved
+  Period 7: ❌ Not Solved
+  Period 8: ❌ Not Solved
+  Period 9: ✅ 0.049s (MAD=0.000622, Assets=9)
+  Period 10: ✅ 0.049s (MAD=0.000000, Assets=10)
+  Period 11: ✅ 0.047s (MAD=0.000000, Assets=10)
+  Period 12: ✅ 0.053s (MAD=0.000000, Assets=10)
+  Period 13: ✅ 0.052s (MAD=0.000000, Assets=10)
+  Period 14: ✅ 0.048s (MAD=0.000000, Assets=10)
+  Period 15: ❌ Not Solved
+
+================================================================================
+  Summary for TINY
+================================================================================
+  Success rate: 6/10 (60.0%)
+  Average time: 0.050s per period
+  ❌ UNSTABLE - Many failures
+
+════════════════════════════════════════════════════════════════
+  Test completed
+════════════════════════════════════════════════════════════════
+cuopt-small-scale-test
+

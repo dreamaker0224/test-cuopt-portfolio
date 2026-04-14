@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/home/justin/lab/lingo-to-cuopt-parser/script/cuopt/omega_cuopt_resume_from_crash.py", line 7, in <module>
+    from cuopt.linear_programming.problem import Problem, INTEGER, CONTINUOUS, MAXIMIZE
+  File "/home/justin/.local/lib/python3.12/site-packages/cuopt/__init__.py", line 12, in <module>
+    from cuopt import linear_programming, routing
+  File "/home/justin/.local/lib/python3.12/site-packages/cuopt/routing/__init__.py", line 5, in <module>
+    from cuopt.routing.utils import (
+  File "/home/justin/.local/lib/python3.12/site-packages/cuopt/routing/utils.py", line 14, in <module>
+    from cuopt.routing import utils_wrapper
+  File "cuopt/routing/utils_wrapper.pyx", line 38, in init cuopt.routing.utils_wrapper
+  File "/home/justin/.local/lib/python3.12/site-packages/cudf/core/series.py", line 555, in __init__
+    column = as_column(data, nan_as_null=nan_as_null, dtype=dtype)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/cudf/core/column/column.py", line 3342, in as_column
+    return as_column(arbitrary, nan_as_null=nan_as_null, dtype=dtype)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/cudf/core/column/column.py", line 2811, in as_column
+    column = ColumnBase.from_arrow(arbitrary)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/.local/lib/python3.12/site-packages/cudf/core/column/column.py", line 986, in from_arrow
+    result = cls.from_pylibcudf(plc.Column.from_arrow(array))
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pylibcudf/column.pyx", line 469, in pylibcudf.column.Column.from_arrow
+MemoryError: std::bad_alloc: out_of_memory: CUDA error (failed to allocate 4 bytes) at: /tmp/pip-build-env-5adu7k8c/normal/lib/python3.12/site-packages/librmm/include/rmm/mr/cuda_memory_resource.hpp:51: cudaErrorMemoryAllocation out of memory

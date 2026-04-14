@@ -46,7 +46,7 @@ DELTA = 0.5
 TAU = 0.001
 TS1 = TS2 = 0.0025  # Only buying and selling transaction costs (no short sell costs)
 LOW = 0.01
-UP = 1.0
+UP = 0.4  # Changed from 1.0 to 0.4 (maximum 40% position size)
 REQUIRED_RETURN = 0.00001
 STEP = 20  # Rebalancing every 20 days
 NUM_THREADS = 10

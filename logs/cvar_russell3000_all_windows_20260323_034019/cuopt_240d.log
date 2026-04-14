@@ -1,0 +1,45 @@
+Setting parameter time_limit to 1.800000e+03
+Setting parameter num_cpu_threads to 10
+Setting parameter log_to_console to true
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 8.13 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 242 constraints, 1138 variables (0 integers), and 217554 nonzeros
+Problem scaling:
+Objective coefficents range:          [8e-02, 1e+00]
+Constraint matrix coefficients range: [1e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 4e-01]
+
+Using PSLP presolver
+PSLP Presolved problem: 242 constraints, 1138 variables, 217554 non-zeros
+PSLP presolve time: 0.04s
+Objective offset 0.000000 scaling_factor 1.000000
+Running concurrent (showing only PDLP log)
+
+   Iter    Primal Obj.      Dual Obj.    Gap        Primal Res.  Dual Res.   Time
+      0 +0.00000000e+00 +0.00000000e+00  0.00e+00   1.00e+00     1.63e+00   0.093s
+Dual simplex finished in 0.13 seconds
+PDLP finished
+Barrier finished in 0.13 seconds
+Concurrent time: 0.135s
+Solved with dual simplex
+Status: Optimal   Objective: 0.00000000e+00  Iterations: 494  Time: 0.135s
+Primal residual (abs/rel): 2.14e-14/8.12e-15
+Dual   residual (abs/rel): 0.00e+00/0.00e+00
+================================================================================
+CVaR cuOpt 測試 - Russell 3000 (240d 窗口)
+================================================================================
+測試時間: 2026-03-23 03:40:22
+
+Stocks (N): 897, Scenarios (T): 240
+Variables: 1138, Constraints: 242
+
+Status: Optimal, Solve Time: 0.17s
+Objective: 0.000000
+CVaR: 0.000000
+Return: 0.000829 (0.0829%)
+Assets: 105
+Build: 0.02s, Solve: 0.17s

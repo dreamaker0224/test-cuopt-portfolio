@@ -1,0 +1,88 @@
+================================================================================
+Omega Ratio Portfolio Optimization - Window: 1w (35 periods)
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+Data shape: (5073, 473) (5073 periods x 473 stocks)
+Number of optimization periods: 5038
+Logic: Use periods [i, i+34] to optimize for period i+35
+Output: results/gurobi/omega_gurobi_1w.xlsx
+
+Starting rolling window optimization...
+
+Period 1/5038: Training on 2023-04-04 14:30:00+00:00 to 2023-04-12 13:30:00+00:00, predict period 36 ... Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2787587
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+Status: optimal, Obj: 0.000557, Long: 3, Short: 0, Time: 0.38s
+Period 100/5038: Training on 2023-04-25 15:30:00+00:00 to 2023-05-02 14:30:00+00:00, predict period 135 ... Status: optimal, Obj: -0.000932, Long: 7, Short: 0, Time: 0.09s
+Period 200/5038: Training on 2023-05-15 17:30:00+00:00 to 2023-05-22 16:30:00+00:00, predict period 235 ... Status: optimal, Obj: 0.000343, Long: 9, Short: 0, Time: 0.09s
+Period 300/5038: Training on 2023-06-05 19:30:00+00:00 to 2023-06-12 18:30:00+00:00, predict period 335 ... Status: optimal, Obj: 0.000112, Long: 9, Short: 0, Time: 0.08s
+Period 400/5038: Training on 2023-06-27 14:30:00+00:00 to 2023-07-05 17:30:00+00:00, predict period 435 ... Status: optimal, Obj: 0.000241, Long: 15, Short: 0, Time: 0.04s
+Period 500/5038: Training on 2023-07-19 13:30:00+00:00 to 2023-07-25 19:30:00+00:00, predict period 535 ... Status: optimal, Obj: -0.001281, Long: 16, Short: 0, Time: 0.05s
+Period 600/5038: Training on 2023-08-08 15:30:00+00:00 to 2023-08-15 14:30:00+00:00, predict period 635 ... Status: optimal, Obj: -0.000626, Long: 17, Short: 0, Time: 0.06s
+Period 700/5038: Training on 2023-08-28 17:30:00+00:00 to 2023-09-05 16:30:00+00:00, predict period 735 ... Status: optimal, Obj: -0.000942, Long: 17, Short: 0, Time: 0.04s
+Period 800/5038: Training on 2023-09-18 19:30:00+00:00 to 2023-09-25 18:30:00+00:00, predict period 835 ... Status: optimal, Obj: -0.001027, Long: 16, Short: 0, Time: 0.04s
+Period 900/5038: Training on 2023-10-09 14:30:00+00:00 to 2023-10-16 13:30:00+00:00, predict period 935 ... Status: optimal, Obj: -0.000912, Long: 14, Short: 0, Time: 0.04s
+Period 1000/5038: Training on 2023-10-27 16:30:00+00:00 to 2023-11-03 15:30:00+00:00, predict period 1035 ... Status: optimal, Obj: -0.000268, Long: 14, Short: 0, Time: 0.05s
+Period 1100/5038: Training on 2023-11-16 19:30:00+00:00 to 2023-11-27 14:30:00+00:00, predict period 1135 ... Status: optimal, Obj: -0.000563, Long: 16, Short: 0, Time: 0.04s
+Period 1200/5038: Training on 2023-12-08 17:30:00+00:00 to 2023-12-15 16:30:00+00:00, predict period 1235 ... Status: optimal, Obj: -0.000218, Long: 19, Short: 0, Time: 0.04s
+Period 1300/5038: Training on 2023-12-29 19:30:00+00:00 to 2024-01-08 18:30:00+00:00, predict period 1335 ... Status: optimal, Obj: -0.001095, Long: 15, Short: 0, Time: 0.05s
+Period 1400/5038: Training on 2024-01-23 14:30:00+00:00 to 2024-01-29 20:30:00+00:00, predict period 1435 ... Status: optimal, Obj: -0.000440, Long: 13, Short: 0, Time: 0.05s
+Period 1500/5038: Training on 2024-02-12 16:30:00+00:00 to 2024-02-20 15:30:00+00:00, predict period 1535 ... Status: optimal, Obj: -0.000463, Long: 6, Short: 0, Time: 0.04s
+Period 1600/5038: Training on 2024-03-04 18:30:00+00:00 to 2024-03-11 16:30:00+00:00, predict period 1635 ... Status: optimal, Obj: -0.000527, Long: 3, Short: 0, Time: 0.05s
+Period 1700/5038: Training on 2024-03-22 19:30:00+00:00 to 2024-04-01 18:30:00+00:00, predict period 1735 ... Status: optimal, Obj: -0.000549, Long: 7, Short: 0, Time: 0.04s
+Period 1800/5038: Training on 2024-04-15 14:30:00+00:00 to 2024-04-22 13:30:00+00:00, predict period 1835 ... Status: optimal, Obj: -0.000173, Long: 8, Short: 0, Time: 0.05s
+Period 1900/5038: Training on 2024-05-03 16:30:00+00:00 to 2024-05-10 15:30:00+00:00, predict period 1935 ... Status: optimal, Obj: -0.000029, Long: 11, Short: 0, Time: 0.05s
+Period 2000/5038: Training on 2024-05-23 18:30:00+00:00 to 2024-05-31 17:30:00+00:00, predict period 2035 ... Status: optimal, Obj: -0.001178, Long: 9, Short: 0, Time: 0.05s
+Period 2100/5038: Training on 2024-06-14 13:30:00+00:00 to 2024-06-21 19:30:00+00:00, predict period 2135 ... Status: optimal, Obj: -0.001400, Long: 10, Short: 0, Time: 0.05s
+Period 2200/5038: Training on 2024-07-08 19:30:00+00:00 to 2024-07-15 18:30:00+00:00, predict period 2235 ... Status: optimal, Obj: -0.000990, Long: 12, Short: 0, Time: 0.05s
+Period 2300/5038: Training on 2024-07-29 14:30:00+00:00 to 2024-08-05 13:30:00+00:00, predict period 2335 ... Status: optimal, Obj: -0.002250, Long: 14, Short: 0, Time: 0.04s
+Period 2400/5038: Training on 2024-08-16 16:30:00+00:00 to 2024-08-23 15:30:00+00:00, predict period 2435 ... Status: optimal, Obj: -0.000666, Long: 17, Short: 0, Time: 0.04s
+Period 2500/5038: Training on 2024-09-06 18:30:00+00:00 to 2024-09-13 17:30:00+00:00, predict period 2535 ... Status: optimal, Obj: 0.000207, Long: 17, Short: 0, Time: 0.04s
+Period 2600/5038: Training on 2024-09-27 13:30:00+00:00 to 2024-10-03 19:30:00+00:00, predict period 2635 ... Status: optimal, Obj: -0.000844, Long: 16, Short: 0, Time: 0.04s
+Period 2700/5038: Training on 2024-10-17 15:30:00+00:00 to 2024-10-24 14:30:00+00:00, predict period 2735 ... Status: optimal, Obj: -0.001259, Long: 18, Short: 0, Time: 0.05s
+Period 2800/5038: Training on 2024-11-06 18:30:00+00:00 to 2024-11-13 17:30:00+00:00, predict period 2835 ... Status: optimal, Obj: 0.004714, Long: 2, Short: 0, Time: 0.05s
+Period 2900/5038: Training on 2024-11-26 20:30:00+00:00 to 2024-12-05 15:30:00+00:00, predict period 2935 ... Status: optimal, Obj: 0.000705, Long: 6, Short: 0, Time: 0.05s
+Period 3000/5038: Training on 2024-12-18 18:30:00+00:00 to 2024-12-26 20:30:00+00:00, predict period 3035 ... Status: optimal, Obj: -0.001331, Long: 11, Short: 0, Time: 0.04s
+Period 3100/5038: Training on 2025-01-13 16:30:00+00:00 to 2025-01-21 15:30:00+00:00, predict period 3135 ... Status: optimal, Obj: -0.000520, Long: 13, Short: 0, Time: 0.04s
+Period 3200/5038: Training on 2025-02-03 18:30:00+00:00 to 2025-02-10 17:30:00+00:00, predict period 3235 ... Status: optimal, Obj: 0.000692, Long: 13, Short: 0, Time: 0.04s
+Period 3300/5038: Training on 2025-02-24 20:30:00+00:00 to 2025-03-03 19:30:00+00:00, predict period 3335 ... Status: optimal, Obj: -0.001586, Long: 10, Short: 0, Time: 0.06s
+Period 3400/5038: Training on 2025-03-17 14:30:00+00:00 to 2025-03-24 13:30:00+00:00, predict period 3435 ... Status: optimal, Obj: -0.001320, Long: 13, Short: 0, Time: 0.05s
+Period 3500/5038: Training on 2025-04-04 16:30:00+00:00 to 2025-04-11 15:30:00+00:00, predict period 3535 ... Status: optimal, Obj: -0.001220, Long: 9, Short: 0, Time: 0.05s
+Period 3600/5038: Training on 2025-04-25 18:30:00+00:00 to 2025-05-02 17:30:00+00:00, predict period 3635 ... Status: optimal, Obj: -0.000516, Long: 13, Short: 0, Time: 0.04s
+Period 3700/5038: Training on 2025-05-16 13:30:00+00:00 to 2025-05-22 19:30:00+00:00, predict period 3735 ... Status: optimal, Obj: -0.001039, Long: 10, Short: 0, Time: 0.04s
+Period 3800/5038: Training on 2025-06-06 15:30:00+00:00 to 2025-06-13 14:30:00+00:00, predict period 3835 ... Status: optimal, Obj: -0.001028, Long: 12, Short: 0, Time: 0.05s
+Period 3900/5038: Training on 2025-06-27 17:30:00+00:00 to 2025-07-08 13:30:00+00:00, predict period 3935 ... Status: optimal, Obj: -0.001200, Long: 12, Short: 0, Time: 0.05s
+Period 4000/5038: Training on 2025-07-21 16:30:00+00:00 to 2025-07-28 15:30:00+00:00, predict period 4035 ... Status: optimal, Obj: -0.000306, Long: 17, Short: 0, Time: 0.04s
+Period 4100/5038: Training on 2025-08-08 18:30:00+00:00 to 2025-08-15 17:30:00+00:00, predict period 4135 ... Status: optimal, Obj: -0.000258, Long: 13, Short: 0, Time: 0.05s
+Period 4200/5038: Training on 2025-08-29 13:30:00+00:00 to 2025-09-05 19:30:00+00:00, predict period 4235 ... Status: optimal, Obj: -0.001112, Long: 22, Short: 0, Time: 0.04s
+Period 4300/5038: Training on 2025-09-19 15:30:00+00:00 to 2025-09-26 14:30:00+00:00, predict period 4335 ... Status: optimal, Obj: -0.000736, Long: 5, Short: 0, Time: 0.05s
+Period 4400/5038: Training on 2025-10-09 17:30:00+00:00 to 2025-10-16 16:30:00+00:00, predict period 4435 ... Status: optimal, Obj: -0.001186, Long: 11, Short: 0, Time: 0.04s
+Period 4500/5038: Training on 2025-10-29 19:30:00+00:00 to 2025-11-05 19:30:00+00:00, predict period 4535 ... Status: optimal, Obj: -0.000791, Long: 15, Short: 0, Time: 0.04s
+Period 4600/5038: Training on 2025-11-19 15:30:00+00:00 to 2025-11-26 14:30:00+00:00, predict period 4635 ... Status: optimal, Obj: -0.000939, Long: 18, Short: 0, Time: 0.09s
+Period 4700/5038: Training on 2025-12-10 20:30:00+00:00 to 2025-12-17 19:30:00+00:00, predict period 4735 ... Status: optimal, Obj: -0.001219, Long: 23, Short: 0, Time: 0.10s
+Period 4800/5038: Training on 2026-01-02 18:30:00+00:00 to 2026-01-09 17:30:00+00:00, predict period 4835 ... Status: optimal, Obj: -0.000531, Long: 20, Short: 0, Time: 0.10s
+Period 4900/5038: Training on 2026-01-23 20:30:00+00:00 to 2026-02-03 14:30:00+00:00, predict period 4935 ... Status: optimal, Obj: -0.000184, Long: 19, Short: 0, Time: 0.10s
+Period 5000/5038: Training on 2026-02-17 17:30:00+00:00 to 2026-02-24 16:30:00+00:00, predict period 5035 ... Status: optimal, Obj: -0.000531, Long: 17, Short: 0, Time: 0.09s
+Period 5038/5038: Training on 2026-02-24 20:30:00+00:00 to 2026-03-03 19:30:00+00:00, predict period 5073 ... Status: optimal, Obj: -0.000312, Long: 15, Short: 0, Time: 0.10s
+
+================================================================================
+Total optimization time: 670.23s (11.17 minutes)
+Average time per period: 0.13s
+
+Saving results to results/gurobi/omega_gurobi_1w.xlsx...
+Results saved successfully!
+
+Summary Statistics:
+  Successful optimizations: 5038/5038
+  Average objective value: -0.000593
+  Average portfolio return: 0.001612
+  Average long positions: 12.7
+  Average short positions: 0.0
+  Average solve time: 0.05s
+
+================================================================================
+Window 1w completed!
+================================================================================
+

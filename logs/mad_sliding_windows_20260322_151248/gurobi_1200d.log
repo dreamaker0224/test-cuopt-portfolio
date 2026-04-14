@@ -1,0 +1,146 @@
+================================================================================
+MAD Gurobi Test - 1200d 窗口 (Russell 3000, 無 K_MAX, U_MAX=0.4)
+================================================================================
+測試時間: 2026-03-22 16:45:34
+Window: 1200d, Period: 0
+⏱️  Time Limit: 1800s (30 分鐘)
+📊 數據集: Russell 3000 (30年日資料)
+🔧 配置: 無 K_MAX, U_MAX=0.4, L_MIN=0.01
+
+📥 Loading data...
+✅ Data loaded: 7547 天 × 1677 股票
+
+📊 Problem Configuration:
+   Training window: 1996-03-15 00:00:00 to 2000-12-13 00:00:00
+   Stocks: 1677
+   Training periods (T): 1200
+   Buy-in range: [0.01, 0.4]
+   ⚠️  Large problem: 1677 stocks × 1200 periods
+
+🚀 Building MAD model (MILP)...
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2787587
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 1800
+Set parameter Threads to value 10
+Set parameter MIPGap to value 0.0001
+   Creating variables...
+   Variables: 7431 (1677 binary)
+   Setting objective...
+   Adding constraints...
+      Adding MAD constraints (T=1200)...
+      Progress: 0/1200
+      Progress: 100/1200
+      Progress: 200/1200
+      Progress: 300/1200
+Warning for adding constraints: zero or small (< 1e-13) coefficients, ignored
+      Progress: 400/1200
+      Progress: 500/1200
+      Progress: 600/1200
+      Progress: 700/1200
+      Progress: 800/1200
+      Progress: 900/1200
+      Progress: 1000/1200
+      Progress: 1100/1200
+
+✅ Model built in 4.41s
+   Variables: 7431 (1677 binary)
+   Constraints: ~6232
+
+🔍 Solving with Gurobi (Time Limit: 1800s)...
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: AMD Ryzen 9 9900X 12-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 20 logical processors, using up to 10 threads
+
+Non-default parameters:
+TimeLimit  1800
+Threads  10
+
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+Optimize a model with 4556 rows, 5754 columns and 1340291 nonzeros (Min)
+Model fingerprint: 0x0526272b
+Model has 2400 linear objective coefficients
+Variable types: 4077 continuous, 1677 integer (1677 binary)
+Coefficient statistics:
+  Matrix range     [2e-07, 1e+00]
+  Objective range  [8e-04, 8e-04]
+  Bounds range     [4e-01, 1e+00]
+  RHS range        [1e-05, 1e+00]
+
+Presolve time: 0.80s
+Presolved: 4556 rows, 5754 columns, 1340286 nonzeros
+Variable types: 4077 continuous, 1677 integer (1677 binary)
+Found heuristic solution: objective 0.0044587
+
+Root relaxation: objective 1.772316e-05, 7126 iterations, 2.06 seconds (14.28 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    0.00002    0  125    0.00446    0.00002   100%     -    3s
+     0     0    0.00002    0  125    0.00446    0.00002   100%     -    5s
+H    0     0                       0.0000236    0.00002  24.8%     -    5s
+     0     0    0.00002    0  131    0.00002    0.00002  24.8%     -    7s
+     0     0    0.00002    0  136    0.00002    0.00002  24.8%     -    8s
+     0     0    0.00002    0  135    0.00002    0.00002  24.7%     -   10s
+     0     0    0.00002    0  143    0.00002    0.00002  24.3%     -   12s
+     0     0    0.00002    0  139    0.00002    0.00002  24.3%     -   13s
+     0     0    0.00002    0  139    0.00002    0.00002  24.3%     -   13s
+     0     0    0.00002    0  139    0.00002    0.00002  24.3%     -   13s
+     0     0    0.00002    0  139    0.00002    0.00002  24.3%     -   13s
+     0     0    0.00002    0  139    0.00002    0.00002  24.3%     -   13s
+     0     2    0.00002    0  139    0.00002    0.00002  24.3%     -   14s
+     3     2    0.00002    2  137    0.00002    0.00002  24.3%  1840   15s
+    33    12     cutoff   13         0.00002    0.00002  21.7%  2069   20s
+   163     9     cutoff   44         0.00002    0.00002  17.8%  1954   25s
+   302     1    0.00002   69   76    0.00002    0.00002  14.4%  1597   30s
+   357     1     cutoff   97         0.00002    0.00002  11.1%  1544   35s
+
+Cutting planes:
+  MIR: 2
+
+Explored 442 nodes (626593 simplex iterations) in 39.80 seconds (190.88 work units)
+Thread count was 10 (of 20 available processors)
+
+Solution count 2: 2.35731e-05 0.00445866 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 2.357305433186e-05, best bound 2.357305433186e-05, gap 0.0000%
+
+================================================================================
+📊 Results
+================================================================================
+Status Code: 2
+Solve Time: 39.82s
+
+📈 Solution Quality:
+   Objective (MAD): 0.000024
+   Market Value: 1.000000
+   Expected Return: 0.000010
+   Number of Assets: 4
+
+📊 Portfolio Concentration:
+   Max position: 0.4000 (40.00%)
+   Positions > 1%: 4
+   Positions > 10%: 3
+
+🎯 Status:
+   ✅ Optimal solution
+   MIP Gap: 0.000000
+
+⚡ Performance:
+   Model build time: 4.41s
+   Solve time: 39.82s
+   Total time: 44.22s
+
+🔢 Gurobi Statistics:
+   Nodes explored: 442
+   Simplex iterations: 626593
+   Solution count: 2
+
+================================================================================
+測試完成: 2026-03-22 16:46:19
+================================================================================

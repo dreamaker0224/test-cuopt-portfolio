@@ -1,0 +1,33 @@
+================================================================================
+  Mean Absolute Deviation Portfolio Optimization - Gurobi
+  Window: 1d (7 periods)
+================================================================================
+
+Loading data from ../../../datasets/sp500_2y_hourly_returns.csv...
+Data loaded: (5073, 473) (5073 periods × 473 stocks)
+
+Model parameters:
+  Stocks: 473
+  Max assets (K): 50
+  Buy-in range: [0.01, 0.15]
+  Min return: 0.0001
+
+Optimizing 5066 periods...
+
+Set parameter WLSAccessID
+Traceback (most recent call last):
+  File "/home/justin/lab/lingo-to-cuopt-parser/script/gurobi/MAD/mad_gurobi_parameterized.py", line 302, in <module>
+    main()
+  File "/home/justin/lab/lingo-to-cuopt-parser/script/gurobi/MAD/mad_gurobi_parameterized.py", line 297, in main
+    results = run_optimization(window_name, window_size)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/lab/lingo-to-cuopt-parser/script/gurobi/MAD/mad_gurobi_parameterized.py", line 200, in run_optimization
+    result = solve_mad_period(period_idx, returns_window, stock_names)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/justin/lab/lingo-to-cuopt-parser/script/gurobi/MAD/mad_gurobi_parameterized.py", line 76, in solve_mad_period
+    model = gp.Model(f"MAD_period_{period_idx}")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/gurobipy/_model.pyx", line 152, in gurobipy._model.Model.__init__
+  File "src/gurobipy/gurobi.pxi", line 40, in gurobipy._core.gurobi._getdefaultenv
+  File "src/gurobipy/env.pxi", line 112, in gurobipy._core.Env.__init__
+gurobipy._exception.GurobiError: No web license service secret given

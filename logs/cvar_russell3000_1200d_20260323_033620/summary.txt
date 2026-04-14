@@ -1,0 +1,59 @@
+測試摘要:
+==========================================
+
+cuOpt CVaR (1200d):
+📊 Results
+================================================================================
+Status: Optimal
+Solve Time: 0.63s
+
+📈 Solution Quality:
+   Objective: 0.000464
+   VaR (α=0.95): 0.000243
+   CVaR (empirical): 0.000483
+   Expected Return: 0.000100 (0.0100%)
+   Total Weight: 1.000020
+   Number of Assets: 86
+
+📊 Portfolio Concentration:
+   Max position: 0.4000 (40.00%)
+   Positions > 1%: 4
+   Positions > 5%: 3
+   Positions > 10%: 2
+
+📌 Top 10 Holdings:
+   FLR: 0.4000 (40.00%)
+   IOO: 0.4000 (40.00%)
+   ILV: 0.0835 (8.35%)
+   DAP: 0.0137 (1.37%)
+   ITGR: 0.0065 (0.65%)
+   ASR: 0.0056 (0.56%)
+
+Gurobi CVaR (1200d):
+📊 Results
+================================================================================
+Status Code: 2
+Status: Optimal
+Solve Time: 0.44s
+
+📈 Solution Quality:
+   Objective: 0.000477
+   VaR (α=0.95): 0.000248
+   CVaR (empirical): 0.000466
+   Expected Return: 0.000100 (0.0100%)
+   Total Weight: 1.000000
+   Number of Assets: 96
+
+📊 Portfolio Concentration:
+   Max position: 0.4000 (40.00%)
+   Positions > 1%: 4
+   Positions > 5%: 3
+   Positions > 10%: 2
+
+📌 Top 10 Holdings:
+   IOO: 0.4000 (40.00%)
+   FLR: 0.4000 (40.00%)
+   ILV: 0.0803 (8.03%)
+   DAP: 0.0158 (1.58%)
+   ITGR: 0.0063 (0.63%)
+

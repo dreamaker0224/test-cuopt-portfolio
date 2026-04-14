@@ -1,0 +1,172 @@
+Setting parameter time_limit to 6.000000e+01
+Setting parameter num_cpu_threads to 10
+Setting parameter log_to_console to true
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 7.16 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 3417 constraints, 3474 variables (1677 integers), and 112479 nonzeros
+Problem scaling:
+Objective coefficents range:          [2e-02, 2e-02]
+Constraint matrix coefficients range: [2e-06, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 5e+01]
+Variable bounds range:                [0e+00, 1e+00]
+
+Original problem: 3417 constraints, 3474 variables, 62703 nonzeros
+Calling Papilo presolver (git hash 741a2b9c)
+Presolve status: reduced the problem
+Presolve removed: 0 constraints, 60 variables, 49836 nonzeros
+Presolved problem: 3417 constraints, 3414 variables, 62643 nonzeros
+Papilo presolve time: 0.06
+Objective offset 0.000000 scaling_factor 1.000000
+Model fingerprint: 0x710ff1fd
+Running presolve!
+After cuOpt presolve: 3417 constraints, 3414 variables, objective offset 0.000000.
+cuOpt presolve time: 1.01
+
+Solving LP root relaxation in concurrent mode
+Skipping column scaling
+Dual Simplex Phase 1
+Dual feasible solution found.
+Dual Simplex Phase 2
+ Iter     Objective           Num Inf.  Sum Inf.     Perturb  Time
+    0 +0.0000000000000000e+00       2 1.00000000e+00 0.00e+00 1.12
+    1 +0.0000000000000000e+00      35 1.73898712e+00 0.00e+00 1.12
+ 1000 +0.0000000000000000e+00      34 5.56196773e-01 0.00e+00 1.18
+New solution from primal heuristics. Objective +1.421767e-03. Time 1.25
+New solution from primal heuristics. Objective +1.308726e-03. Time 1.25
+Removed perturbation of 3.23e-05.
+
+
+Root relaxation solution found in 1861 iterations and 0.17s by Dual Simplex
+Root relaxation objective +0.00000000e+00
+
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+           0            0    +1.308726e-03    +0.000000e+00       60      0   2.2e+03     100.0%      1.43
+Gomory    cuts : 1
+MIR       cuts : 0
+Knapsack  cuts : 0
+Strong CG cuts : 0
+Cut pool size  : 53
+Size with cuts : 3418 constraints, 6832 variables, 1190753840 nonzeros
+Strong branching using 10 threads and 60 fractional variables
+Strong branching completed in 0.30s
+Exploring the B&B tree using 10 threads
+
+ | Explored | Unexplored |    Objective    |     Bound     | IntInf | Depth | Iter/Node |   Gap    |  Time  |
+H                            +1.307417e-03    +0.000000e+00                               100.0%      2.05
+B        206          200    +1.077792e-03    +0.000000e+00        0     73   2.9e+02     100.0%      5.77
+B        215          209    +1.059283e-03    +0.000000e+00        0     76   2.8e+02     100.0%      5.83
+B        218          210    +1.045571e-03    +0.000000e+00        0     77   2.8e+02     100.0%      5.84
+B        221          211    +1.012868e-03    +0.000000e+00        0     78   2.8e+02     100.0%      5.86
+B        251          223    +1.007217e-03    +0.000000e+00        0     86   2.6e+02     100.0%      6.04
+B        355          289    +1.001066e-03    +0.000000e+00        0    111   2.1e+02     100.0%      6.53
+B        379          307    +8.448228e-04    +0.000000e+00        0     64   2.0e+02     100.0%      6.61
+B        398          316    +7.985192e-04    +0.000000e+00        0     69   1.9e+02     100.0%      6.66
+B        589          353    +7.897215e-04    +0.000000e+00        0     77   1.6e+02     100.0%      7.30
+B        657          357    +7.747031e-04    +0.000000e+00        0     78   1.5e+02     100.0%      7.48
+B        760          366    +7.704051e-04    +0.000000e+00        0     84   1.4e+02     100.0%      7.69
+B       1000          404    +7.625523e-04    +0.000000e+00        0    107   1.1e+02     100.0%      8.08
+        1001          403    +7.625523e-04    +0.000000e+00       59      4   1.1e+02     100.0%      8.08
+D       1117          411    +4.645719e-04    +0.000000e+00        0     92   1.0e+02     100.0%      8.31
+D       1119          408    +4.393861e-04    +0.000000e+00        0     93   1.0e+02     100.0%      8.33
+D       1119          408    +4.302391e-04    +0.000000e+00        0     95   1.0e+02     100.0%      8.37
+D       1119          408    +3.160847e-04    +0.000000e+00        0     96   1.0e+02     100.0%      8.39
+D       1618          747    +1.673924e-04    +0.000000e+00        0     94   1.2e+02     100.0%     12.38
+D       1635          764    +1.611508e-04    +0.000000e+00        0    100   1.2e+02     100.0%     12.47
+D       1639          762    +1.611216e-04    +0.000000e+00        0    101   1.2e+02     100.0%     12.48
+D       1657          774    +1.558721e-04    +0.000000e+00        0    108   1.2e+02     100.0%     12.58
+D       1683          800    +1.537759e-04    +0.000000e+00        0    119   1.1e+02     100.0%     12.70
+D       1688          801    +1.472600e-04    +0.000000e+00        0    121   1.1e+02     100.0%     12.72
+        2001         1026    +1.472600e-04    +0.000000e+00       49     48   1.1e+02     100.0%     15.00
+        3001         1752    +1.472600e-04    +0.000000e+00       48     25   9.3e+01     100.0%     20.42
+        4001         2528    +1.472600e-04    +0.000000e+00       54     38   8.8e+01     100.0%     26.59
+        5002         3331    +1.472600e-04    +0.000000e+00       54     23   7.9e+01     100.0%     32.52
+        6003         4086    +1.472600e-04    +0.000000e+00       52     37   7.6e+01     100.0%     37.86
+        7003         4830    +1.472600e-04    +0.000000e+00       51     34   7.1e+01     100.0%     43.53
+        8003         5608    +1.472600e-04    +0.000000e+00       51     32   6.8e+01     100.0%     48.35
+        9003         6408    +1.472600e-04    +0.000000e+00       52     17   6.7e+01     100.0%     54.92
+D       9465         6718    +1.416958e-04    +0.000000e+00        0    106   6.7e+01     100.0%     58.21
+D       9597         6836    +1.402422e-04    +0.000000e+00        0    145   6.8e+01     100.0%     59.18
+D       9610         6847    +1.337527e-04    +0.000000e+00        0    148   6.8e+01     100.0%     59.23
+Time limit reached. Stopping the solver...
+Explored 9717 nodes in 60.01s.
+Absolute Gap 1.337527e-04 Objective 1.3375273647541185e-04 Lower Bound 0.0000000000000000e+00
+Solution objective: 0.000134 , relative_mip_gap 1.000000 solution_bound 0.000000 presolve_time 1.069213 total_solve_time 60.145651 max constraint violation 0.000000 max int violation 0.000000 max var bounds violation 0.000000 nodes 9717 simplex_iterations 655998
+================================================================================
+MAD cuOpt Test - Time Limit 60 seconds
+================================================================================
+測試時間: 2026-03-22 12:18:52
+Window: 60d, Period: 0
+⏱️  Time Limit: 60s (1 分鐘)
+使用等式約束版本（d⁺ - d⁻ = deviation）
+
+📥 Loading data...
+✅ Data loaded: 7547 天 × 1677 股票
+
+📊 Problem Configuration:
+   Training window: 1996-03-15 00:00:00 to 1996-06-10 00:00:00
+   Stocks: 1677
+   Training periods (T): 60
+   Max assets (K): 50
+   Buy-in range: [0.01, 0.15]
+
+🚀 Building MAD model (MILP with equality constraints)...
+   Creating variables...
+   Variables: 5151 (1677 integers)
+   Setting objective...
+   Adding constraints...
+      Adding MAD constraints (T=60)...
+      Progress: 0/60
+      Progress: 20/60
+      Progress: 40/60
+
+✅ Model built in 0.05s
+   Variables: 5151 (1677 integers)
+   Constraints: ~5093
+
+🔍 Solving with cuOpt (Time Limit: 60s)...
+
+================================================================================
+📊 Results
+================================================================================
+Status: FeasibleFound
+Solve Time: 60.19s
+Time Limit: 60s
+⏱️  達到時間限制
+
+📈 Solution Quality:
+   Objective (MAD): 0.000134
+   MAD (verified): 0.000134
+   Market Value: 1.000000
+   Expected Return: 0.001521
+   Number of Assets: 50/50
+   ✅ Market Value precision: ±0.00%
+
+🎯 Status Interpretation:
+   ✅ Feasible solution found
+   找到可行解，但未證明最優
+
+📈 Top 10 Holdings:
+    1. CASH  : 0.0570 (5.70%)
+    2. FUL   : 0.0442 (4.42%)
+    3. CLF   : 0.0362 (3.62%)
+    4. CBU   : 0.0362 (3.62%)
+    5. STZ   : 0.0341 (3.41%)
+    6. HSIC  : 0.0330 (3.30%)
+    7. GAB   : 0.0322 (3.22%)
+    8. NKE   : 0.0318 (3.18%)
+    9. PLXS  : 0.0300 (3.00%)
+   10. KMPR  : 0.0295 (2.95%)
+
+⚡ Performance Metrics:
+   Model build time: 0.05s
+   Solve time: 60.19s
+   Total time: 60.24s
+   Variables per second: 86
+
+================================================================================
+測試完成時間: 2026-03-22 12:19:52
+================================================================================

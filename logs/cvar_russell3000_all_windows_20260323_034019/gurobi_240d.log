@@ -1,0 +1,66 @@
+================================================================================
+CVaR Gurobi 測試 - Russell 3000 (240d 窗口)
+================================================================================
+測試時間: 2026-03-23 03:40:24
+
+Stocks (N): 897, Scenarios (T): 240
+Variables: 1138, Constraints: 242
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2787587
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+Set parameter OutputFlag to value 1
+Set parameter TimeLimit to value 1800
+Set parameter Threads to value 10
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: AMD Ryzen 9 9900X 12-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 20 physical cores, 20 logical processors, using up to 10 threads
+
+Non-default parameters:
+TimeLimit  1800
+Threads  10
+
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+Optimize a model with 242 rows, 1138 columns and 171593 nonzeros (Min)
+Model fingerprint: 0x75f2aaf3
+Model has 241 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e-06, 1e+00]
+  Objective range  [8e-02, 1e+00]
+  Bounds range     [4e-01, 4e-01]
+  RHS range        [1e-04, 1e+00]
+
+Presolve time: 0.02s
+Presolved: 242 rows, 1138 columns, 171593 nonzeros
+
+Concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Ordering time: 0.00s
+
+Barrier statistics:
+ Free vars  : 1
+ AA' NZ     : 2.916e+04
+ Factor NZ  : 2.940e+04 (roughly 1 MB of memory)
+ Factor Ops : 4.753e+06 (less than 1 second per iteration)
+ Threads    : 8
+
+Barrier performed 0 iterations in 0.05 seconds (0.05 work units)
+Barrier solve interrupted - model solved by another algorithm
+
+
+Solved with dual simplex
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+     472   -1.7882002e-06   0.000000e+00   0.000000e+00      0s
+
+Solved in 472 iterations and 0.06 seconds (0.18 work units)
+Optimal objective -1.788200161e-06
+
+Status: 2, Solve Time: 0.06s
+Objective: -0.000002
+CVaR: -0.000002
+Return: 0.001222 (0.1222%)
+Assets: 102
+Build: 0.44s, Solve: 0.06s
+Iterations: 472

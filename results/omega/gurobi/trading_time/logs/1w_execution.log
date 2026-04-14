@@ -1,0 +1,16 @@
+================================================================================
+Omega Ratio Portfolio Optimization - Window: 1w (35 periods)
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+Data shape: (5073, 473) (5073 periods x 473 stocks)
+Number of optimization periods: 5038
+Logic: Use periods [i, i+34] to optimize for period i+35
+Output: results/gurobi/omega_gurobi_1w.xlsx
+
+Starting rolling window optimization...
+
+Period 1/5038: Training on 2023-04-04 14:30:00+00:00 to 2023-04-12 13:30:00+00:00, predict period 36 ... Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2787587
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com

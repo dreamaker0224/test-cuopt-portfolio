@@ -1,0 +1,36 @@
+將執行 5 個窗口測試
+
+================================================================================
+cuOpt 執行 - 1d (Window Size: 7)
+================================================================================
+開始時間: 2026-03-12 09:55:04
+範圍: Period 1 ~ 5066
+總數: 5066 periods
+輸出: results/cuopt/trading_time/omega_cuopt_1d.xlsx
+GPU: 只使用 GPU 0 (CUDA_VISIBLE_DEVICES=0)
+Threads: 4
+
+GPU 記憶體起始: 2 MB
+
+--------------------------------------------------------------------------------
+✅ Period 1/5066: Optimal, 0.156s
+✅ Period 2/5066: Optimal, 0.157s
+✅ Period 3/5066: Optimal, 0.156s
+✅ Period 4/5066: Optimal, 0.152s
+✅ Period 5/5066: Optimal, 0.151s
+✅ Period 6/5066: Optimal, 0.152s
+✅ Period 7/5066: Optimal, 0.158s
+✅ Period 8/5066: Optimal, 0.150s
+✅ Period 9/5066: Optimal, 0.149s
+✅ Period 10/5066: Optimal, 0.152s
+✅ Period 11/5066: Optimal, 0.155s
+✅ Period 12/5066: Optimal, 0.152s
+✅ Period 13/5066: Optimal, 0.150s
+✅ Period 14/5066: Optimal, 0.149s
+✅ Period 15/5066: Optimal, 0.152s
+✅ Period 16/5066: Optimal, 0.151s
+✅ Period 17/5066: Optimal, 0.152s
+✅ Period 18/5066: Optimal, 0.150s
+✅ Period 19/5066: Optimal, 0.157s
+✅ Period 20/5066: Optimal, 0.190s
+✅ Period 21/5066: Optimal, 0.151s

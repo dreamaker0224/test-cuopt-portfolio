@@ -1,0 +1,84 @@
+================================================================================
+cuOpt 進程隔離執行 - 所有 Periods
+================================================================================
+開始時間: 2026-03-12 07:05:05
+範圍: Period 1 ~ 50
+總數: 50 periods
+輸出: cuopt_test_50.xlsx
+GPU: 只使用 GPU 0 (CUDA_VISIBLE_DEVICES=0)
+Threads: 4
+
+GPU 記憶體起始: 2 MB
+
+--------------------------------------------------------------------------------
+✅ Period 1/50: Optimal, 0.251s
+✅ Period 2/50: Optimal, 0.197s
+✅ Period 3/50: Optimal, 0.176s
+✅ Period 4/50: Optimal, 0.169s
+✅ Period 5/50: Optimal, 0.192s
+✅ Period 6/50: Optimal, 0.203s
+✅ Period 7/50: Optimal, 0.218s
+✅ Period 8/50: Optimal, 0.211s
+✅ Period 9/50: Optimal, 0.238s
+✅ Period 10/50: Optimal, 0.251s
+✅ Period 11/50: Optimal, 0.193s
+✅ Period 12/50: Optimal, 0.160s
+✅ Period 13/50: Optimal, 0.172s
+✅ Period 14/50: Optimal, 0.199s
+✅ Period 15/50: Optimal, 0.208s
+✅ Period 16/50: Optimal, 0.217s
+✅ Period 17/50: Optimal, 0.180s
+✅ Period 18/50: Optimal, 0.198s
+✅ Period 19/50: Optimal, 0.212s
+✅ Period 20/50: Optimal, 0.189s
+✅ Period 21/50: Optimal, 0.214s
+✅ Period 22/50: Optimal, 0.195s
+✅ Period 23/50: Optimal, 0.221s
+✅ Period 24/50: Optimal, 0.291s
+✅ Period 25/50: Optimal, 0.201s
+✅ Period 26/50: Optimal, 0.205s
+✅ Period 27/50: Optimal, 0.204s
+✅ Period 28/50: Optimal, 0.213s
+✅ Period 29/50: Optimal, 0.188s
+✅ Period 30/50: Optimal, 0.183s
+✅ Period 31/50: Optimal, 0.212s
+✅ Period 32/50: Optimal, 0.217s
+✅ Period 33/50: Optimal, 0.199s
+✅ Period 34/50: Optimal, 0.165s
+✅ Period 35/50: Optimal, 0.176s
+✅ Period 36/50: Optimal, 0.195s
+✅ Period 37/50: Optimal, 0.197s
+✅ Period 38/50: Optimal, 0.194s
+✅ Period 39/50: Optimal, 0.167s
+✅ Period 40/50: Optimal, 0.192s
+✅ Period 41/50: Optimal, 0.210s
+✅ Period 42/50: Optimal, 0.228s
+✅ Period 43/50: Optimal, 0.196s
+✅ Period 44/50: Optimal, 0.203s
+✅ Period 45/50: Optimal, 0.156s
+✅ Period 46/50: Optimal, 0.216s
+✅ Period 47/50: Optimal, 0.202s
+✅ Period 48/50: Optimal, 0.189s
+✅ Period 49/50: Optimal, 0.198s
+✅ Period 50/50: Optimal, 0.212s
+
+  進度: 50/50 (100.0%)
+  已用時間: 1.5 分鐘
+  預估剩餘: 0.0 分鐘
+  GPU 記憶體: 2 → 2 MB (+0 MB)
+  統計: Optimal=50, FeasibleFound=0, 失敗=0
+--------------------------------------------------------------------------------
+
+================================================================================
+執行完成
+================================================================================
+結束時間: 2026-03-12 07:06:34
+總時間: 0.02 小時 (1.5 分鐘)
+平均時間: 1.79s/period
+
+結果統計:
+  Optimal: 50 (100.0%)
+
+GPU 記憶體: 2 → 2 MB (+0 MB累積)
+
+📊 結果已保存: cuopt_test_50.xlsx

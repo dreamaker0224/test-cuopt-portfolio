@@ -1,0 +1,36 @@
+========== 開始時間: 2026-03-24 09:49:42 ==========
+================================================================================
+  Mean Absolute Deviation Portfolio Optimization - Gurobi
+  Window: 1200d (1200 periods)
+================================================================================
+開始時間: 2026-03-24 09:49:42
+
+Loading data from datasets/russell3000/us_stocks_30y_daily_returns.csv...
+Data loaded: (7547, 1677) (7547 periods × 1677 stocks)
+
+Model parameters:
+  Stocks: 1677
+  Buy-in range: [0.01, 0.4]
+  Min return: 0.0001
+  Time limit: 1800s
+  Threads: 19
+
+Testing single period (period 0)...
+
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2787587
+Academic license 2787587 - for non-commercial use only - registered to ju___@gmail.com
+================================================================================
+Results
+================================================================================
+✗ Test failed: 'NoneType' object is not subscriptable
+
+完成時間: 2026-03-24 10:19:47
+================================================================================
+
+========== 結束時間: 2026-03-24 10:19:48 ==========
+Exit Code: 0
+耗時: 1806s
+
+✓ 1200d 完成 (耗時: 1806s)

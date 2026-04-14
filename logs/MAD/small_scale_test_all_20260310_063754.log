@@ -1,0 +1,183 @@
+════════════════════════════════════════════════════════════════
+  cuOpt Small Scale Test
+  Finding stable problem size
+════════════════════════════════════════════════════════════════
+
+Original problem: 473 stocks → FAILED (memory explosion)
+Testing: 20, 50, 100, 150 stocks
+
+Config: all
+
+Installing dependencies...
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+Running small scale test...
+
+/usr/local/lib/python3.13/dist-packages/cuopt/linear_programming/data_model/data_model.py:307: UserWarning: Casting variable_lower_bounds from int64 to float64
+  super().set_variable_lower_bounds(variable_lower_bounds)
+/usr/local/lib/python3.13/dist-packages/cuopt/linear_programming/data_model/data_model.py:307: UserWarning: Casting variable_lower_bounds from int64 to float64
+  super().set_variable_lower_bounds(variable_lower_bounds)
+/usr/local/lib/python3.13/dist-packages/cuopt/linear_programming/data_model/data_model.py:307: UserWarning: Casting variable_lower_bounds from int64 to float64
+  super().set_variable_lower_bounds(variable_lower_bounds)
+/usr/local/lib/python3.13/dist-packages/cuopt/linear_programming/data_model/data_model.py:307: UserWarning: Casting variable_lower_bounds from int64 to float64
+  super().set_variable_lower_bounds(variable_lower_bounds)
+================================================================================
+  MAD Portfolio Optimization - Small Scale cuOpt Test
+  Finding stable problem size for cuOpt
+================================================================================
+
+Original problem: 473 stocks (946 integer variables) → FAILED
+Testing smaller scales...
+
+
+================================================================================
+  Testing: TINY
+  Stocks: 20, K_MAX: 10
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+Selected 20 stocks from 473 total
+Data shape: (5073, 20)
+Problem size:
+  Constraints: 57
+  Variables: 47 (20 integers)
+  Window size: 7 periods
+
+Running 10 test periods...
+
+  Period 6: ❌ Not Solved
+  Period 7: ❌ Not Solved
+  Period 8: ❌ Not Solved
+  Period 9: ✅ 0.048s (MAD=0.000622, Assets=9)
+  Period 10: ✅ 0.048s (MAD=0.000000, Assets=10)
+  Period 11: ✅ 0.047s (MAD=0.000000, Assets=9)
+  Period 12: ✅ 0.047s (MAD=0.000000, Assets=10)
+  Period 13: ✅ 0.049s (MAD=0.000000, Assets=10)
+  Period 14: ✅ 0.047s (MAD=0.000000, Assets=10)
+  Period 15: ❌ Not Solved
+
+================================================================================
+  Summary for TINY
+================================================================================
+  Success rate: 6/10 (60.0%)
+  Average time: 0.048s per period
+  ❌ UNSTABLE - Many failures
+
+================================================================================
+  Testing: SMALL
+  Stocks: 50, K_MAX: 20
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+Selected 50 stocks from 473 total
+Data shape: (5073, 50)
+Problem size:
+  Constraints: 117
+  Variables: 107 (50 integers)
+  Window size: 7 periods
+
+Running 10 test periods...
+
+  Period 6: ✅ 0.060s (MAD=0.000000, Assets=10)
+  Period 7: ✅ 0.053s (MAD=0.000000, Assets=11)
+  Period 8: ✅ 0.053s (MAD=0.000000, Assets=12)
+  Period 9: ✅ 0.054s (MAD=0.000000, Assets=11)
+  Period 10: ✅ 0.053s (MAD=0.000000, Assets=10)
+  Period 11: ✅ 0.052s (MAD=0.000000, Assets=12)
+  Period 12: ✅ 0.052s (MAD=0.000000, Assets=12)
+  Period 13: ✅ 0.053s (MAD=0.000000, Assets=10)
+  Period 14: ✅ 0.053s (MAD=0.000000, Assets=11)
+  Period 15: ✅ 0.055s (MAD=0.000000, Assets=11)
+
+================================================================================
+  Summary for SMALL
+================================================================================
+  Success rate: 10/10 (100.0%)
+  Average time: 0.054s per period
+  ✅ STABLE - This configuration works well
+
+================================================================================
+  Testing: MEDIUM
+  Stocks: 100, K_MAX: 30
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+Selected 100 stocks from 473 total
+Data shape: (5073, 100)
+Problem size:
+  Constraints: 217
+  Variables: 207 (100 integers)
+  Window size: 7 periods
+
+Running 10 test periods...
+
+  Period 6: ✅ 0.681s (MAD=0.000000, Assets=11)
+  Period 7: ✅ 0.206s (MAD=0.000000, Assets=13)
+  Period 8: ✅ 0.184s (MAD=0.000000, Assets=13)
+  Period 9: ✅ 0.170s (MAD=0.000000, Assets=11)
+  Period 10: ✅ 0.182s (MAD=0.000000, Assets=12)
+  Period 11: ✅ 0.251s (MAD=0.000000, Assets=12)
+  Period 12: ✅ 0.338s (MAD=0.000000, Assets=10)
+  Period 13: ✅ 0.565s (MAD=0.000000, Assets=10)
+  Period 14: ✅ 0.215s (MAD=0.000000, Assets=10)
+  Period 15: ✅ 0.316s (MAD=0.000000, Assets=11)
+
+================================================================================
+  Summary for MEDIUM
+================================================================================
+  Success rate: 10/10 (100.0%)
+  Average time: 0.311s per period
+  ✅ STABLE - This configuration works well
+
+================================================================================
+  Testing: LARGE
+  Stocks: 150, K_MAX: 40
+================================================================================
+
+Loading data from datasets/sp500_2y_hourly_returns.csv...
+Selected 150 stocks from 473 total
+Data shape: (5073, 150)
+Problem size:
+  Constraints: 317
+  Variables: 307 (150 integers)
+  Window size: 7 periods
+
+Running 10 test periods...
+
+  Period 6: ✅ 0.198s (MAD=0.000000, Assets=12)
+  Period 7: ✅ 0.180s (MAD=0.000000, Assets=13)
+  Period 8: ✅ 0.196s (MAD=0.000000, Assets=13)
+  Period 9: ✅ 0.233s (MAD=0.000000, Assets=12)
+  Period 10: ✅ 0.243s (MAD=0.000000, Assets=11)
+  Period 11: ✅ 0.221s (MAD=0.000000, Assets=13)
+  Period 12: ✅ 0.231s (MAD=0.000000, Assets=14)
+  Period 13: ✅ 0.215s (MAD=0.000000, Assets=11)
+  Period 14: ✅ 0.319s (MAD=0.000000, Assets=12)
+  Period 15: ✅ 0.203s (MAD=0.000000, Assets=11)
+
+================================================================================
+  Summary for LARGE
+================================================================================
+  Success rate: 10/10 (100.0%)
+  Average time: 0.224s per period
+  ✅ STABLE - This configuration works well
+
+================================================================================
+  FINAL SUMMARY
+================================================================================
+
+  Config    Stocks  K_MAX  Success Rate  Status
+  ────────────────────────────────────────────────────────────
+  tiny       20     10      6/10         ❌ UNSTABLE
+  small      50     20     10/10         ✅ STABLE
+  medium    100     30     10/10         ✅ STABLE
+  large     150     40     10/10         ✅ STABLE
+
+Recommendation:
+  ✅ Use 'small' config (50 stocks)
+
+════════════════════════════════════════════════════════════════
+  Test completed
+════════════════════════════════════════════════════════════════
+cuopt-small-scale-test
+

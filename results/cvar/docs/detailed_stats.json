@@ -1,0 +1,728 @@
+{
+  "cuopt": {
+    "60d": {
+      "file": "cvar_cuopt_60d.xlsx",
+      "solver": "cuopt",
+      "total_periods": 374,
+      "status": {
+        "optimal_count": 374,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 374,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 374
+        }
+      },
+      "objective": {
+        "mean": 7.353118431384745e-07,
+        "std": 1.2680476654958697e-05,
+        "min": 0.0,
+        "max": 0.0002432488503650694
+      },
+      "cvar": {
+        "mean": 7.362762543895076e-07,
+        "std": 1.2680429796773718e-05,
+        "min": 0.0,
+        "max": 0.0002432488503748525
+      },
+      "solve_time": {
+        "mean": 0.04542787572279333,
+        "std": 0.00846727877027653,
+        "min": 0.02645778656005859,
+        "max": 0.09072184562683105,
+        "total": 16.990025520324707
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1250537.6331508278,
+        "cumulative_return_pct": 25.053763315082776
+      },
+      "returns": {
+        "mean": 0.0005980615219631096,
+        "std": 0.00043096982372440445,
+        "min": 9.999999999999767e-05,
+        "max": 0.002220479695214674,
+        "sharpe": 1.3877109000224492
+      }
+    },
+    "120d": {
+      "file": "cvar_cuopt_120d.xlsx",
+      "solver": "cuopt",
+      "total_periods": 371,
+      "status": {
+        "optimal_count": 371,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 371,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 371
+        }
+      },
+      "objective": {
+        "mean": 1.2147904536112628e-05,
+        "std": 9.072403888666836e-05,
+        "min": -6.852099147674551e-16,
+        "max": 0.001033938240652232
+      },
+      "cvar": {
+        "mean": 1.2148538105199013e-05,
+        "std": 9.072395427415516e-05,
+        "min": 0.0,
+        "max": 0.001033938240849834
+      },
+      "solve_time": {
+        "mean": 0.08568350002772082,
+        "std": 0.016389764327021446,
+        "min": 0.04975366592407227,
+        "max": 0.1330831050872803,
+        "total": 31.788578510284424
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1223036.9331015393,
+        "cumulative_return_pct": 22.30369331015394
+      },
+      "returns": {
+        "mean": 0.0005429406311187533,
+        "std": 0.0004610833041171615,
+        "min": 9.999999999991046e-05,
+        "max": 0.004146946073110677,
+        "sharpe": 1.177532619964031
+      }
+    },
+    "240d": {
+      "file": "cvar_cuopt_240d.xlsx",
+      "solver": "cuopt",
+      "total_periods": 365,
+      "status": {
+        "optimal_count": 365,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 365,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 365
+        }
+      },
+      "objective": {
+        "mean": 8.414327372708288e-05,
+        "std": 0.00021563434220007318,
+        "min": 0.0,
+        "max": 0.002028269323610347
+      },
+      "cvar": {
+        "mean": 7.789250138273132e-05,
+        "std": 0.00021828866633255423,
+        "min": -4.265158289398438e-05,
+        "max": 0.002028269324374261
+      },
+      "solve_time": {
+        "mean": 0.20629938661235653,
+        "std": 0.04446308130206166,
+        "min": 0.07530713081359863,
+        "max": 0.3015217781066895,
+        "total": 75.29927611351013
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1201451.3115080877,
+        "cumulative_return_pct": 20.14513115080876
+      },
+      "returns": {
+        "mean": 0.0005030240533685516,
+        "std": 0.0003880747628478991,
+        "min": 9.993867511833234e-05,
+        "max": 0.002777645065059529,
+        "sharpe": 1.2962039831631758
+      }
+    },
+    "600d": {
+      "file": "cvar_cuopt_600d.xlsx",
+      "solver": "cuopt",
+      "total_periods": 347,
+      "status": {
+        "optimal_count": 347,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 347,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 347
+        }
+      },
+      "objective": {
+        "mean": 0.00016894513957384872,
+        "std": 0.0003234116455125975,
+        "min": 0.0,
+        "max": 0.002385145750042764
+      },
+      "cvar": {
+        "mean": 0.00018425744188162207,
+        "std": 0.0003258799544165241,
+        "min": -1.37798321384441e-05,
+        "max": 0.002410172652119763
+      },
+      "solve_time": {
+        "mean": 0.48386811935248913,
+        "std": 0.1396053376447707,
+        "min": 0.2161645889282227,
+        "max": 0.9736227989196777,
+        "total": 167.90223741531372
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1080955.8008558177,
+        "cumulative_return_pct": 8.095580085581776
+      },
+      "returns": {
+        "mean": 0.00022437842333952564,
+        "std": 0.00016885703208617897,
+        "min": 9.865330344606385e-05,
+        "max": 0.001122353347447031,
+        "sharpe": 1.3288071012938947
+      }
+    },
+    "1200d": {
+      "file": "cvar_cuopt_1200d.xlsx",
+      "solver": "cuopt",
+      "total_periods": 317,
+      "status": {
+        "optimal_count": 317,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 317,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 317
+        }
+      },
+      "objective": {
+        "mean": 0.00017578750848470205,
+        "std": 0.00020023102394665742,
+        "min": 0.0,
+        "max": 0.001388984826555555
+      },
+      "cvar": {
+        "mean": 0.00019407353837084564,
+        "std": 0.00019894901638949457,
+        "min": 8.844010457597637e-15,
+        "max": 0.001402900980132985
+      },
+      "solve_time": {
+        "mean": 0.9419787291096589,
+        "std": 0.25552727111642676,
+        "min": 0.393735408782959,
+        "max": 1.657979726791382,
+        "total": 298.60725712776184
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1038768.6476335529,
+        "cumulative_return_pct": 3.876864763355292
+      },
+      "returns": {
+        "mean": 0.00011999668394580244,
+        "std": 6.403981900221502e-05,
+        "min": 9.843733304719694e-05,
+        "max": 0.0005415714545476989,
+        "sharpe": 1.8737823718966473
+      }
+    }
+  },
+  "gurobi": {
+    "60d": {
+      "file": "cvar_gurobi_60d.xlsx",
+      "solver": "gurobi",
+      "total_periods": 374,
+      "status": {
+        "optimal_count": 374,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 374,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 374
+        }
+      },
+      "objective": {
+        "mean": -0.003702278150331329,
+        "std": 0.0014045566923896985,
+        "min": -0.009278330359116072,
+        "max": 0.000243248850365025
+      },
+      "cvar": {
+        "mean": -0.003702278150331282,
+        "std": 0.001404556692389683,
+        "min": -0.009278330359115985,
+        "max": 0.000243248850365028
+      },
+      "solve_time": {
+        "mean": 0.020090506038563775,
+        "std": 0.00500379058801028,
+        "min": 0.00982975959777832,
+        "max": 0.06199979782104492,
+        "total": 7.513849258422852
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 5960832.453875918,
+        "cumulative_return_pct": 496.08324538759183
+      },
+      "returns": {
+        "mean": 0.004786424634532754,
+        "std": 0.0018659454060082903,
+        "min": 0.0003404727558540976,
+        "max": 0.01414124521389169,
+        "sharpe": 2.565147200513265
+      }
+    },
+    "120d": {
+      "file": "cvar_gurobi_120d.xlsx",
+      "solver": "gurobi",
+      "total_periods": 371,
+      "status": {
+        "optimal_count": 371,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 371,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 371
+        }
+      },
+      "objective": {
+        "mean": -0.00130766539648261,
+        "std": 0.0006628430595345162,
+        "min": -0.004209191447759034,
+        "max": 0.001033938240646768
+      },
+      "cvar": {
+        "mean": -0.0013076647524001392,
+        "std": 0.0006628435850466084,
+        "min": -0.004209191447758987,
+        "max": 0.001033938240646773
+      },
+      "solve_time": {
+        "mean": 0.05062672584204661,
+        "std": 0.010472606759622506,
+        "min": 0.02167439460754395,
+        "max": 0.07107806205749512,
+        "total": 18.782515287399292
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 2255715.4118256737,
+        "cumulative_return_pct": 125.57154118256734
+      },
+      "returns": {
+        "mean": 0.002195486554761534,
+        "std": 0.0009483954509855522,
+        "min": 0.0003042833776886713,
+        "max": 0.006770681896346711,
+        "sharpe": 2.3149484241832154
+      }
+    },
+    "240d": {
+      "file": "cvar_gurobi_240d.xlsx",
+      "solver": "gurobi",
+      "total_periods": 365,
+      "status": {
+        "optimal_count": 365,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 365,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 365
+        }
+      },
+      "objective": {
+        "mean": -0.00023295989998894692,
+        "std": 0.00039604717028371303,
+        "min": -0.0008681415537755085,
+        "max": 0.002028269323722134
+      },
+      "cvar": {
+        "mean": -0.00023328950564323938,
+        "std": 0.0003953320878192254,
+        "min": -0.0008681415537754936,
+        "max": 0.002020575571742093
+      },
+      "solve_time": {
+        "mean": 0.1364176978803661,
+        "std": 0.041973055976516,
+        "min": 0.04993891716003418,
+        "max": 0.2105262279510498,
+        "total": 49.79245972633362
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1340098.8033438656,
+        "cumulative_return_pct": 34.009880334386544
+      },
+      "returns": {
+        "mean": 0.0008024528751480865,
+        "std": 0.0004358532803363819,
+        "min": 9.999999999999998e-05,
+        "max": 0.003034694082113345,
+        "sharpe": 1.8411078024439123
+      }
+    },
+    "600d": {
+      "file": "cvar_gurobi_600d.xlsx",
+      "solver": "gurobi",
+      "total_periods": 347,
+      "status": {
+        "optimal_count": 347,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 347,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 347
+        }
+      },
+      "objective": {
+        "mean": 0.0001474772059785252,
+        "std": 0.00033967760721189164,
+        "min": -0.000140643165130058,
+        "max": 0.00238485641534791
+      },
+      "cvar": {
+        "mean": 0.00014173077051616196,
+        "std": 0.0003335467765451561,
+        "min": -0.0001406431651300217,
+        "max": 0.002363081486285214
+      },
+      "solve_time": {
+        "mean": 0.6025482185979398,
+        "std": 0.28699026551104545,
+        "min": 0.1134912967681885,
+        "max": 1.115322351455688,
+        "total": 209.0842318534851
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1085375.723924016,
+        "cumulative_return_pct": 8.537572392401604
+      },
+      "returns": {
+        "mean": 0.00023614133581734638,
+        "std": 0.0001726727411465105,
+        "min": 9.999999999999885e-05,
+        "max": 0.001126788719629951,
+        "sharpe": 1.3675658025083626
+      }
+    },
+    "1200d": {
+      "file": "cvar_gurobi_1200d.xlsx",
+      "solver": "gurobi",
+      "total_periods": 317,
+      "status": {
+        "optimal_count": 317,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 317,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 317
+        }
+      },
+      "objective": {
+        "mean": 0.0001805088024106046,
+        "std": 0.00020120232240088693,
+        "min": 0.0,
+        "max": 0.001395050628607151
+      },
+      "cvar": {
+        "mean": 0.00017361765629580618,
+        "std": 0.00019814917444071844,
+        "min": 0.0,
+        "max": 0.00132218604024432
+      },
+      "solve_time": {
+        "mean": 1.7117183073085942,
+        "std": 0.9151255406798278,
+        "min": 0.3592031002044678,
+        "max": 6.915681600570679,
+        "total": 542.6147034168243
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1041337.3534309589,
+        "cumulative_return_pct": 4.13373534309589
+      },
+      "returns": {
+        "mean": 0.0001277902603589742,
+        "std": 8.423381006878093e-05,
+        "min": 9.999999999999827e-05,
+        "max": 0.0005431417993299926,
+        "sharpe": 1.5170898746551693
+      }
+    }
+  },
+  "warmstart": {
+    "60d": {
+      "file": "cvar_cuopt_warmstart_60d.xlsx",
+      "solver": "warmstart",
+      "total_periods": 374,
+      "status": {
+        "optimal_count": 374,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 374,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 374
+        }
+      },
+      "objective": {
+        "mean": 7.353118431384745e-07,
+        "std": 1.2680476654958697e-05,
+        "min": 0.0,
+        "max": 0.0002432488503650694
+      },
+      "cvar": {
+        "mean": 7.362762543895076e-07,
+        "std": 1.2680429796773718e-05,
+        "min": 0.0,
+        "max": 0.0002432488503748525
+      },
+      "solve_time": {
+        "mean": 0.04586001577224323,
+        "std": 0.008612355527210035,
+        "min": 0.02532720565795898,
+        "max": 0.1009211540222168,
+        "total": 17.15164589881897
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1250537.6331508278,
+        "cumulative_return_pct": 25.053763315082776
+      },
+      "returns": {
+        "mean": 0.0005980615219631096,
+        "std": 0.00043096982372440445,
+        "min": 9.999999999999767e-05,
+        "max": 0.002220479695214674,
+        "sharpe": 1.3877109000224492
+      }
+    },
+    "120d": {
+      "file": "cvar_cuopt_warmstart_120d.xlsx",
+      "solver": "warmstart",
+      "total_periods": 371,
+      "status": {
+        "optimal_count": 371,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 371,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 371
+        }
+      },
+      "objective": {
+        "mean": 1.2147904536112628e-05,
+        "std": 9.072403888666836e-05,
+        "min": -6.852099147674551e-16,
+        "max": 0.001033938240652232
+      },
+      "cvar": {
+        "mean": 1.2148538105199013e-05,
+        "std": 9.072395427415516e-05,
+        "min": 0.0,
+        "max": 0.001033938240849834
+      },
+      "solve_time": {
+        "mean": 0.08635826959121581,
+        "std": 0.01673379336883901,
+        "min": 0.04818058013916016,
+        "max": 0.1482565402984619,
+        "total": 32.038918018341064
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1223036.9331015393,
+        "cumulative_return_pct": 22.30369331015394
+      },
+      "returns": {
+        "mean": 0.0005429406311187533,
+        "std": 0.0004610833041171615,
+        "min": 9.999999999991046e-05,
+        "max": 0.004146946073110677,
+        "sharpe": 1.177532619964031
+      }
+    },
+    "240d": {
+      "file": "cvar_cuopt_warmstart_240d.xlsx",
+      "solver": "warmstart",
+      "total_periods": 365,
+      "status": {
+        "optimal_count": 365,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 365,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 365
+        }
+      },
+      "objective": {
+        "mean": 8.414327372708288e-05,
+        "std": 0.00021563434220007318,
+        "min": 0.0,
+        "max": 0.002028269323610347
+      },
+      "cvar": {
+        "mean": 7.822488941080599e-05,
+        "std": 0.00021815742666849244,
+        "min": -4.265158289398438e-05,
+        "max": 0.002028269324374261
+      },
+      "solve_time": {
+        "mean": 0.20700768575276415,
+        "std": 0.04520122845027006,
+        "min": 0.07450175285339355,
+        "max": 0.3050217628479004,
+        "total": 75.55780529975891
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1199241.7390865707,
+        "cumulative_return_pct": 19.92417390865706
+      },
+      "returns": {
+        "mean": 0.0004979792032517395,
+        "std": 0.0003904068311629813,
+        "min": 9.993867511833234e-05,
+        "max": 0.002777645065059529,
+        "sharpe": 1.275539164538467
+      }
+    },
+    "600d": {
+      "file": "cvar_cuopt_warmstart_600d.xlsx",
+      "solver": "warmstart",
+      "total_periods": 347,
+      "status": {
+        "optimal_count": 347,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 347,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 347
+        }
+      },
+      "objective": {
+        "mean": 0.00016903935162884115,
+        "std": 0.0003233952200609411,
+        "min": 0.0,
+        "max": 0.002385145750042764
+      },
+      "cvar": {
+        "mean": 0.00018409773161377687,
+        "std": 0.0003258195473700675,
+        "min": -1.37798321384441e-05,
+        "max": 0.002410172652119763
+      },
+      "solve_time": {
+        "mean": 0.4840865602410836,
+        "std": 0.13836702398237163,
+        "min": 0.2028133869171143,
+        "max": 0.962444543838501,
+        "total": 167.978036403656
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1080913.511568129,
+        "cumulative_return_pct": 8.091351156812898
+      },
+      "returns": {
+        "mean": 0.0002242656503861638,
+        "std": 0.0001688476367588147,
+        "min": 9.865330344606385e-05,
+        "max": 0.001122353347447031,
+        "sharpe": 1.3282131434656044
+      }
+    },
+    "1200d": {
+      "file": "cvar_cuopt_warmstart_1200d.xlsx",
+      "solver": "warmstart",
+      "total_periods": 317,
+      "status": {
+        "optimal_count": 317,
+        "optimal_rate": 100.0,
+        "feasible_count": 0,
+        "feasible_rate": 0.0,
+        "success_count": 317,
+        "success_rate": 100.0,
+        "all_status": {
+          "Optimal": 317
+        }
+      },
+      "objective": {
+        "mean": 0.00017578750848470205,
+        "std": 0.00020023102394665742,
+        "min": 0.0,
+        "max": 0.001388984826555555
+      },
+      "cvar": {
+        "mean": 0.00019407353837084564,
+        "std": 0.00019894901638949457,
+        "min": 8.844010457597637e-15,
+        "max": 0.001402900980132985
+      },
+      "solve_time": {
+        "mean": 0.9395629336781306,
+        "std": 0.2509958817998946,
+        "min": 0.4033107757568359,
+        "max": 1.683884143829346,
+        "total": 297.8414499759674
+      },
+      "mip_gap": null,
+      "market_value": {
+        "initial": 1000000,
+        "final": 1038768.6476335529,
+        "cumulative_return_pct": 3.876864763355292
+      },
+      "returns": {
+        "mean": 0.00011999668394580244,
+        "std": 6.403981900221502e-05,
+        "min": 9.843733304719694e-05,
+        "max": 0.0005415714545476989,
+        "sharpe": 1.8737823718966473
+      }
+    }
+  }
+}

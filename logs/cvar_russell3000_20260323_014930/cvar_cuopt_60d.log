@@ -1,0 +1,93 @@
+Setting parameter time_limit to 1.800000e+03
+Setting parameter num_cpu_threads to 10
+Setting parameter log_to_console to true
+cuOpt version: 26.2.0, git hash: f73da24d, host arch: x86_64, device archs: 75-real,80-real,86-real,90a-real,100f-real,120a-real,120
+CPU: AMD Ryzen 9 9900X 12-Core Processor, threads (physical/logical): 20/20, RAM: 9.63 GiB
+CUDA 13.1, device: NVIDIA GeForce RTX 5060 Ti (ID 0), VRAM: 15.48 GiB
+CUDA device UUID: 1e77ffffffc456-0effffff87-7dffffff92
+
+Solving a problem with 61 constraints, 1738 variables (0 integers), and 102417 nonzeros
+Problem scaling:
+Objective coefficents range:          [3e-01, 1e+00]
+Constraint matrix coefficients range: [1e-04, 1e+00]
+Constraint rhs / bounds range:        [0e+00, 1e+00]
+Variable bounds range:                [0e+00, 4e-01]
+
+Using PSLP presolver
+PSLP Presolved problem: 61 constraints, 923 variables, 52702 non-zeros
+PSLP presolve time: 0.03s
+Objective offset 0.000000 scaling_factor 1.000000
+Running concurrent (showing only PDLP log)
+
+Dual simplex finished in 0.03 seconds
+Barrier finished in 0.03 seconds
+   Iter    Primal Obj.      Dual Obj.    Gap        Primal Res.  Dual Res.   Time
+      0 +0.00000000e+00 +0.00000000e+00  0.00e+00   1.00e+00     2.77e+00   0.060s
+PDLP finished
+Concurrent time: 0.061s
+Solved with dual simplex
+Status: Optimal   Objective: 0.00000000e+00  Iterations: 1  Time: 0.061s
+Primal residual (abs/rel): 0.00e+00/0.00e+00
+Dual   residual (abs/rel): 0.00e+00/0.00e+00
+================================================================================
+CVaR cuOpt 測試 - Russell 3000 (60d 窗口)
+================================================================================
+測試時間: 2026-03-23 01:49:31
+⏱️  Time Limit: 1800s (30 分鐘)
+
+📥 Loading Russell 3000 data...
+✅ Data loaded: 7547 天 × 1677 股票
+
+📊 Problem Configuration:
+   Training window: 1996-03-15 00:00:00 to 1996-06-10 00:00:00
+   Stocks (N): 1677
+   Scenarios (T): 60
+   Confidence level (α): 0.95
+   Weight bounds: [0.0, 0.4]
+
+🚀 Building CVaR model (LP)...
+   Creating variables...
+   Variables: 1738 (1677 weights + 1 VaR + 60 scenarios)
+   Setting objective...
+   Adding constraints...
+      Adding CVaR constraints (T=60)...
+
+✅ Model built in 0.01s
+   Variables: 1738
+   Constraints: 61
+
+🔍 Solving with cuOpt...
+
+================================================================================
+📊 Results
+================================================================================
+Status: Optimal
+Solve Time: 0.09s
+
+📈 Solution Quality:
+   Objective: 0.000000
+   VaR (α=0.95): 0.000000
+   CVaR (empirical): 0.000000
+   Expected Return: 0.000000 (0.0000%)
+   Total Weight: 1.000000
+   Number of Assets: 3
+
+📊 Portfolio Concentration:
+   Max position: 0.4000 (40.00%)
+   Positions > 1%: 3
+   Positions > 5%: 3
+   Positions > 10%: 3
+
+📌 Top 5 Holdings:
+   A: 0.4000 (40.00%)
+   UNG: 0.4000 (40.00%)
+   CM: 0.2000 (20.00%)
+
+⚡ Performance:
+   Model build time: 0.01s
+   Solve time: 0.09s
+   Total time: 0.10s
+
+================================================================================
+測試完成: 2026-03-23 01:49:31
+================================================================================

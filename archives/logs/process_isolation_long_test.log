@@ -1,0 +1,168 @@
+================================================================================
+進程隔離測試 - 每個 Period 使用獨立進程
+================================================================================
+
+測試範圍: Period 100 ~ 199
+策略: 每個 period 在獨立進程中執行
+目標: 驗證 GPU 記憶體不會累積
+
+開始執行...
+--------------------------------------------------------------------------------
+✅ Period 100: Optimal, 0.227s, GPU: 2→2 MB (+0 MB)
+✅ Period 101: Optimal, 0.232s, GPU: 2→2 MB (+0 MB)
+✅ Period 102: Optimal, 0.201s, GPU: 2→2 MB (+0 MB)
+✅ Period 103: Optimal, 0.228s, GPU: 2→2 MB (+0 MB)
+✅ Period 104: Optimal, 0.197s, GPU: 2→2 MB (+0 MB)
+✅ Period 105: Optimal, 0.193s, GPU: 2→2 MB (+0 MB)
+✅ Period 106: Optimal, 0.235s, GPU: 2→2 MB (+0 MB)
+✅ Period 107: Optimal, 0.194s, GPU: 2→2 MB (+0 MB)
+✅ Period 108: Optimal, 0.223s, GPU: 2→2 MB (+0 MB)
+✅ Period 109: Optimal, 0.227s, GPU: 2→2 MB (+0 MB)
+✅ Period 110: Optimal, 0.198s, GPU: 2→2 MB (+0 MB)
+✅ Period 111: Optimal, 0.174s, GPU: 2→2 MB (+0 MB)
+✅ Period 112: Optimal, 0.198s, GPU: 2→2 MB (+0 MB)
+✅ Period 113: Optimal, 0.236s, GPU: 2→2 MB (+0 MB)
+✅ Period 114: Optimal, 0.198s, GPU: 2→2 MB (+0 MB)
+✅ Period 115: Optimal, 0.204s, GPU: 2→2 MB (+0 MB)
+✅ Period 116: Optimal, 0.207s, GPU: 2→2 MB (+0 MB)
+✅ Period 117: Optimal, 0.220s, GPU: 2→2 MB (+0 MB)
+✅ Period 118: Optimal, 0.213s, GPU: 2→2 MB (+0 MB)
+✅ Period 119: Optimal, 0.197s, GPU: 2→2 MB (+0 MB)
+✅ Period 120: Optimal, 0.198s, GPU: 2→2 MB (+0 MB)
+✅ Period 121: Optimal, 0.176s, GPU: 2→2 MB (+0 MB)
+✅ Period 122: Optimal, 0.221s, GPU: 2→2 MB (+0 MB)
+✅ Period 123: Optimal, 0.207s, GPU: 2→2 MB (+0 MB)
+✅ Period 124: Optimal, 0.208s, GPU: 2→2 MB (+0 MB)
+✅ Period 125: Optimal, 0.214s, GPU: 2→2 MB (+0 MB)
+✅ Period 126: Optimal, 0.198s, GPU: 2→2 MB (+0 MB)
+✅ Period 127: Optimal, 0.217s, GPU: 2→2 MB (+0 MB)
+✅ Period 128: Optimal, 0.205s, GPU: 2→2 MB (+0 MB)
+✅ Period 129: Optimal, 0.203s, GPU: 2→2 MB (+0 MB)
+✅ Period 130: Optimal, 0.177s, GPU: 2→2 MB (+0 MB)
+✅ Period 131: Optimal, 0.221s, GPU: 2→2 MB (+0 MB)
+✅ Period 132: Optimal, 0.194s, GPU: 2→2 MB (+0 MB)
+✅ Period 133: Optimal, 0.195s, GPU: 2→2 MB (+0 MB)
+✅ Period 134: Optimal, 0.195s, GPU: 2→2 MB (+0 MB)
+✅ Period 135: Optimal, 0.203s, GPU: 2→2 MB (+0 MB)
+✅ Period 136: Optimal, 0.193s, GPU: 2→2 MB (+0 MB)
+✅ Period 137: Optimal, 0.205s, GPU: 2→2 MB (+0 MB)
+✅ Period 138: Optimal, 0.162s, GPU: 2→2 MB (+0 MB)
+✅ Period 139: Optimal, 0.180s, GPU: 2→2 MB (+0 MB)
+✅ Period 140: Optimal, 0.214s, GPU: 2→2 MB (+0 MB)
+✅ Period 141: Optimal, 0.175s, GPU: 2→2 MB (+0 MB)
+✅ Period 142: Optimal, 0.182s, GPU: 2→2 MB (+0 MB)
+✅ Period 143: Optimal, 0.185s, GPU: 2→2 MB (+0 MB)
+✅ Period 144: Optimal, 0.181s, GPU: 2→2 MB (+0 MB)
+✅ Period 145: Optimal, 0.188s, GPU: 2→2 MB (+0 MB)
+✅ Period 146: Optimal, 0.191s, GPU: 2→2 MB (+0 MB)
+✅ Period 147: Optimal, 0.188s, GPU: 2→2 MB (+0 MB)
+✅ Period 148: Optimal, 0.173s, GPU: 2→2 MB (+0 MB)
+✅ Period 149: Optimal, 0.223s, GPU: 2→2 MB (+0 MB)
+✅ Period 150: Optimal, 0.170s, GPU: 2→2 MB (+0 MB)
+✅ Period 151: Optimal, 0.175s, GPU: 2→2 MB (+0 MB)
+✅ Period 152: Optimal, 0.160s, GPU: 2→2 MB (+0 MB)
+✅ Period 153: Optimal, 0.218s, GPU: 2→2 MB (+0 MB)
+✅ Period 154: Optimal, 0.180s, GPU: 2→2 MB (+0 MB)
+✅ Period 155: Optimal, 0.191s, GPU: 2→2 MB (+0 MB)
+✅ Period 156: Optimal, 0.196s, GPU: 2→2 MB (+0 MB)
+✅ Period 157: Optimal, 0.213s, GPU: 2→2 MB (+0 MB)
+✅ Period 158: Optimal, 0.189s, GPU: 2→2 MB (+0 MB)
+✅ Period 159: Optimal, 0.206s, GPU: 2→2 MB (+0 MB)
+✅ Period 160: Optimal, 0.198s, GPU: 2→2 MB (+0 MB)
+✅ Period 161: Optimal, 0.228s, GPU: 2→2 MB (+0 MB)
+✅ Period 162: Optimal, 0.199s, GPU: 2→2 MB (+0 MB)
+✅ Period 163: Optimal, 0.190s, GPU: 2→2 MB (+0 MB)
+✅ Period 164: Optimal, 0.193s, GPU: 2→2 MB (+0 MB)
+✅ Period 165: Optimal, 0.208s, GPU: 2→2 MB (+0 MB)
+✅ Period 166: Optimal, 0.191s, GPU: 2→2 MB (+0 MB)
+✅ Period 167: Optimal, 0.201s, GPU: 2→2 MB (+0 MB)
+✅ Period 168: Optimal, 0.197s, GPU: 2→2 MB (+0 MB)
+✅ Period 169: Optimal, 0.191s, GPU: 2→2 MB (+0 MB)
+✅ Period 170: Optimal, 0.179s, GPU: 2→2 MB (+0 MB)
+✅ Period 171: Optimal, 0.195s, GPU: 2→2 MB (+0 MB)
+✅ Period 172: Optimal, 0.180s, GPU: 2→2 MB (+0 MB)
+✅ Period 173: Optimal, 0.195s, GPU: 2→2 MB (+0 MB)
+✅ Period 174: Optimal, 0.156s, GPU: 2→2 MB (+0 MB)
+✅ Period 175: Optimal, 0.198s, GPU: 2→2 MB (+0 MB)
+✅ Period 176: Optimal, 0.177s, GPU: 2→2 MB (+0 MB)
+✅ Period 177: Optimal, 0.183s, GPU: 2→2 MB (+0 MB)
+✅ Period 178: Optimal, 0.183s, GPU: 2→2 MB (+0 MB)
+✅ Period 179: Optimal, 0.171s, GPU: 2→2 MB (+0 MB)
+✅ Period 180: Optimal, 0.189s, GPU: 2→2 MB (+0 MB)
+✅ Period 181: Optimal, 0.190s, GPU: 2→2 MB (+0 MB)
+✅ Period 182: Optimal, 0.245s, GPU: 2→2 MB (+0 MB)
+⚠️ Period 183: FeasibleFound, 0.169s, GPU: 2→2 MB (+0 MB)
+✅ Period 184: Optimal, 0.224s, GPU: 2→2 MB (+0 MB)
+✅ Period 185: Optimal, 0.204s, GPU: 2→2 MB (+0 MB)
+✅ Period 186: Optimal, 0.211s, GPU: 2→2 MB (+0 MB)
+✅ Period 187: Optimal, 0.200s, GPU: 2→2 MB (+0 MB)
+✅ Period 188: Optimal, 0.246s, GPU: 2→2 MB (+0 MB)
+✅ Period 189: Optimal, 0.204s, GPU: 2→2 MB (+0 MB)
+✅ Period 190: Optimal, 0.199s, GPU: 2→2 MB (+0 MB)
+✅ Period 191: Optimal, 0.216s, GPU: 2→2 MB (+0 MB)
+✅ Period 192: Optimal, 0.182s, GPU: 2→2 MB (+0 MB)
+✅ Period 193: Optimal, 0.201s, GPU: 2→2 MB (+0 MB)
+✅ Period 194: Optimal, 0.205s, GPU: 2→2 MB (+0 MB)
+✅ Period 195: Optimal, 0.205s, GPU: 2→2 MB (+0 MB)
+✅ Period 196: Optimal, 0.204s, GPU: 2→2 MB (+0 MB)
+✅ Period 197: Optimal, 0.185s, GPU: 2→2 MB (+0 MB)
+✅ Period 198: Optimal, 0.218s, GPU: 2→2 MB (+0 MB)
+✅ Period 199: Optimal, 0.215s, GPU: 2→2 MB (+0 MB)
+--------------------------------------------------------------------------------
+
+執行完成！總時間: 183.7s (1.84s/period)
+
+================================================================================
+結果統計
+================================================================================
+  FeasibleFound: 1 (1.0%)
+  Optimal: 99 (99.0%)
+
+================================================================================
+GPU 記憶體分析
+================================================================================
+
+GPU 記憶體使用 (MB):
+  起始: 2 MB
+  結束: 2 MB
+  變化: +0 MB
+  平均每次: 0.00 MB
+  最大增加: 0 MB
+
+GPU 記憶體軌跡（每 5 個 period）:
+  Period 100: 2 → 2 MB (+0 MB)
+  Period 105: 2 → 2 MB (+0 MB)
+  Period 110: 2 → 2 MB (+0 MB)
+  Period 115: 2 → 2 MB (+0 MB)
+  Period 120: 2 → 2 MB (+0 MB)
+  Period 125: 2 → 2 MB (+0 MB)
+  Period 130: 2 → 2 MB (+0 MB)
+  Period 135: 2 → 2 MB (+0 MB)
+  Period 140: 2 → 2 MB (+0 MB)
+  Period 145: 2 → 2 MB (+0 MB)
+  Period 150: 2 → 2 MB (+0 MB)
+  Period 155: 2 → 2 MB (+0 MB)
+  Period 160: 2 → 2 MB (+0 MB)
+  Period 165: 2 → 2 MB (+0 MB)
+  Period 170: 2 → 2 MB (+0 MB)
+  Period 175: 2 → 2 MB (+0 MB)
+  Period 180: 2 → 2 MB (+0 MB)
+  Period 185: 2 → 2 MB (+0 MB)
+  Period 190: 2 → 2 MB (+0 MB)
+  Period 195: 2 → 2 MB (+0 MB)
+
+✅ GPU 記憶體穩定，無明顯累積！
+
+================================================================================
+結論
+================================================================================
+
+成功率: 100.0%
+平均時間: 1.84s/period
+GPU 記憶體: 穩定 ✅
+
+進程隔離策略評估:
+✅ 成功！進程隔離有效防止 GPU 記憶體累積
+
+
+📊 結果已保存: process_isolation_test_results.csv
