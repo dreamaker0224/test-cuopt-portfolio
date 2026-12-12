@@ -1,0 +1,1916 @@
+[colab] Creating session 'run-fd043d'...
+[colab] Session READY (run-fd043d). Executing /mnt/c/NCNU/im/lab/test-cuopt-portfolio/script/mean-cvar/cuopt/mean_cvar_cuopt_colab.py...
+name, memory.total [MiB], driver_version
+Tesla T4, 15360 MiB, 580.82.07
+Looking in indexes: https://pypi.org/simple, https://pypi.nvidia.com
+Collecting cuopt-cu13==26.2.*
+  Downloading cuopt_cu13-26.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (1.4 kB)
+Collecting nvidia-cudss-cu13<1
+  Downloading nvidia_cudss_cu13-0.8.0.10-py3-none-manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Requirement already satisfied: openpyxl in /usr/local/lib/python3.13/dist-packages (3.1.5)
+Requirement already satisfied: cuda-python<14.0,>=13.0.1 in /usr/local/lib/python3.13/dist-packages (from cuopt-cu13==26.2.*) (13.0.3)
+Collecting cudf-cu13==26.2.* (from cuopt-cu13==26.2.*)
+  Downloading cudf_cu13-26.2.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (8.0 kB)
+Collecting cuopt-mps-parser==26.2.* (from cuopt-cu13==26.2.*)
+  Downloading cuopt_mps_parser-26.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (871 bytes)
+Requirement already satisfied: cupy-cuda13x>=13.6.0 in /usr/local/lib/python3.13/dist-packages (from cuopt-cu13==26.2.*) (14.0.1)
+Collecting libcuopt-cu13==26.2.* (from cuopt-cu13==26.2.*)
+  Downloading libcuopt_cu13-26.2.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (8.8 kB)
+Collecting numba-cuda<0.23.0,>=0.22.1 (from cuopt-cu13==26.2.*)
+  Downloading numba_cuda-0.22.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.7 kB)
+Requirement already satisfied: numba>=0.60.0 in /usr/local/lib/python3.13/dist-packages (from cuopt-cu13==26.2.*) (0.64.0)
+Requirement already satisfied: numpy<3.0,>=1.23.5 in /usr/local/lib/python3.13/dist-packages (from cuopt-cu13==26.2.*) (2.4.6)
+Requirement already satisfied: pandas>=2.0 in /usr/local/lib/python3.13/dist-packages (from cuopt-cu13==26.2.*) (2.2.3)
+Collecting pylibraft-cu13==26.2.* (from cuopt-cu13==26.2.*)
+  Downloading pylibraft_cu13-26.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (13 kB)
+Requirement already satisfied: pyyaml>=6.0.0 in /usr/local/lib/python3.13/dist-packages (from cuopt-cu13==26.2.*) (6.0.4)
+Requirement already satisfied: rapids-logger==0.2.* in /usr/local/lib/python3.13/dist-packages (from cuopt-cu13==26.2.*) (0.2.3)
+Collecting rmm-cu13==26.2.* (from cuopt-cu13==26.2.*)
+  Downloading rmm_cu13-26.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (41 kB)
+Requirement already satisfied: scipy>=1.14.1 in /usr/local/lib/python3.13/dist-packages (from cuopt-cu13==26.2.*) (1.16.3)
+Requirement already satisfied: cuda-toolkit==13.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas]==13.*->nvidia-cudss-cu13<1) (13.0.3.0)
+Requirement already satisfied: cuda-bindings~=13.0.3 in /usr/local/lib/python3.13/dist-packages (from cuda-python<14.0,>=13.0.1->cuopt-cu13==26.2.*) (13.0.3)
+Requirement already satisfied: cuda-pathfinder~=1.1 in /usr/local/lib/python3.13/dist-packages (from cuda-python<14.0,>=13.0.1->cuopt-cu13==26.2.*) (1.9.1)
+Requirement already satisfied: nvidia-cublas==13.1.1.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas]==13.*->nvidia-cudss-cu13<1) (13.1.1.3)
+Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas]==13.*->nvidia-cudss-cu13<1) (13.0.88)
+Requirement already satisfied: cachetools in /usr/local/lib/python3.13/dist-packages (from cudf-cu13==26.2.*->cuopt-cu13==26.2.*) (6.2.6)
+Requirement already satisfied: fsspec>=0.6.0 in /usr/local/lib/python3.13/dist-packages (from cudf-cu13==26.2.*->cuopt-cu13==26.2.*) (2026.6.0)
+Collecting libcudf-cu13==26.2.* (from cudf-cu13==26.2.*->cuopt-cu13==26.2.*)
+  Downloading libcudf_cu13-26.2.1-py3-none-manylinux_2_28_x86_64.whl.metadata (5.7 kB)
+Collecting numba>=0.60.0 (from cuopt-cu13==26.2.*)
+  Downloading numba-0.61.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.8 kB)
+Requirement already satisfied: nvtx>=0.2.1 in /usr/local/lib/python3.13/dist-packages (from cudf-cu13==26.2.*->cuopt-cu13==26.2.*) (0.2.17)
+Requirement already satisfied: packaging in /usr/local/lib/python3.13/dist-packages (from cudf-cu13==26.2.*->cuopt-cu13==26.2.*) (26.4)
+Requirement already satisfied: pyarrow>=15.0.0 in /usr/local/lib/python3.13/dist-packages (from cudf-cu13==26.2.*->cuopt-cu13==26.2.*) (23.0.1)
+Collecting pylibcudf-cu13==26.2.* (from cudf-cu13==26.2.*->cuopt-cu13==26.2.*)
+  Downloading pylibcudf_cu13-26.2.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (7.0 kB)
+Requirement already satisfied: rich in /usr/local/lib/python3.13/dist-packages (from cudf-cu13==26.2.*->cuopt-cu13==26.2.*) (13.9.4)
+Requirement already satisfied: typing_extensions>=4.0.0 in /usr/local/lib/python3.13/dist-packages (from cudf-cu13==26.2.*->cuopt-cu13==26.2.*) (4.16.0)
+Requirement already satisfied: nvidia-cuda-crt==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit==13.*->cuda-toolkit[cublas]==13.*->nvidia-cudss-cu13<1) (13.0.88)
+Requirement already satisfied: nvidia-cuda-nvcc==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit==13.*->cuda-toolkit[cublas]==13.*->nvidia-cudss-cu13<1) (13.0.88)
+Requirement already satisfied: nvidia-cuda-runtime==13.0.96.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit==13.*->cuda-toolkit[cublas]==13.*->nvidia-cudss-cu13<1) (13.0.96)
+Requirement already satisfied: nvidia-nvvm==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit==13.*->cuda-toolkit[cublas]==13.*->nvidia-cudss-cu13<1) (13.0.88)
+Collecting libkvikio-cu13==26.2.* (from libcudf-cu13==26.2.*->cudf-cu13==26.2.*->cuopt-cu13==26.2.*)
+  Downloading libkvikio_cu13-26.2.0-py3-none-manylinux_2_28_x86_64.whl.metadata (3.6 kB)
+Collecting librmm-cu13==26.2.* (from libcudf-cu13==26.2.*->cudf-cu13==26.2.*->cuopt-cu13==26.2.*)
+  Downloading librmm_cu13-26.2.0-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+Collecting nvidia-libnvcomp-cu13==5.1.0.21 (from libcudf-cu13==26.2.*->cudf-cu13==26.2.*->cuopt-cu13==26.2.*)
+  Downloading nvidia_libnvcomp_cu13-5.1.0.21-py3-none-manylinux_2_28_x86_64.whl.metadata (572 bytes)
+Requirement already satisfied: nvidia-curand==10.4.0.35.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit==13.*->cuda-toolkit[cublas]==13.*->nvidia-cudss-cu13<1) (10.4.0.35)
+Requirement already satisfied: nvidia-cusolver==12.0.4.66.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit==13.*->cuda-toolkit[cublas]==13.*->nvidia-cudss-cu13<1) (12.0.4.66)
+Requirement already satisfied: nvidia-cusparse==12.6.3.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit==13.*->cuda-toolkit[cublas]==13.*->nvidia-cudss-cu13<1) (12.6.3.3)
+Requirement already satisfied: nvidia-nvjitlink<14,>=13.0.88 in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit==13.*->cuda-toolkit[cublas]==13.*->nvidia-cudss-cu13<1) (13.5.37)
+Requirement already satisfied: nvidia-nvtx==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit==13.*->cuda-toolkit[cublas]==13.*->nvidia-cudss-cu13<1) (13.0.85)
+Collecting llvmlite<0.45,>=0.44.0dev0 (from numba>=0.60.0->cuopt-cu13==26.2.*)
+  Downloading llvmlite-0.44.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.0 kB)
+Collecting numpy<3.0,>=1.23.5 (from cuopt-cu13==26.2.*)
+  Downloading numpy-2.2.6-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+Requirement already satisfied: cuda-core<1.0.0,>=0.3.2 in /usr/local/lib/python3.13/dist-packages (from numba-cuda<0.23.0,>=0.22.1->cuopt-cu13==26.2.*) (0.7.0)
+Requirement already satisfied: nvidia-cuda-cccl==13.* in /usr/local/lib/python3.13/dist-packages (from numba-cuda[cu13]<0.23.0,>=0.22.2->cudf-cu13==26.2.*->cuopt-cu13==26.2.*) (13.0.85)
+Requirement already satisfied: python-dateutil>=2.8.2 in /usr/local/lib/python3.13/dist-packages (from pandas>=2.0->cuopt-cu13==26.2.*) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /usr/local/lib/python3.13/dist-packages (from pandas>=2.0->cuopt-cu13==26.2.*) (2025.2)
+Requirement already satisfied: tzdata>=2022.7 in /usr/local/lib/python3.13/dist-packages (from pandas>=2.0->cuopt-cu13==26.2.*) (2026.6)
+Collecting libraft-cu13==26.2.* (from pylibraft-cu13==26.2.*->cuopt-cu13==26.2.*)
+  Downloading libraft_cu13-26.2.0-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (13 kB)
+Requirement already satisfied: nvidia-nccl-cu13>=2.19 in /usr/local/lib/python3.13/dist-packages (from libraft-cu13==26.2.*->pylibraft-cu13==26.2.*->cuopt-cu13==26.2.*) (2.30.7)
+Requirement already satisfied: et-xmlfile in /usr/local/lib/python3.13/dist-packages (from openpyxl) (2.0.0)
+Requirement already satisfied: six>=1.5 in /usr/local/lib/python3.13/dist-packages (from python-dateutil>=2.8.2->pandas>=2.0->cuopt-cu13==26.2.*) (1.17.0)
+Requirement already satisfied: markdown-it-py>=2.2.0 in /usr/local/lib/python3.13/dist-packages (from rich->cudf-cu13==26.2.*->cuopt-cu13==26.2.*) (4.3.0)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in /usr/local/lib/python3.13/dist-packages (from rich->cudf-cu13==26.2.*->cuopt-cu13==26.2.*) (2.21.0)
+Requirement already satisfied: mdurl~=0.1 in /usr/local/lib/python3.13/dist-packages (from markdown-it-py>=2.2.0->rich->cudf-cu13==26.2.*->cuopt-cu13==26.2.*) (0.1.2)
+Downloading cuopt_cu13-26.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (42.5 MB)
+Downloading nvidia_cudss_cu13-0.8.0.10-py3-none-manylinux_2_17_x86_64.whl (80.7 MB)
+Downloading cudf_cu13-26.2.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (2.1 MB)
+Downloading cuopt_mps_parser-26.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (428 kB)
+Downloading libcudf_cu13-26.2.1-py3-none-manylinux_2_28_x86_64.whl (332.8 MB)
+Downloading nvidia_libnvcomp_cu13-5.1.0.21-py3-none-manylinux_2_28_x86_64.whl (19.4 MB)
+Downloading libcuopt_cu13-26.2.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (405.1 MB)
+Downloading libkvikio_cu13-26.2.0-py3-none-manylinux_2_28_x86_64.whl (2.3 MB)
+Downloading librmm_cu13-26.2.0-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (3.9 MB)
+Downloading numba-0.61.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.9 MB)
+Downloading llvmlite-0.44.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (42.4 MB)
+Downloading numba_cuda-0.22.2-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (1.9 MB)
+Downloading numpy-2.2.6-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.5 MB)
+Downloading pylibcudf_cu13-26.2.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (8.7 MB)
+Downloading pylibraft_cu13-26.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (901 kB)
+Downloading libraft_cu13-26.2.0-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (15.4 MB)
+Downloading rmm_cu13-26.2.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (1.3 MB)
+Installing collected packages: nvidia-libnvcomp-cu13, libkvikio-cu13, numpy, llvmlite, librmm-cu13, numba, libcudf-cu13, cuopt-mps-parser, rmm-cu13, nvidia-cudss-cu13, numba-cuda, pylibcudf-cu13, libraft-cu13, libcuopt-cu13, pylibraft-cu13, cudf-cu13, cuopt-cu13
+  Attempting uninstall: nvidia-libnvcomp-cu13
+    Found existing installation: nvidia-libnvcomp-cu13 5.2.0.13
+    Uninstalling nvidia-libnvcomp-cu13-5.2.0.13:
+      Successfully uninstalled nvidia-libnvcomp-cu13-5.2.0.13
+  Attempting uninstall: libkvikio-cu13
+    Found existing installation: libkvikio-cu13 26.6.0
+    Uninstalling libkvikio-cu13-26.6.0:
+      Successfully uninstalled libkvikio-cu13-26.6.0
+  Attempting uninstall: numpy
+    Found existing installation: numpy 2.4.6
+    Uninstalling numpy-2.4.6:
+      Successfully uninstalled numpy-2.4.6
+  Attempting uninstall: llvmlite
+    Found existing installation: llvmlite 0.46.0
+    Uninstalling llvmlite-0.46.0:
+      Successfully uninstalled llvmlite-0.46.0
+  Attempting uninstall: librmm-cu13
+    Found existing installation: librmm-cu13 26.6.0
+    Uninstalling librmm-cu13-26.6.0:
+      Successfully uninstalled librmm-cu13-26.6.0
+  Attempting uninstall: numba
+    Found existing installation: numba 0.64.0
+    Uninstalling numba-0.64.0:
+      Successfully uninstalled numba-0.64.0
+  Attempting uninstall: libcudf-cu13
+    Found existing installation: libcudf-cu13 26.6.0
+    Uninstalling libcudf-cu13-26.6.0:
+      Successfully uninstalled libcudf-cu13-26.6.0
+  Attempting uninstall: rmm-cu13
+    Found existing installation: rmm-cu13 26.6.0
+    Uninstalling rmm-cu13-26.6.0:
+      Successfully uninstalled rmm-cu13-26.6.0
+  Attempting uninstall: numba-cuda
+    Found existing installation: numba-cuda 0.28.2
+    Uninstalling numba-cuda-0.28.2:
+      Successfully uninstalled numba-cuda-0.28.2
+  Attempting uninstall: pylibcudf-cu13
+    Found existing installation: pylibcudf-cu13 26.6.0
+    Uninstalling pylibcudf-cu13-26.6.0:
+      Successfully uninstalled pylibcudf-cu13-26.6.0
+  Attempting uninstall: libraft-cu13
+    Found existing installation: libraft-cu13 26.6.0
+    Uninstalling libraft-cu13-26.6.0:
+      Successfully uninstalled libraft-cu13-26.6.0
+  Attempting uninstall: pylibraft-cu13
+    Found existing installation: pylibraft-cu13 26.6.0
+    Uninstalling pylibraft-cu13-26.6.0:
+      Successfully uninstalled pylibraft-cu13-26.6.0
+  Attempting uninstall: cudf-cu13
+    Found existing installation: cudf-cu13 26.6.0
+    Uninstalling cudf-cu13-26.6.0:
+      Successfully uninstalled cudf-cu13-26.6.0
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+libcuvs-cu13 26.6.0 requires libraft-cu13==26.6.*, but you have libraft-cu13 26.2.0 which is incompatible.
+libcuvs-cu13 26.6.0 requires librmm-cu13==26.6.*, but you have librmm-cu13 26.2.0 which is incompatible.
+nvforest-cu13 26.6.0 requires pylibraft-cu13==26.6.*, but you have pylibraft-cu13 26.2.0 which is incompatible.
+cuml-cu13 26.6.0 requires cudf-cu13==26.6.*, but you have cudf-cu13 26.2.1 which is incompatible.
+cuml-cu13 26.6.0 requires pylibraft-cu13==26.6.*, but you have pylibraft-cu13 26.2.0 which is incompatible.
+cuml-cu13 26.6.0 requires rmm-cu13==26.6.*, but you have rmm-cu13 26.2.0 which is incompatible.
+libcuml-cu13 26.6.0 requires libraft-cu13==26.6.*, but you have libraft-cu13 26.2.0 which is incompatible.
+libcuml-cu13 26.6.0 requires librmm-cu13==26.6.*, but you have librmm-cu13 26.2.0 which is incompatible.
+raft-dask-cu13 26.6.0 requires libraft-cu13==26.6.*, but you have libraft-cu13 26.2.0 which is incompatible.
+raft-dask-cu13 26.6.0 requires pylibraft-cu13==26.6.*, but you have pylibraft-cu13 26.2.0 which is incompatible.
+libcugraph-cu13 26.6.0 requires libraft-cu13==26.6.*, but you have libraft-cu13 26.2.0 which is incompatible.
+libcugraph-cu13 26.6.0 requires librmm-cu13==26.6.*, but you have librmm-cu13 26.2.0 which is incompatible.
+cudf-polars-cu13 26.6.0 requires pylibcudf-cu13==26.6.*, but you have pylibcudf-cu13 26.2.1 which is incompatible.
+rapidsmpf-cu13 26.6.0 requires pylibcudf-cu13==26.6.*, but you have pylibcudf-cu13 26.2.1 which is incompatible.
+rapidsmpf-cu13 26.6.0 requires rmm-cu13==26.6.*, but you have rmm-cu13 26.2.0 which is incompatible.
+cuvs-cu13 26.6.0 requires pylibraft-cu13==26.6.*, but you have pylibraft-cu13 26.2.0 which is incompatible.
+libnvforest-cu13 26.6.0 requires libraft-cu13==26.6.*, but you have libraft-cu13 26.2.0 which is incompatible.
+libnvforest-cu13 26.6.0 requires librmm-cu13==26.6.*, but you have librmm-cu13 26.2.0 which is incompatible.
+libucxx-cu13 0.50.0 requires librmm-cu13==26.6.*, but you have librmm-cu13 26.2.0 which is incompatible.
+pylibcugraph-cu13 26.6.0 requires pylibraft-cu13==26.6.*, but you have pylibraft-cu13 26.2.0 which is incompatible.
+pylibcugraph-cu13 26.6.0 requires rmm-cu13==26.6.*, but you have rmm-cu13 26.2.0 which is incompatible.
+librapidsmpf-cu13 26.6.0 requires libcudf-cu13==26.6.*, but you have libcudf-cu13 26.2.1 which is incompatible.
+librapidsmpf-cu13 26.6.0 requires librmm-cu13==26.6.*, but you have librmm-cu13 26.2.0 which is incompatible.
+ucxx-cu13 0.50.0 requires rmm-cu13==26.6.*, but you have rmm-cu13 26.2.0 which is incompatible.
+dask-cudf-cu13 26.6.0 requires cudf-cu13==26.6.*, but you have cudf-cu13 26.2.1 which is incompatible.
+Successfully installed cudf-cu13-26.2.1 cuopt-cu13-26.2.0 cuopt-mps-parser-26.2.0 libcudf-cu13-26.2.1 libcuopt-cu13-26.2.0 libkvikio-cu13-26.2.0 libraft-cu13-26.2.0 librmm-cu13-26.2.0 llvmlite-0.44.0 numba-0.61.2 numba-cuda-0.22.2 numpy-2.2.6 nvidia-cudss-cu13-0.8.0.10 nvidia-libnvcomp-cu13-5.1.0.21 pylibcudf-cu13-26.2.1 pylibraft-cu13-26.2.0 rmm-cu13-26.2.0
+下載資料 https://raw.githubusercontent.com/dreamaker0224/test-cuopt-portfolio/main/datasets/sp500/sp500_30y_daily_returns.csv
+資料 OK（49.0 MB，hash 相符）
+cuOpt 26.02.00
+================================================================================
+Mean-CVaR Sliding Window - cuOpt (WARM START)
+================================================================================
+開始: 2026-12-12 15:15:52
+數據集: sp500
+窗口: 60d | Rebalance: 20d | 時限: 1800s
+🔥 Warm Start: 啟用
+
+數據: 6818天 × 338股
+期數: 337
+
+[1/337] P0: 1999-01-25~1999-04-20 ✓ Optimal (0.40s, 20資產) ❄️
+[2/337] P1: 1999-02-23~1999-05-18 ✓ Optimal (0.12s, 26資產) 🔥
+[3/337] P2: 1999-03-23~1999-06-16 ✓ Optimal (0.12s, 22資產) 🔥
+[4/337] P3: 1999-04-21~1999-07-15 ✓ Optimal (0.11s, 24資產) 🔥
+[5/337] P4: 1999-05-19~1999-08-12 ✓ Optimal (0.09s, 22資產) 🔥
+[6/337] P5: 1999-06-17~1999-09-10 ✓ Optimal (0.07s, 22資產) 🔥
+[7/337] P6: 1999-07-16~1999-10-08 ✓ Optimal (0.09s, 25資產) 🔥
+[8/337] P7: 1999-08-13~1999-11-05 ✓ Optimal (0.08s, 21資產) 🔥
+[9/337] P8: 1999-09-13~1999-12-06 ✓ Optimal (0.08s, 16資產) 🔥
+[10/337] P9: 1999-10-11~2000-01-04 ✓ Optimal (0.08s, 12資產) 🔥
+[11/337] P10: 1999-11-08~2000-02-02 ✓ Optimal (0.07s, 18資產) 🔥
+[12/337] P11: 1999-12-07~2000-03-02 ✓ Optimal (0.07s, 16資產) 🔥
+[13/337] P12: 2000-01-05~2000-03-30 ✓ Optimal (0.08s, 16資產) 🔥
+[14/337] P13: 2000-02-03~2000-04-28 ✓ Optimal (0.07s, 19資產) 🔥
+[15/337] P14: 2000-03-03~2000-05-26 ✓ Optimal (0.09s, 19資產) 🔥
+[16/337] P15: 2000-03-31~2000-06-26 ✓ Optimal (0.11s, 20資產) 🔥
+[17/337] P16: 2000-05-01~2000-07-25 ✓ Optimal (0.11s, 21資產) 🔥
+[18/337] P17: 2000-05-30~2000-08-22 ✓ Optimal (0.09s, 17資產) 🔥
+[19/337] P18: 2000-06-27~2000-09-20 ✓ Optimal (0.10s, 24資產) 🔥
+[20/337] P19: 2000-07-26~2000-10-18 ✓ Optimal (0.10s, 22資產) 🔥
+[21/337] P20: 2000-08-23~2000-11-15 ✓ Optimal (0.10s, 27資產) 🔥
+[22/337] P21: 2000-09-21~2000-12-14 ✓ Optimal (0.10s, 25資產) 🔥
+[23/337] P22: 2000-10-19~2001-01-16 ✓ Optimal (0.10s, 24資產) 🔥
+[24/337] P23: 2000-11-16~2001-02-13 ✓ Optimal (0.09s, 19資產) 🔥
+[25/337] P24: 2000-12-15~2001-03-14 ✓ Optimal (0.10s, 32資產) 🔥
+[26/337] P25: 2001-01-17~2001-04-11 ✓ Optimal (0.10s, 22資產) 🔥
+[27/337] P26: 2001-02-14~2001-05-10 ✓ Optimal (0.10s, 18資產) 🔥
+[28/337] P27: 2001-03-15~2001-06-08 ✓ Optimal (0.10s, 19資產) 🔥
+[29/337] P28: 2001-04-12~2001-07-09 ✓ Optimal (0.09s, 21資產) 🔥
+[30/337] P29: 2001-05-11~2001-08-06 ✓ Optimal (0.10s, 20資產) 🔥
+[31/337] P30: 2001-06-11~2001-09-04 ✓ Optimal (0.12s, 29資產) 🔥
+[32/337] P31: 2001-07-10~2001-10-08 ✓ Optimal (0.10s, 24資產) 🔥
+[33/337] P32: 2001-08-07~2001-11-05 ✓ Optimal (0.11s, 32資產) 🔥
+[34/337] P33: 2001-09-05~2001-12-04 ✓ Optimal (0.09s, 20資產) 🔥
+[35/337] P34: 2001-10-09~2002-01-03 ✓ Optimal (0.11s, 18資產) 🔥
+[36/337] P35: 2001-11-06~2002-02-01 ✓ Optimal (0.11s, 26資產) 🔥
+[37/337] P36: 2001-12-05~2002-03-04 ✓ Optimal (0.10s, 28資產) 🔥
+[38/337] P37: 2002-01-04~2002-04-02 ✓ Optimal (0.09s, 22資產) 🔥
+[39/337] P38: 2002-02-04~2002-04-30 ✓ Optimal (0.08s, 26資產) 🔥
+[40/337] P39: 2002-03-05~2002-05-29 ✓ Optimal (0.10s, 23資產) 🔥
+[41/337] P40: 2002-04-03~2002-06-26 ✓ Optimal (0.10s, 24資產) 🔥
+[42/337] P41: 2002-05-01~2002-07-25 ✓ Optimal (0.09s, 25資產) 🔥
+[43/337] P42: 2002-05-30~2002-08-22 ✓ Optimal (0.11s, 13資產) 🔥
+[44/337] P43: 2002-06-27~2002-09-20 ✓ Optimal (0.09s, 30資產) 🔥
+[45/337] P44: 2002-07-26~2002-10-18 ✓ Optimal (0.09s, 14資產) 🔥
+[46/337] P45: 2002-08-23~2002-11-15 ✓ Optimal (0.10s, 12資產) 🔥
+[47/337] P46: 2002-09-23~2002-12-16 ✓ Optimal (0.09s, 36資產) 🔥
+[48/337] P47: 2002-10-21~2003-01-15 ✓ Optimal (0.08s, 17資產) 🔥
+[49/337] P48: 2002-11-18~2003-02-13 ✓ Optimal (0.09s, 17資產) 🔥
+[50/337] P49: 2002-12-17~2003-03-14 ✓ Optimal (0.10s, 21資產) 🔥
+[51/337] P50: 2003-01-16~2003-04-11 ✓ Optimal (0.09s, 17資產) 🔥
+[52/337] P51: 2003-02-14~2003-05-12 ✓ Optimal (0.09s, 12資產) 🔥
+[53/337] P52: 2003-03-17~2003-06-10 ✓ Optimal (0.07s, 16資產) 🔥
+[54/337] P53: 2003-04-14~2003-07-09 ✓ Optimal (0.09s, 13資產) 🔥
+[55/337] P54: 2003-05-13~2003-08-06 ✓ Optimal (0.08s, 21資產) 🔥
+[56/337] P55: 2003-06-11~2003-09-04 ✓ Optimal (0.09s, 20資產) 🔥
+[57/337] P56: 2003-07-10~2003-10-02 ✓ Optimal (0.09s, 19資產) 🔥
+[58/337] P57: 2003-08-07~2003-10-30 ✓ Optimal (0.08s, 19資產) 🔥
+[59/337] P58: 2003-09-05~2003-11-28 ✓ Optimal (0.08s, 16資產) 🔥
+[60/337] P59: 2003-10-03~2003-12-29 ✓ Optimal (0.10s, 14資產) 🔥
+[61/337] P60: 2003-10-31~2004-01-28 ✓ Optimal (0.09s, 20資產) 🔥
+[62/337] P61: 2003-12-01~2004-02-26 ✓ Optimal (0.09s, 23資產) 🔥
+[63/337] P62: 2003-12-30~2004-03-25 ✓ Optimal (0.10s, 21資產) 🔥
+[64/337] P63: 2004-01-29~2004-04-23 ✓ Optimal (0.10s, 18資產) 🔥
+[65/337] P64: 2004-02-27~2004-05-21 ✓ Optimal (0.10s, 24資產) 🔥
+[66/337] P65: 2004-03-26~2004-06-22 ✓ Optimal (0.09s, 23資產) 🔥
+[67/337] P66: 2004-04-26~2004-07-21 ✓ Optimal (0.09s, 14資產) 🔥
+[68/337] P67: 2004-05-24~2004-08-18 ✓ Optimal (0.10s, 68資產) 🔥
+[69/337] P68: 2004-06-23~2004-09-16 ✓ Optimal (0.09s, 24資產) 🔥
+[70/337] P69: 2004-07-22~2004-10-14 ✓ Optimal (0.09s, 10資產) 🔥
+[71/337] P70: 2004-08-19~2004-11-11 ✓ Optimal (0.09s, 24資產) 🔥
+[72/337] P71: 2004-09-17~2004-12-10 ✓ Optimal (0.08s, 23資產) 🔥
+[73/337] P72: 2004-10-15~2005-01-10 ✓ Optimal (0.09s, 11資產) 🔥
+[74/337] P73: 2004-11-12~2005-02-08 ✓ Optimal (0.10s, 16資產) 🔥
+[75/337] P74: 2004-12-13~2005-03-09 ✓ Optimal (0.09s, 23資產) 🔥
+[76/337] P75: 2005-01-11~2005-04-07 ✓ Optimal (0.10s, 18資產) 🔥
+[77/337] P76: 2005-02-09~2005-05-05 ✓ Optimal (0.08s, 15資產) 🔥
+[78/337] P77: 2005-03-10~2005-06-03 ✓ Optimal (0.09s, 26資產) 🔥
+[79/337] P78: 2005-04-08~2005-07-01 ✓ Optimal (0.10s, 62資產) 🔥
+[80/337] P79: 2005-05-06~2005-08-01 ✓ Optimal (0.09s, 20資產) 🔥
+[81/337] P80: 2005-06-06~2005-08-29 ✓ Optimal (0.09s, 19資產) 🔥
+[82/337] P81: 2005-07-05~2005-09-27 ✓ Optimal (0.09s, 22資產) 🔥
+[83/337] P82: 2005-08-02~2005-10-25 ✓ Optimal (0.09s, 15資產) 🔥
+[84/337] P83: 2005-08-30~2005-11-22 ✓ Optimal (0.09s, 14資產) 🔥
+[85/337] P84: 2005-09-28~2005-12-21 ✓ Optimal (0.10s, 16資產) 🔥
+[86/337] P85: 2005-10-26~2006-01-23 ✓ Optimal (0.09s, 20資產) 🔥
+[87/337] P86: 2005-11-23~2006-02-21 ✓ Optimal (0.07s, 20資產) 🔥
+[88/337] P87: 2005-12-22~2006-03-21 ✓ Optimal (0.09s, 37資產) 🔥
+[89/337] P88: 2006-01-24~2006-04-19 ✓ Optimal (0.09s, 25資產) 🔥
+[90/337] P89: 2006-02-22~2006-05-17 ✓ Optimal (0.10s, 13資產) 🔥
+[91/337] P90: 2006-03-22~2006-06-15 ✓ Optimal (0.09s, 11資產) 🔥
+[92/337] P91: 2006-04-20~2006-07-14 ✓ Optimal (0.11s, 18資產) 🔥
+[93/337] P92: 2006-05-18~2006-08-11 ✓ Optimal (0.09s, 28資產) 🔥
+[94/337] P93: 2006-06-16~2006-09-11 ✓ Optimal (0.10s, 16資產) 🔥
+[95/337] P94: 2006-07-17~2006-10-09 ✓ Optimal (0.09s, 19資產) 🔥
+[96/337] P95: 2006-08-14~2006-11-06 ✓ Optimal (0.09s, 21資產) 🔥
+[97/337] P96: 2006-09-12~2006-12-05 ✓ Optimal (0.09s, 16資產) 🔥
+[98/337] P97: 2006-10-10~2007-01-05 ✓ Optimal (0.09s, 16資產) 🔥
+[99/337] P98: 2006-11-07~2007-02-05 ✓ Optimal (0.09s, 22資產) 🔥
+[100/337] P99: 2006-12-06~2007-03-06 ✓ Optimal (0.11s, 12資產) 🔥
+[101/337] P100: 2007-01-08~2007-04-03 ✓ Optimal (0.10s, 10資產) 🔥
+[102/337] P101: 2007-02-06~2007-05-02 ✓ Optimal (0.09s, 10資產) 🔥
+[103/337] P102: 2007-03-07~2007-05-31 ✓ Optimal (0.13s, 5資產) 🔥
+[104/337] P103: 2007-04-04~2007-06-28 ✓ Optimal (0.08s, 24資產) 🔥
+[105/337] P104: 2007-05-03~2007-07-27 ✓ Optimal (0.08s, 14資產) 🔥
+[106/337] P105: 2007-06-01~2007-08-24 ✓ Optimal (0.10s, 51資產) 🔥
+[107/337] P106: 2007-06-29~2007-09-24 ✓ Optimal (0.09s, 20資產) 🔥
+[108/337] P107: 2007-07-30~2007-10-22 ✓ Optimal (0.11s, 16資產) 🔥
+[109/337] P108: 2007-08-27~2007-11-19 ✓ Optimal (0.08s, 34資產) 🔥
+[110/337] P109: 2007-09-25~2007-12-18 ✓ Optimal (0.08s, 7資產) 🔥
+[111/337] P110: 2007-10-23~2008-01-17 ✓ Optimal (0.10s, 20資產) 🔥
+[112/337] P111: 2007-11-20~2008-02-15 ✓ Optimal (0.11s, 40資產) 🔥
+[113/337] P112: 2007-12-19~2008-03-17 ✓ Optimal (0.11s, 18資產) 🔥
+[114/337] P113: 2008-01-18~2008-04-15 ✓ Optimal (0.09s, 13資產) 🔥
+[115/337] P114: 2008-02-19~2008-05-13 ✓ Optimal (0.09s, 14資產) 🔥
+[116/337] P115: 2008-03-18~2008-06-11 ✓ Optimal (0.10s, 66資產) 🔥
+[117/337] P116: 2008-04-16~2008-07-10 ✓ Optimal (0.11s, 19資產) 🔥
+[118/337] P117: 2008-05-14~2008-08-07 ✓ Optimal (0.10s, 15資產) 🔥
+[119/337] P118: 2008-06-12~2008-09-05 ✓ Optimal (0.10s, 13資產) 🔥
+[120/337] P119: 2008-07-11~2008-10-03 ✓ Optimal (0.08s, 18資產) 🔥
+[121/337] P120: 2008-08-08~2008-10-31 ✓ Optimal (0.11s, 7資產) 🔥
+[122/337] P121: 2008-09-08~2008-12-01 ✓ Optimal (0.16s, 5資產) 🔥
+[123/337] P122: 2008-10-06~2008-12-30 ✓ Optimal (0.11s, 7資產) 🔥
+[124/337] P123: 2008-11-03~2009-01-29 ✓ Optimal (0.09s, 13資產) 🔥
+[125/337] P124: 2008-12-02~2009-02-27 ✓ Optimal (0.13s, 64資產) 🔥
+[126/337] P125: 2008-12-31~2009-03-27 ✓ Optimal (0.09s, 11資產) 🔥
+[127/337] P126: 2009-01-30~2009-04-27 ✓ Optimal (0.08s, 14資產) 🔥
+[128/337] P127: 2009-03-02~2009-05-26 ✓ Optimal (0.09s, 19資產) 🔥
+[129/337] P128: 2009-03-30~2009-06-23 ✓ Optimal (0.10s, 15資產) 🔥
+[130/337] P129: 2009-04-28~2009-07-22 ✓ Optimal (0.08s, 13資產) 🔥
+[131/337] P130: 2009-05-27~2009-08-19 ✓ Optimal (0.09s, 52資產) 🔥
+[132/337] P131: 2009-06-24~2009-09-17 ✓ Optimal (0.08s, 12資產) 🔥
+[133/337] P132: 2009-07-23~2009-10-15 ✓ Optimal (0.11s, 13資產) 🔥
+[134/337] P133: 2009-08-20~2009-11-12 ✓ Optimal (0.11s, 17資產) 🔥
+[135/337] P134: 2009-09-18~2009-12-11 ✓ Optimal (0.14s, 14資產) 🔥
+[136/337] P135: 2009-10-16~2010-01-12 ✓ Optimal (0.14s, 12資產) 🔥
+[137/337] P136: 2009-11-13~2010-02-10 ✓ Optimal (0.11s, 25資產) 🔥
+[138/337] P137: 2009-12-14~2010-03-11 ✓ Optimal (0.11s, 21資產) 🔥
+[139/337] P138: 2010-01-13~2010-04-09 ✓ Optimal (0.14s, 7資產) 🔥
+[140/337] P139: 2010-02-11~2010-05-07 ✓ Optimal (0.12s, 9資產) 🔥
+[141/337] P140: 2010-03-12~2010-06-07 ✓ Optimal (0.11s, 11資產) 🔥
+[142/337] P141: 2010-04-12~2010-07-06 ✓ Optimal (0.14s, 13資產) 🔥
+[143/337] P142: 2010-05-10~2010-08-03 ✓ Optimal (0.14s, 7資產) 🔥
+[144/337] P143: 2010-06-08~2010-08-31 ✓ Optimal (0.15s, 5資產) 🔥
+[145/337] P144: 2010-07-07~2010-09-29 ✓ Optimal (0.11s, 12資產) 🔥
+[146/337] P145: 2010-08-04~2010-10-27 ✓ Optimal (0.12s, 11資產) 🔥
+[147/337] P146: 2010-09-01~2010-11-24 ✓ Optimal (0.13s, 17資產) 🔥
+[148/337] P147: 2010-09-30~2010-12-23 ✓ Optimal (0.11s, 14資產) 🔥
+[149/337] P148: 2010-10-28~2011-01-24 ✓ Optimal (0.11s, 12資產) 🔥
+[150/337] P149: 2010-11-26~2011-02-22 ✓ Optimal (0.13s, 11資產) 🔥
+[151/337] P150: 2010-12-27~2011-03-22 ✓ Optimal (0.11s, 13資產) 🔥
+[152/337] P151: 2011-01-25~2011-04-19 ✓ Optimal (0.11s, 11資產) 🔥
+[153/337] P152: 2011-02-23~2011-05-18 ✓ Optimal (0.10s, 17資產) 🔥
+[154/337] P153: 2011-03-23~2011-06-16 ✓ Optimal (0.13s, 13資產) 🔥
+[155/337] P154: 2011-04-20~2011-07-15 ✓ Optimal (0.10s, 11資產) 🔥
+[156/337] P155: 2011-05-19~2011-08-12 ✓ Optimal (0.09s, 4資產) 🔥
+[157/337] P156: 2011-06-17~2011-09-12 ✓ Optimal (0.09s, 3資產) 🔥
+[158/337] P157: 2011-07-18~2011-10-10 ✓ Optimal (0.07s, 5資產) 🔥
+[159/337] P158: 2011-08-15~2011-11-07 ✓ Optimal (0.10s, 16資產) 🔥
+[160/337] P159: 2011-09-13~2011-12-06 ✓ Optimal (0.12s, 10資產) 🔥
+[161/337] P160: 2011-10-11~2012-01-05 ✓ Optimal (0.10s, 25資產) 🔥
+[162/337] P161: 2011-11-08~2012-02-03 ✓ Optimal (0.12s, 8資產) 🔥
+[163/337] P162: 2011-12-07~2012-03-05 ✓ Optimal (0.10s, 7資產) 🔥
+[164/337] P163: 2012-01-06~2012-04-02 ✓ Optimal (0.09s, 13資產) 🔥
+[165/337] P164: 2012-02-06~2012-05-01 ✓ Optimal (0.09s, 11資產) 🔥
+[166/337] P165: 2012-03-06~2012-05-30 ✓ Optimal (0.09s, 15資產) 🔥
+[167/337] P166: 2012-04-03~2012-06-27 ✓ Optimal (0.10s, 10資產) 🔥
+[168/337] P167: 2012-05-02~2012-07-26 ✓ Optimal (0.12s, 13資產) 🔥
+[169/337] P168: 2012-05-31~2012-08-23 ✓ Optimal (0.10s, 19資產) 🔥
+[170/337] P169: 2012-06-28~2012-09-21 ✓ Optimal (0.10s, 17資產) 🔥
+[171/337] P170: 2012-07-27~2012-10-19 ✓ Optimal (0.09s, 14資產) 🔥
+[172/337] P171: 2012-08-24~2012-11-20 ✓ Optimal (0.09s, 54資產) 🔥
+[173/337] P172: 2012-09-24~2012-12-19 ✓ Optimal (0.10s, 21資產) 🔥
+[174/337] P173: 2012-10-22~2013-01-18 ✓ Optimal (0.11s, 9資產) 🔥
+[175/337] P174: 2012-11-21~2013-02-19 ✓ Optimal (0.11s, 20資產) 🔥
+[176/337] P175: 2012-12-20~2013-03-19 ✓ Optimal (0.12s, 10資產) 🔥
+[177/337] P176: 2013-01-22~2013-04-17 ✓ Optimal (0.10s, 16資產) 🔥
+[178/337] P177: 2013-02-20~2013-05-15 ✓ Optimal (0.09s, 24資產) 🔥
+[179/337] P178: 2013-03-20~2013-06-13 ✓ Optimal (0.10s, 13資產) 🔥
+[180/337] P179: 2013-04-18~2013-07-12 ✓ Optimal (0.08s, 13資產) 🔥
+[181/337] P180: 2013-05-16~2013-08-09 ✓ Optimal (0.09s, 17資產) 🔥
+[182/337] P181: 2013-06-14~2013-09-09 ✓ Optimal (0.08s, 10資產) 🔥
+[183/337] P182: 2013-07-15~2013-10-07 ✓ Optimal (0.10s, 19資產) 🔥
+[184/337] P183: 2013-08-12~2013-11-04 ✓ Optimal (0.11s, 14資產) 🔥
+[185/337] P184: 2013-09-10~2013-12-03 ✓ Optimal (0.09s, 18資產) 🔥
+[186/337] P185: 2013-10-08~2014-01-02 ✓ Optimal (0.09s, 18資產) 🔥
+[187/337] P186: 2013-11-05~2014-01-31 ✓ Optimal (0.08s, 13資產) 🔥
+[188/337] P187: 2013-12-04~2014-03-03 ✓ Optimal (0.10s, 12資產) 🔥
+[189/337] P188: 2014-01-03~2014-03-31 ✓ Optimal (0.10s, 13資產) 🔥
+[190/337] P189: 2014-02-03~2014-04-29 ✓ Optimal (0.09s, 16資產) 🔥
+[191/337] P190: 2014-03-04~2014-05-28 ✓ Optimal (0.11s, 20資產) 🔥
+[192/337] P191: 2014-04-01~2014-06-25 ✓ Optimal (0.10s, 20資產) 🔥
+[193/337] P192: 2014-04-30~2014-07-24 ✓ Optimal (0.10s, 16資產) 🔥
+[194/337] P193: 2014-05-29~2014-08-21 ✓ Optimal (0.11s, 27資產) 🔥
+[195/337] P194: 2014-06-26~2014-09-19 ✓ Optimal (0.10s, 22資產) 🔥
+[196/337] P195: 2014-07-25~2014-10-17 ✓ Optimal (0.12s, 106資產) 🔥
+[197/337] P196: 2014-08-22~2014-11-14 ✓ Optimal (0.10s, 9資產) 🔥
+[198/337] P197: 2014-09-22~2014-12-15 ✓ Optimal (0.10s, 50資產) 🔥
+[199/337] P198: 2014-10-20~2015-01-14 ✓ Optimal (0.10s, 12資產) 🔥
+[200/337] P199: 2014-11-17~2015-02-12 ✓ Optimal (0.09s, 18資產) 🔥
+[201/337] P200: 2014-12-16~2015-03-13 ✓ Optimal (0.13s, 16資產) 🔥
+[202/337] P201: 2015-01-15~2015-04-13 ✓ Optimal (0.09s, 20資產) 🔥
+[203/337] P202: 2015-02-13~2015-05-11 ✓ Optimal (0.12s, 20資產) 🔥
+[204/337] P203: 2015-03-16~2015-06-09 ✓ Optimal (0.09s, 28資產) 🔥
+[205/337] P204: 2015-04-14~2015-07-08 ✓ Optimal (0.10s, 10資產) 🔥
+[206/337] P205: 2015-05-12~2015-08-05 ✓ Optimal (0.09s, 11資產) 🔥
+[207/337] P206: 2015-06-10~2015-09-02 ✓ Optimal (0.08s, 5資產) 🔥
+[208/337] P207: 2015-07-09~2015-10-01 ✓ Optimal (0.08s, 7資產) 🔥
+[209/337] P208: 2015-08-06~2015-10-29 ✓ Optimal (0.12s, 4資產) 🔥
+[210/337] P209: 2015-09-03~2015-11-27 ✓ Optimal (0.08s, 12資產) 🔥
+[211/337] P210: 2015-10-02~2015-12-28 ✓ Optimal (0.12s, 15資產) 🔥
+[212/337] P211: 2015-10-30~2016-01-27 ✓ Optimal (0.11s, 25資產) 🔥
+[213/337] P212: 2015-11-30~2016-02-25 ✓ Optimal (0.10s, 132資產) 🔥
+[214/337] P213: 2015-12-29~2016-03-24 ✓ Optimal (0.10s, 23資產) 🔥
+[215/337] P214: 2016-01-28~2016-04-22 ✓ Optimal (0.10s, 19資產) 🔥
+[216/337] P215: 2016-02-26~2016-05-20 ✓ Optimal (0.08s, 22資產) 🔥
+[217/337] P216: 2016-03-28~2016-06-20 ✓ Optimal (0.08s, 17資產) 🔥
+[218/337] P217: 2016-04-25~2016-07-19 ✓ Optimal (0.08s, 10資產) 🔥
+[219/337] P218: 2016-05-23~2016-08-16 ✓ Optimal (0.10s, 13資產) 🔥
+[220/337] P219: 2016-06-21~2016-09-14 ✓ Optimal (0.09s, 9資產) 🔥
+[221/337] P220: 2016-07-20~2016-10-12 ✓ Optimal (0.09s, 11資產) 🔥
+[222/337] P221: 2016-08-17~2016-11-09 ✓ Optimal (0.09s, 23資產) 🔥
+[223/337] P222: 2016-09-15~2016-12-08 ✓ Optimal (0.09s, 15資產) 🔥
+[224/337] P223: 2016-10-13~2017-01-09 ✓ Optimal (0.12s, 24資產) 🔥
+[225/337] P224: 2016-11-10~2017-02-07 ✓ Optimal (0.10s, 16資產) 🔥
+[226/337] P225: 2016-12-09~2017-03-08 ✓ Optimal (0.11s, 20資產) 🔥
+[227/337] P226: 2017-01-10~2017-04-05 ✓ Optimal (0.11s, 20資產) 🔥
+[228/337] P227: 2017-02-08~2017-05-04 ✓ Optimal (0.10s, 27資產) 🔥
+[229/337] P228: 2017-03-09~2017-06-02 ✓ Optimal (0.11s, 28資產) 🔥
+[230/337] P229: 2017-04-06~2017-06-30 ✓ Optimal (0.12s, 21資產) 🔥
+[231/337] P230: 2017-05-05~2017-07-31 ✓ Optimal (0.13s, 13資產) 🔥
+[232/337] P231: 2017-06-05~2017-08-28 ✓ Optimal (0.10s, 23資產) 🔥
+[233/337] P232: 2017-07-03~2017-09-26 ✓ Optimal (0.11s, 20資產) 🔥
+[234/337] P233: 2017-08-01~2017-10-24 ✓ Optimal (0.10s, 20資產) 🔥
+[235/337] P234: 2017-08-29~2017-11-21 ✓ Optimal (0.09s, 24資產) 🔥
+[236/337] P235: 2017-09-27~2017-12-20 ✓ Optimal (0.12s, 30資產) 🔥
+[237/337] P236: 2017-10-25~2018-01-22 ✓ Optimal (0.09s, 22資產) 🔥
+[238/337] P237: 2017-11-22~2018-02-20 ✓ Optimal (0.08s, 9資產) 🔥
+[239/337] P238: 2017-12-21~2018-03-20 ✓ Optimal (0.10s, 8資產) 🔥
+[240/337] P239: 2018-01-23~2018-04-18 ✓ Optimal (0.10s, 21資產) 🔥
+[241/337] P240: 2018-02-21~2018-05-16 ✓ Optimal (0.11s, 21資產) 🔥
+[242/337] P241: 2018-03-21~2018-06-14 ✓ Optimal (0.11s, 25資產) 🔥
+[243/337] P242: 2018-04-19~2018-07-13 ✓ Optimal (0.11s, 31資產) 🔥
+[244/337] P243: 2018-05-17~2018-08-10 ✓ Optimal (0.12s, 35資產) 🔥
+[245/337] P244: 2018-06-15~2018-09-10 ✓ Optimal (0.11s, 26資產) 🔥
+[246/337] P245: 2018-07-16~2018-10-08 ✓ Optimal (0.12s, 21資產) 🔥
+[247/337] P246: 2018-08-13~2018-11-05 ✓ Optimal (0.10s, 14資產) 🔥
+[248/337] P247: 2018-09-11~2018-12-04 ✓ Optimal (0.12s, 12資產) 🔥
+[249/337] P248: 2018-10-09~2019-01-04 ✓ Optimal (0.11s, 69資產) 🔥
+[250/337] P249: 2018-11-06~2019-02-04 ✓ Optimal (0.13s, 14資產) 🔥
+[251/337] P250: 2018-12-06~2019-03-05 ✓ Optimal (0.11s, 20資產) 🔥
+[252/337] P251: 2019-01-07~2019-04-02 ✓ Optimal (0.11s, 20資產) 🔥
+[253/337] P252: 2019-02-05~2019-05-01 ✓ Optimal (0.11s, 13資產) 🔥
+[254/337] P253: 2019-03-06~2019-05-30 ✓ Optimal (0.11s, 28資產) 🔥
+[255/337] P254: 2019-04-03~2019-06-27 ✓ Optimal (0.10s, 22資產) 🔥
+[256/337] P255: 2019-05-02~2019-07-26 ✓ Optimal (0.13s, 17資產) 🔥
+[257/337] P256: 2019-05-31~2019-08-23 ✓ Optimal (0.12s, 14資產) 🔥
+[258/337] P257: 2019-06-28~2019-09-23 ✓ Optimal (0.11s, 12資產) 🔥
+[259/337] P258: 2019-07-29~2019-10-21 ✓ Optimal (0.10s, 18資產) 🔥
+[260/337] P259: 2019-08-26~2019-11-18 ✓ Optimal (0.11s, 22資產) 🔥
+[261/337] P260: 2019-09-24~2019-12-17 ✓ Optimal (0.12s, 10資產) 🔥
+[262/337] P261: 2019-10-22~2020-01-16 ✓ Optimal (0.13s, 21資產) 🔥
+[263/337] P262: 2019-11-19~2020-02-14 ✓ Optimal (0.12s, 12資產) 🔥
+[264/337] P263: 2019-12-18~2020-03-16 ✓ Optimal (0.10s, 10資產) 🔥
+[265/337] P264: 2020-01-17~2020-04-14 ✓ Optimal (0.10s, 6資產) 🔥
+[266/337] P265: 2020-02-18~2020-05-12 ✓ Optimal (0.08s, 12資產) 🔥
+[267/337] P266: 2020-03-17~2020-06-10 ✓ Optimal (0.09s, 30資產) 🔥
+[268/337] P267: 2020-04-15~2020-07-09 ✓ Optimal (0.12s, 10資產) 🔥
+[269/337] P268: 2020-05-13~2020-08-06 ✓ Optimal (0.10s, 10資產) 🔥
+[270/337] P269: 2020-06-11~2020-09-03 ✓ Optimal (0.09s, 13資產) 🔥
+[271/337] P270: 2020-07-10~2020-10-02 ✓ Optimal (0.10s, 19資產) 🔥
+[272/337] P271: 2020-08-07~2020-10-30 ✓ Optimal (0.09s, 13資產) 🔥
+[273/337] P272: 2020-09-04~2020-11-30 ✓ Optimal (0.10s, 110資產) 🔥
+[274/337] P273: 2020-10-05~2020-12-29 ✓ Optimal (0.10s, 18資產) 🔥
+[275/337] P274: 2020-11-02~2021-01-28 ✓ Optimal (0.10s, 21資產) 🔥
+[276/337] P275: 2020-12-01~2021-02-26 ✓ Optimal (0.09s, 17資產) 🔥
+[277/337] P276: 2020-12-30~2021-03-26 ✓ Optimal (0.10s, 27資產) 🔥
+[278/337] P277: 2021-01-29~2021-04-26 ✓ Optimal (0.09s, 19資產) 🔥
+[279/337] P278: 2021-03-01~2021-05-24 ✓ Optimal (0.10s, 20資產) 🔥
+[280/337] P279: 2021-03-29~2021-06-22 ✓ Optimal (0.09s, 20資產) 🔥
+[281/337] P280: 2021-04-27~2021-07-21 ✓ Optimal (0.09s, 16資產) 🔥
+[282/337] P281: 2021-05-25~2021-08-18 ✓ Optimal (0.11s, 19資產) 🔥
+[283/337] P282: 2021-06-23~2021-09-16 ✓ Optimal (0.10s, 19資產) 🔥
+[284/337] P283: 2021-07-22~2021-10-14 ✓ Optimal (0.10s, 18資產) 🔥
+[285/337] P284: 2021-08-19~2021-11-11 ✓ Optimal (0.08s, 15資產) 🔥
+[286/337] P285: 2021-09-17~2021-12-10 ✓ Optimal (0.09s, 13資產) 🔥
+[287/337] P286: 2021-10-15~2022-01-10 ✓ Optimal (0.10s, 19資產) 🔥
+[288/337] P287: 2021-11-12~2022-02-08 ✓ Optimal (0.08s, 13資產) 🔥
+[289/337] P288: 2021-12-13~2022-03-09 ✓ Optimal (0.09s, 23資產) 🔥
+[290/337] P289: 2022-01-11~2022-04-06 ✓ Optimal (0.09s, 16資產) 🔥
+[291/337] P290: 2022-02-09~2022-05-05 ✓ Optimal (0.09s, 11資產) 🔥
+[292/337] P291: 2022-03-10~2022-06-03 ✓ Optimal (0.08s, 14資產) 🔥
+[293/337] P292: 2022-04-07~2022-07-05 ✓ Optimal (0.11s, 18資產) 🔥
+[294/337] P293: 2022-05-06~2022-08-02 ✓ Optimal (0.12s, 16資產) 🔥
+[295/337] P294: 2022-06-06~2022-08-30 ✓ Optimal (0.11s, 5資產) 🔥
+[296/337] P295: 2022-07-06~2022-09-28 ✓ Optimal (0.10s, 8資產) 🔥
+[297/337] P296: 2022-08-03~2022-10-26 ✓ Optimal (0.10s, 13資產) 🔥
+[298/337] P297: 2022-08-31~2022-11-23 ✓ Optimal (0.10s, 29資產) 🔥
+[299/337] P298: 2022-09-29~2022-12-22 ✓ Optimal (0.13s, 8資產) 🔥
+[300/337] P299: 2022-10-27~2023-01-24 ✓ Optimal (0.10s, 20資產) 🔥
+[301/337] P300: 2022-11-25~2023-02-22 ✓ Optimal (0.11s, 20資產) 🔥
+[302/337] P301: 2022-12-23~2023-03-22 ✓ Optimal (0.10s, 24資產) 🔥
+[303/337] P302: 2023-01-25~2023-04-20 ✓ Optimal (0.11s, 15資產) 🔥
+[304/337] P303: 2023-02-23~2023-05-18 ✓ Optimal (0.09s, 10資產) 🔥
+[305/337] P304: 2023-03-23~2023-06-16 ✓ Optimal (0.09s, 21資產) 🔥
+[306/337] P305: 2023-04-21~2023-07-18 ✓ Optimal (0.08s, 13資產) 🔥
+[307/337] P306: 2023-05-19~2023-08-15 ✓ Optimal (0.09s, 22資產) 🔥
+[308/337] P307: 2023-06-20~2023-09-13 ✓ Optimal (0.09s, 11資產) 🔥
+[309/337] P308: 2023-07-19~2023-10-11 ✓ Optimal (0.09s, 19資產) 🔥
+[310/337] P309: 2023-08-16~2023-11-08 ✓ Optimal (0.11s, 18資產) 🔥
+[311/337] P310: 2023-09-14~2023-12-07 ✓ Optimal (0.09s, 18資產) 🔥
+[312/337] P311: 2023-10-12~2024-01-08 ✓ Optimal (0.10s, 18資產) 🔥
+[313/337] P312: 2023-11-09~2024-02-06 ✓ Optimal (0.10s, 19資產) 🔥
+[314/337] P313: 2023-12-08~2024-03-06 ✓ Optimal (0.14s, 9資產) 🔥
+[315/337] P314: 2024-01-09~2024-04-04 ✓ Optimal (0.10s, 22資產) 🔥
+[316/337] P315: 2024-02-07~2024-05-02 ✓ Optimal (0.09s, 19資產) 🔥
+[317/337] P316: 2024-03-07~2024-05-31 ✓ Optimal (0.09s, 22資產) 🔥
+[318/337] P317: 2024-04-05~2024-07-01 ✓ Optimal (0.10s, 15資產) 🔥
+[319/337] P318: 2024-05-03~2024-07-30 ✓ Optimal (0.10s, 28資產) 🔥
+[320/337] P319: 2024-06-03~2024-08-27 ✓ Optimal (0.09s, 18資產) 🔥
+[321/337] P320: 2024-07-02~2024-09-25 ✓ Optimal (0.11s, 17資產) 🔥
+[322/337] P321: 2024-07-31~2024-10-23 ✓ Optimal (0.09s, 15資產) 🔥
+[323/337] P322: 2024-08-28~2024-11-20 ✓ Optimal (0.10s, 14資產) 🔥
+[324/337] P323: 2024-09-26~2024-12-19 ✓ Optimal (0.09s, 24資產) 🔥
+[325/337] P324: 2024-10-24~2025-01-22 ✓ Optimal (0.11s, 12資產) 🔥
+[326/337] P325: 2024-11-21~2025-02-20 ✓ Optimal (0.11s, 20資產) 🔥
+[327/337] P326: 2024-12-20~2025-03-20 ✓ Optimal (0.10s, 34資產) 🔥
+[328/337] P327: 2025-01-23~2025-04-17 ✓ Optimal (0.09s, 11資產) 🔥
+[329/337] P328: 2025-02-21~2025-05-16 ✓ Optimal (0.09s, 20資產) 🔥
+[330/337] P329: 2025-03-21~2025-06-16 ✓ Optimal (0.11s, 10資產) 🔥
+[331/337] P330: 2025-04-21~2025-07-16 ✓ Optimal (0.10s, 9資產) 🔥
+[332/337] P331: 2025-05-19~2025-08-13 ✓ Optimal (0.10s, 14資產) 🔥
+[333/337] P332: 2025-06-17~2025-09-11 ✓ Optimal (0.08s, 18資產) 🔥
+[334/337] P333: 2025-07-17~2025-10-09 ✓ Optimal (0.09s, 16資產) 🔥
+[335/337] P334: 2025-08-14~2025-11-06 ✓ Optimal (0.09s, 20資產) 🔥
+[336/337] P335: 2025-09-12~2025-12-05 ✓ Optimal (0.10s, 16資產) 🔥
+[337/337] P336: 2025-10-10~2026-01-06 ✓ Optimal (0.14s, 15資產) 🔥
+
+================================================================================
+執行摘要
+================================================================================
+成功率: 337/337 (100.0%)
+Warm Start 使用率: 336/337 (99.7%)
+平均求解時間: 0.101s
+
+解的質量:
+  平均目標值: 0.000547
+  平均 CVaR: 0.006059
+  平均回報: 0.003576
+  平均資產數: 19.4
+
+結果: results/mean-cvar/sp500/cuopt_warmstart/mean_cvar_cuopt_warmstart_60d_20261212_151630.xlsx
+完成: 2026-12-12 15:16:32
+================================================================================
+[saved /mnt/c/NCNU/im/lab/test-cuopt-portfolio/results/mean-cvar/rerun_20261212_231300_zeta_free_warmstart/sp500/mean_cvar_cuopt_warmstart_60d_20261212_151630.xlsx]
+================================================================================
+Mean-CVaR Sliding Window - cuOpt (WARM START)
+================================================================================
+開始: 2026-12-12 15:16:36
+數據集: sp500
+窗口: 120d | Rebalance: 20d | 時限: 1800s
+🔥 Warm Start: 啟用
+
+數據: 6818天 × 338股
+期數: 334
+
+[1/334] P0: 1999-01-25~1999-07-15 ✓ Optimal (0.27s, 35資產) ❄️
+[2/334] P1: 1999-02-23~1999-08-12 ✓ Optimal (0.13s, 26資產) 🔥
+[3/334] P2: 1999-03-23~1999-09-10 ✓ Optimal (0.12s, 45資產) 🔥
+[4/334] P3: 1999-04-21~1999-10-08 ✓ Optimal (0.11s, 45資產) 🔥
+[5/334] P4: 1999-05-19~1999-11-05 ✓ Optimal (0.09s, 42資產) 🔥
+[6/334] P5: 1999-06-17~1999-12-06 ✓ Optimal (0.09s, 24資產) 🔥
+[7/334] P6: 1999-07-16~2000-01-04 ✓ Optimal (0.10s, 42資產) 🔥
+[8/334] P7: 1999-08-13~2000-02-02 ✓ Optimal (0.09s, 24資產) 🔥
+[9/334] P8: 1999-09-13~2000-03-02 ✓ Optimal (0.09s, 25資產) 🔥
+[10/334] P9: 1999-10-11~2000-03-30 ✓ Optimal (0.11s, 41資產) 🔥
+[11/334] P10: 1999-11-08~2000-04-28 ✓ Optimal (0.09s, 31資產) 🔥
+[12/334] P11: 1999-12-07~2000-05-26 ✓ Optimal (0.13s, 30資產) 🔥
+[13/334] P12: 2000-01-05~2000-06-26 ✓ Optimal (0.10s, 34資產) 🔥
+[14/334] P13: 2000-02-03~2000-07-25 ✓ Optimal (0.12s, 116資產) 🔥
+[15/334] P14: 2000-03-03~2000-08-22 ✓ Optimal (0.10s, 38資產) 🔥
+[16/334] P15: 2000-03-31~2000-09-20 ✓ Optimal (0.11s, 39資產) 🔥
+[17/334] P16: 2000-05-01~2000-10-18 ✓ Optimal (0.11s, 54資產) 🔥
+[18/334] P17: 2000-05-30~2000-11-15 ✓ Optimal (0.10s, 39資產) 🔥
+[19/334] P18: 2000-06-27~2000-12-14 ✓ Optimal (0.10s, 61資產) 🔥
+[20/334] P19: 2000-07-26~2001-01-16 ✓ Optimal (0.11s, 36資產) 🔥
+[21/334] P20: 2000-08-23~2001-02-13 ✓ Optimal (0.10s, 56資產) 🔥
+[22/334] P21: 2000-09-21~2001-03-14 ✓ Optimal (0.10s, 25資產) 🔥
+[23/334] P22: 2000-10-19~2001-04-11 ✓ Optimal (0.13s, 29資產) 🔥
+[24/334] P23: 2000-11-16~2001-05-10 ✓ Optimal (0.11s, 20資產) 🔥
+[25/334] P24: 2000-12-15~2001-06-08 ✓ Optimal (0.10s, 39資產) 🔥
+[26/334] P25: 2001-01-17~2001-07-09 ✓ Optimal (0.11s, 34資產) 🔥
+[27/334] P26: 2001-02-14~2001-08-06 ✓ Optimal (0.11s, 51資產) 🔥
+[28/334] P27: 2001-03-15~2001-09-04 ✓ Optimal (0.13s, 39資產) 🔥
+[29/334] P28: 2001-04-12~2001-10-08 ✓ Optimal (0.12s, 27資產) 🔥
+[30/334] P29: 2001-05-11~2001-11-05 ✓ Optimal (0.10s, 26資產) 🔥
+[31/334] P30: 2001-06-11~2001-12-04 ✓ Optimal (0.14s, 24資產) 🔥
+[32/334] P31: 2001-07-10~2002-01-03 ✓ Optimal (0.10s, 31資產) 🔥
+[33/334] P32: 2001-08-07~2002-02-01 ✓ Optimal (0.10s, 36資產) 🔥
+[34/334] P33: 2001-09-05~2002-03-04 ✓ Optimal (0.10s, 35資產) 🔥
+[35/334] P34: 2001-10-09~2002-04-02 ✓ Optimal (0.11s, 49資產) 🔥
+[36/334] P35: 2001-11-06~2002-04-30 ✓ Optimal (0.10s, 42資產) 🔥
+[37/334] P36: 2001-12-05~2002-05-29 ✓ Optimal (0.12s, 48資產) 🔥
+[38/334] P37: 2002-01-04~2002-06-26 ✓ Optimal (0.11s, 49資產) 🔥
+[39/334] P38: 2002-02-04~2002-07-25 ✓ Optimal (0.12s, 21資產) 🔥
+[40/334] P39: 2002-03-05~2002-08-22 ✓ Optimal (0.11s, 22資產) 🔥
+[41/334] P40: 2002-04-03~2002-09-20 ✓ Optimal (0.15s, 20資產) 🔥
+[42/334] P41: 2002-05-01~2002-10-18 ✓ Optimal (0.13s, 25資產) 🔥
+[43/334] P42: 2002-05-30~2002-11-15 ✓ Optimal (0.12s, 28資產) 🔥
+[44/334] P43: 2002-06-27~2002-12-16 ✓ Optimal (0.13s, 53資產) 🔥
+[45/334] P44: 2002-07-26~2003-01-15 ✓ Optimal (0.12s, 49資產) 🔥
+[46/334] P45: 2002-08-23~2003-02-13 ✓ Optimal (0.12s, 34資產) 🔥
+[47/334] P46: 2002-09-23~2003-03-14 ✓ Optimal (0.11s, 21資產) 🔥
+[48/334] P47: 2002-10-21~2003-04-11 ✓ Optimal (0.11s, 159資產) 🔥
+[49/334] P48: 2002-11-18~2003-05-12 ✓ Optimal (0.12s, 52資產) 🔥
+[50/334] P49: 2002-12-17~2003-06-10 ✓ Optimal (0.11s, 37資產) 🔥
+[51/334] P50: 2003-01-16~2003-07-09 ✓ Optimal (0.08s, 22資產) 🔥
+[52/334] P51: 2003-02-14~2003-08-06 ✓ Optimal (0.12s, 28資產) 🔥
+[53/334] P52: 2003-03-17~2003-09-04 ✓ Optimal (0.11s, 25資產) 🔥
+[54/334] P53: 2003-04-14~2003-10-02 ✓ Optimal (0.10s, 31資產) 🔥
+[55/334] P54: 2003-05-13~2003-10-30 ✓ Optimal (0.11s, 36資產) 🔥
+[56/334] P55: 2003-06-11~2003-11-28 ✓ Optimal (0.10s, 62資產) 🔥
+[57/334] P56: 2003-07-10~2003-12-29 ✓ Optimal (0.11s, 70資產) 🔥
+[58/334] P57: 2003-08-07~2004-01-28 ✓ Optimal (0.12s, 88資產) 🔥
+[59/334] P58: 2003-09-05~2004-02-26 ✓ Optimal (0.11s, 87資產) 🔥
+[60/334] P59: 2003-10-03~2004-03-25 ✓ Optimal (0.10s, 37資產) 🔥
+[61/334] P60: 2003-10-31~2004-04-23 ✓ Optimal (0.10s, 46資產) 🔥
+[62/334] P61: 2003-12-01~2004-05-21 ✓ Optimal (0.11s, 24資產) 🔥
+[63/334] P62: 2003-12-30~2004-06-22 ✓ Optimal (0.14s, 31資產) 🔥
+[64/334] P63: 2004-01-29~2004-07-21 ✓ Optimal (0.14s, 40資產) 🔥
+[65/334] P64: 2004-02-27~2004-08-18 ✓ Optimal (0.14s, 25資產) 🔥
+[66/334] P65: 2004-03-26~2004-09-16 ✓ Optimal (0.13s, 25資產) 🔥
+[67/334] P66: 2004-04-26~2004-10-14 ✓ Optimal (0.13s, 30資產) 🔥
+[68/334] P67: 2004-05-24~2004-11-11 ✓ Optimal (0.13s, 56資產) 🔥
+[69/334] P68: 2004-06-23~2004-12-10 ✓ Optimal (0.13s, 28資產) 🔥
+[70/334] P69: 2004-07-22~2005-01-10 ✓ Optimal (0.14s, 23資產) 🔥
+[71/334] P70: 2004-08-19~2005-02-08 ✓ Optimal (0.16s, 22資產) 🔥
+[72/334] P71: 2004-09-17~2005-03-09 ✓ Optimal (0.16s, 23資產) 🔥
+[73/334] P72: 2004-10-15~2005-04-07 ✓ Optimal (0.15s, 30資產) 🔥
+[74/334] P73: 2004-11-12~2005-05-05 ✓ Optimal (0.13s, 17資產) 🔥
+[75/334] P74: 2004-12-13~2005-06-03 ✓ Optimal (0.14s, 123資產) 🔥
+[76/334] P75: 2005-01-11~2005-07-01 ✓ Optimal (0.14s, 30資產) 🔥
+[77/334] P76: 2005-02-09~2005-08-01 ✓ Optimal (0.15s, 31資產) 🔥
+[78/334] P77: 2005-03-10~2005-08-29 ✓ Optimal (0.15s, 47資產) 🔥
+[79/334] P78: 2005-04-08~2005-09-27 ✓ Optimal (0.18s, 34資產) 🔥
+[80/334] P79: 2005-05-06~2005-10-25 ✓ Optimal (0.11s, 42資產) 🔥
+[81/334] P80: 2005-06-06~2005-11-22 ✓ Optimal (0.10s, 21資產) 🔥
+[82/334] P81: 2005-07-05~2005-12-21 ✓ Optimal (0.10s, 31資產) 🔥
+[83/334] P82: 2005-08-02~2006-01-23 ✓ Optimal (0.12s, 40資產) 🔥
+[84/334] P83: 2005-08-30~2006-02-21 ✓ Optimal (0.14s, 28資產) 🔥
+[85/334] P84: 2005-09-28~2006-03-21 ✓ Optimal (0.15s, 22資產) 🔥
+[86/334] P85: 2005-10-26~2006-04-19 ✓ Optimal (0.12s, 23資產) 🔥
+[87/334] P86: 2005-11-23~2006-05-17 ✓ Optimal (0.11s, 36資產) 🔥
+[88/334] P87: 2005-12-22~2006-06-15 ✓ Optimal (0.11s, 17資產) 🔥
+[89/334] P88: 2006-01-24~2006-07-14 ✓ Optimal (0.15s, 26資產) 🔥
+[90/334] P89: 2006-02-22~2006-08-11 ✓ Optimal (0.16s, 26資產) 🔥
+[91/334] P90: 2006-03-22~2006-09-11 ✓ Optimal (0.12s, 29資產) 🔥
+[92/334] P91: 2006-04-20~2006-10-09 ✓ Optimal (0.11s, 18資產) 🔥
+[93/334] P92: 2006-05-18~2006-11-06 ✓ Optimal (0.11s, 50資產) 🔥
+[94/334] P93: 2006-06-16~2006-12-05 ✓ Optimal (0.12s, 24資產) 🔥
+[95/334] P94: 2006-07-17~2007-01-05 ✓ Optimal (0.13s, 30資產) 🔥
+[96/334] P95: 2006-08-14~2007-02-05 ✓ Optimal (0.13s, 20資產) 🔥
+[97/334] P96: 2006-09-12~2007-03-06 ✓ Optimal (0.11s, 21資產) 🔥
+[98/334] P97: 2006-10-10~2007-04-03 ✓ Optimal (0.11s, 18資產) 🔥
+[99/334] P98: 2006-11-07~2007-05-02 ✓ Optimal (0.11s, 19資產) 🔥
+[100/334] P99: 2006-12-06~2007-05-31 ✓ Optimal (0.13s, 25資產) 🔥
+[101/334] P100: 2007-01-08~2007-06-28 ✓ Optimal (0.11s, 19資產) 🔥
+[102/334] P101: 2007-02-06~2007-07-27 ✓ Optimal (0.11s, 15資產) 🔥
+[103/334] P102: 2007-03-07~2007-08-24 ✓ Optimal (0.13s, 21資產) 🔥
+[104/334] P103: 2007-04-04~2007-09-24 ✓ Optimal (0.13s, 25資產) 🔥
+[105/334] P104: 2007-05-03~2007-10-22 ✓ Optimal (0.11s, 22資產) 🔥
+[106/334] P105: 2007-06-01~2007-11-19 ✓ Optimal (0.11s, 15資產) 🔥
+[107/334] P106: 2007-06-29~2007-12-18 ✓ Optimal (0.12s, 16資產) 🔥
+[108/334] P107: 2007-07-30~2008-01-17 ✓ Optimal (0.16s, 16資產) 🔥
+[109/334] P108: 2007-08-27~2008-02-15 ✓ Optimal (0.12s, 24資產) 🔥
+[110/334] P109: 2007-09-25~2008-03-17 ✓ Optimal (0.14s, 17資產) 🔥
+[111/334] P110: 2007-10-23~2008-04-15 ✓ Optimal (0.14s, 19資產) 🔥
+[112/334] P111: 2007-11-20~2008-05-13 ✓ Optimal (0.17s, 21資產) 🔥
+[113/334] P112: 2007-12-19~2008-06-11 ✓ Optimal (0.13s, 16資產) 🔥
+[114/334] P113: 2008-01-18~2008-07-10 ✓ Optimal (0.12s, 19資產) 🔥
+[115/334] P114: 2008-02-19~2008-08-07 ✓ Optimal (0.13s, 15資產) 🔥
+[116/334] P115: 2008-03-18~2008-09-05 ✓ Optimal (0.13s, 20資產) 🔥
+[117/334] P116: 2008-04-16~2008-10-03 ✓ Optimal (0.12s, 13資產) 🔥
+[118/334] P117: 2008-05-14~2008-10-31 ✓ Optimal (0.15s, 14資產) 🔥
+[119/334] P118: 2008-06-12~2008-12-01 ✓ Optimal (0.14s, 11資產) 🔥
+[120/334] P119: 2008-07-11~2008-12-30 ✓ Optimal (0.10s, 9資產) 🔥
+[121/334] P120: 2008-08-08~2009-01-29 ✓ Optimal (0.14s, 8資產) 🔥
+[122/334] P121: 2008-09-08~2009-02-27 ✓ Optimal (0.18s, 9資產) 🔥
+[123/334] P122: 2008-10-06~2009-03-27 ✓ Optimal (0.14s, 7資產) 🔥
+[124/334] P123: 2008-11-03~2009-04-27 ✓ Optimal (0.13s, 14資產) 🔥
+[125/334] P124: 2008-12-02~2009-05-26 ✓ Optimal (0.10s, 10資產) 🔥
+[126/334] P125: 2008-12-31~2009-06-23 ✓ Optimal (0.13s, 19資產) 🔥
+[127/334] P126: 2009-01-30~2009-07-22 ✓ Optimal (0.14s, 20資產) 🔥
+[128/334] P127: 2009-03-02~2009-08-19 ✓ Optimal (0.15s, 16資產) 🔥
+[129/334] P128: 2009-03-30~2009-09-17 ✓ Optimal (0.15s, 16資產) 🔥
+[130/334] P129: 2009-04-28~2009-10-15 ✓ Optimal (0.14s, 12資產) 🔥
+[131/334] P130: 2009-05-27~2009-11-12 ✓ Optimal (0.11s, 20資產) 🔥
+[132/334] P131: 2009-06-24~2009-12-11 ✓ Optimal (0.13s, 17資產) 🔥
+[133/334] P132: 2009-07-23~2010-01-12 ✓ Optimal (0.16s, 19資產) 🔥
+[134/334] P133: 2009-08-20~2010-02-10 ✓ Optimal (0.16s, 18資產) 🔥
+[135/334] P134: 2009-09-18~2010-03-11 ✓ Optimal (0.13s, 18資產) 🔥
+[136/334] P135: 2009-10-16~2010-04-09 ✓ Optimal (0.14s, 18資產) 🔥
+[137/334] P136: 2009-11-13~2010-05-07 ✓ Optimal (0.12s, 13資產) 🔥
+[138/334] P137: 2009-12-14~2010-06-07 ✓ Optimal (0.12s, 12資產) 🔥
+[139/334] P138: 2010-01-13~2010-07-06 ✓ Optimal (0.12s, 12資產) 🔥
+[140/334] P139: 2010-02-11~2010-08-03 ✓ Optimal (0.15s, 10資產) 🔥
+[141/334] P140: 2010-03-12~2010-08-31 ✓ Optimal (0.14s, 9資產) 🔥
+[142/334] P141: 2010-04-12~2010-09-29 ✓ Optimal (0.11s, 13資產) 🔥
+[143/334] P142: 2010-05-10~2010-10-27 ✓ Optimal (0.13s, 16資產) 🔥
+[144/334] P143: 2010-06-08~2010-11-24 ✓ Optimal (0.14s, 13資產) 🔥
+[145/334] P144: 2010-07-07~2010-12-23 ✓ Optimal (0.14s, 10資產) 🔥
+[146/334] P145: 2010-08-04~2011-01-24 ✓ Optimal (0.12s, 19資產) 🔥
+[147/334] P146: 2010-09-01~2011-02-22 ✓ Optimal (0.13s, 28資產) 🔥
+[148/334] P147: 2010-09-30~2011-03-22 ✓ Optimal (0.17s, 19資產) 🔥
+[149/334] P148: 2010-10-28~2011-04-19 ✓ Optimal (0.14s, 19資產) 🔥
+[150/334] P149: 2010-11-26~2011-05-18 ✓ Optimal (0.12s, 30資產) 🔥
+[151/334] P150: 2010-12-27~2011-06-16 ✓ Optimal (0.15s, 18資產) 🔥
+[152/334] P151: 2011-01-25~2011-07-15 ✓ Optimal (0.15s, 16資產) 🔥
+[153/334] P152: 2011-02-23~2011-08-12 ✓ Optimal (0.14s, 11資產) 🔥
+[154/334] P153: 2011-03-23~2011-09-12 ✓ Optimal (0.19s, 8資產) 🔥
+[155/334] P154: 2011-04-20~2011-10-10 ✓ Optimal (0.14s, 8資產) 🔥
+[156/334] P155: 2011-05-19~2011-11-07 ✓ Optimal (0.14s, 5資產) 🔥
+[157/334] P156: 2011-06-17~2011-12-06 ✓ Optimal (0.19s, 6資產) 🔥
+[158/334] P157: 2011-07-18~2012-01-05 ✓ Optimal (0.14s, 9資產) 🔥
+[159/334] P158: 2011-08-15~2012-02-03 ✓ Optimal (0.21s, 6資產) 🔥
+[160/334] P159: 2011-09-13~2012-03-05 ✓ Optimal (0.21s, 12資產) 🔥
+[161/334] P160: 2011-10-11~2012-04-02 ✓ Optimal (0.20s, 16資產) 🔥
+[162/334] P161: 2011-11-08~2012-05-01 ✓ Optimal (0.12s, 18資產) 🔥
+[163/334] P162: 2011-12-07~2012-05-30 ✓ Optimal (0.14s, 12資產) 🔥
+[164/334] P163: 2012-01-06~2012-06-27 ✓ Optimal (0.18s, 12資產) 🔥
+[165/334] P164: 2012-02-06~2012-07-26 ✓ Optimal (0.15s, 16資產) 🔥
+[166/334] P165: 2012-03-06~2012-08-23 ✓ Optimal (0.16s, 21資產) 🔥
+[167/334] P166: 2012-04-03~2012-09-21 ✓ Optimal (0.12s, 72資產) 🔥
+[168/334] P167: 2012-05-02~2012-10-19 ✓ Optimal (0.13s, 20資產) 🔥
+[169/334] P168: 2012-05-31~2012-11-20 ✓ Optimal (0.12s, 24資產) 🔥
+[170/334] P169: 2012-06-28~2012-12-19 ✓ Optimal (0.11s, 33資產) 🔥
+[171/334] P170: 2012-07-27~2013-01-18 ✓ Optimal (0.10s, 29資產) 🔥
+[172/334] P171: 2012-08-24~2013-02-19 ✓ Optimal (0.11s, 42資產) 🔥
+[173/334] P172: 2012-09-24~2013-03-19 ✓ Optimal (0.15s, 25資產) 🔥
+[174/334] P173: 2012-10-22~2013-04-17 ✓ Optimal (0.10s, 14資產) 🔥
+[175/334] P174: 2012-11-21~2013-05-15 ✓ Optimal (0.12s, 23資產) 🔥
+[176/334] P175: 2012-12-20~2013-06-13 ✓ Optimal (0.12s, 26資產) 🔥
+[177/334] P176: 2013-01-22~2013-07-12 ✓ Optimal (0.12s, 15資產) 🔥
+[178/334] P177: 2013-02-20~2013-08-09 ✓ Optimal (0.12s, 23資產) 🔥
+[179/334] P178: 2013-03-20~2013-09-09 ✓ Optimal (0.15s, 14資產) 🔥
+[180/334] P179: 2013-04-18~2013-10-07 ✓ Optimal (0.12s, 18資產) 🔥
+[181/334] P180: 2013-05-16~2013-11-04 ✓ Optimal (0.13s, 12資產) 🔥
+[182/334] P181: 2013-06-14~2013-12-03 ✓ Optimal (0.12s, 20資產) 🔥
+[183/334] P182: 2013-07-15~2014-01-02 ✓ Optimal (0.12s, 29資產) 🔥
+[184/334] P183: 2013-08-12~2014-01-31 ✓ Optimal (0.14s, 18資產) 🔥
+[185/334] P184: 2013-09-10~2014-03-03 ✓ Optimal (0.13s, 15資產) 🔥
+[186/334] P185: 2013-10-08~2014-03-31 ✓ Optimal (0.11s, 18資產) 🔥
+[187/334] P186: 2013-11-05~2014-04-29 ✓ Optimal (0.12s, 25資產) 🔥
+[188/334] P187: 2013-12-04~2014-05-28 ✓ Optimal (0.12s, 29資產) 🔥
+[189/334] P188: 2014-01-03~2014-06-25 ✓ Optimal (0.13s, 17資產) 🔥
+[190/334] P189: 2014-02-03~2014-07-24 ✓ Optimal (0.12s, 22資產) 🔥
+[191/334] P190: 2014-03-04~2014-08-21 ✓ Optimal (0.10s, 26資產) 🔥
+[192/334] P191: 2014-04-01~2014-09-19 ✓ Optimal (0.12s, 23資產) 🔥
+[193/334] P192: 2014-04-30~2014-10-17 ✓ Optimal (0.13s, 20資產) 🔥
+[194/334] P193: 2014-05-29~2014-11-14 ✓ Optimal (0.13s, 27資產) 🔥
+[195/334] P194: 2014-06-26~2014-12-15 ✓ Optimal (0.12s, 23資產) 🔥
+[196/334] P195: 2014-07-25~2015-01-14 ✓ Optimal (0.15s, 27資產) 🔥
+[197/334] P196: 2014-08-22~2015-02-12 ✓ Optimal (0.15s, 10資產) 🔥
+[198/334] P197: 2014-09-22~2015-03-13 ✓ Optimal (0.14s, 17資產) 🔥
+[199/334] P198: 2014-10-20~2015-04-13 ✓ Optimal (0.16s, 13資產) 🔥
+[200/334] P199: 2014-11-17~2015-05-11 ✓ Optimal (0.16s, 22資產) 🔥
+[201/334] P200: 2014-12-16~2015-06-09 ✓ Optimal (0.15s, 21資產) 🔥
+[202/334] P201: 2015-01-15~2015-07-08 ✓ Optimal (0.16s, 16資產) 🔥
+[203/334] P202: 2015-02-13~2015-08-05 ✓ Optimal (0.12s, 25資產) 🔥
+[204/334] P203: 2015-03-16~2015-09-02 ✓ Optimal (0.10s, 11資產) 🔥
+[205/334] P204: 2015-04-14~2015-10-01 ✓ Optimal (0.14s, 8資產) 🔥
+[206/334] P205: 2015-05-12~2015-10-29 ✓ Optimal (0.14s, 6資產) 🔥
+[207/334] P206: 2015-06-10~2015-11-27 ✓ Optimal (0.13s, 9資產) 🔥
+[208/334] P207: 2015-07-09~2015-12-28 ✓ Optimal (0.11s, 12資產) 🔥
+[209/334] P208: 2015-08-06~2016-01-27 ✓ Optimal (0.13s, 22資產) 🔥
+[210/334] P209: 2015-09-03~2016-02-25 ✓ Optimal (0.16s, 10資產) 🔥
+[211/334] P210: 2015-10-02~2016-03-24 ✓ Optimal (0.14s, 22資產) 🔥
+[212/334] P211: 2015-10-30~2016-04-22 ✓ Optimal (0.12s, 35資產) 🔥
+[213/334] P212: 2015-11-30~2016-05-20 ✓ Optimal (0.12s, 20資產) 🔥
+[214/334] P213: 2015-12-29~2016-06-20 ✓ Optimal (0.18s, 25資產) 🔥
+[215/334] P214: 2016-01-28~2016-07-19 ✓ Optimal (0.17s, 21資產) 🔥
+[216/334] P215: 2016-02-26~2016-08-16 ✓ Optimal (0.15s, 18資產) 🔥
+[217/334] P216: 2016-03-28~2016-09-14 ✓ Optimal (0.14s, 15資產) 🔥
+[218/334] P217: 2016-04-25~2016-10-12 ✓ Optimal (0.12s, 18資產) 🔥
+[219/334] P218: 2016-05-23~2016-11-09 ✓ Optimal (0.10s, 17資產) 🔥
+[220/334] P219: 2016-06-21~2016-12-08 ✓ Optimal (0.11s, 24資產) 🔥
+[221/334] P220: 2016-07-20~2017-01-09 ✓ Optimal (0.13s, 17資產) 🔥
+[222/334] P221: 2016-08-17~2017-02-07 ✓ Optimal (0.13s, 20資產) 🔥
+[223/334] P222: 2016-09-15~2017-03-08 ✓ Optimal (0.14s, 26資產) 🔥
+[224/334] P223: 2016-10-13~2017-04-05 ✓ Optimal (0.14s, 28資產) 🔥
+[225/334] P224: 2016-11-10~2017-05-04 ✓ Optimal (0.13s, 21資產) 🔥
+[226/334] P225: 2016-12-09~2017-06-02 ✓ Optimal (0.12s, 35資產) 🔥
+[227/334] P226: 2017-01-10~2017-06-30 ✓ Optimal (0.13s, 46資產) 🔥
+[228/334] P227: 2017-02-08~2017-07-31 ✓ Optimal (0.12s, 30資產) 🔥
+[229/334] P228: 2017-03-09~2017-08-28 ✓ Optimal (0.13s, 34資產) 🔥
+[230/334] P229: 2017-04-06~2017-09-26 ✓ Optimal (0.16s, 38資產) 🔥
+[231/334] P230: 2017-05-05~2017-10-24 ✓ Optimal (0.15s, 23資產) 🔥
+[232/334] P231: 2017-06-05~2017-11-21 ✓ Optimal (0.14s, 21資產) 🔥
+[233/334] P232: 2017-07-03~2017-12-20 ✓ Optimal (0.15s, 24資產) 🔥
+[234/334] P233: 2017-08-01~2018-01-22 ✓ Optimal (0.13s, 23資產) 🔥
+[235/334] P234: 2017-08-29~2018-02-20 ✓ Optimal (0.20s, 19資產) 🔥
+[236/334] P235: 2017-09-27~2018-03-20 ✓ Optimal (0.16s, 16資產) 🔥
+[237/334] P236: 2017-10-25~2018-04-18 ✓ Optimal (0.16s, 16資產) 🔥
+[238/334] P237: 2017-11-22~2018-05-16 ✓ Optimal (0.13s, 20資產) 🔥
+[239/334] P238: 2017-12-21~2018-06-14 ✓ Optimal (0.14s, 20資產) 🔥
+[240/334] P239: 2018-01-23~2018-07-13 ✓ Optimal (0.15s, 21資產) 🔥
+[241/334] P240: 2018-02-21~2018-08-10 ✓ Optimal (0.16s, 18資產) 🔥
+[242/334] P241: 2018-03-21~2018-09-10 ✓ Optimal (0.15s, 17資產) 🔥
+[243/334] P242: 2018-04-19~2018-10-08 ✓ Optimal (0.14s, 21資產) 🔥
+[244/334] P243: 2018-05-17~2018-11-05 ✓ Optimal (0.14s, 24資產) 🔥
+[245/334] P244: 2018-06-15~2018-12-04 ✓ Optimal (0.13s, 23資產) 🔥
+[246/334] P245: 2018-07-16~2019-01-04 ✓ Optimal (0.12s, 23資產) 🔥
+[247/334] P246: 2018-08-13~2019-02-04 ✓ Optimal (0.13s, 46資產) 🔥
+[248/334] P247: 2018-09-11~2019-03-05 ✓ Optimal (0.12s, 16資產) 🔥
+[249/334] P248: 2018-10-09~2019-04-02 ✓ Optimal (0.16s, 14資產) 🔥
+[250/334] P249: 2018-11-06~2019-05-01 ✓ Optimal (0.14s, 24資產) 🔥
+[251/334] P250: 2018-12-06~2019-05-30 ✓ Optimal (0.12s, 21資產) 🔥
+[252/334] P251: 2019-01-07~2019-06-27 ✓ Optimal (0.13s, 25資產) 🔥
+[253/334] P252: 2019-02-05~2019-07-26 ✓ Optimal (0.11s, 19資產) 🔥
+[254/334] P253: 2019-03-06~2019-08-23 ✓ Optimal (0.15s, 17資產) 🔥
+[255/334] P254: 2019-04-03~2019-09-23 ✓ Optimal (0.11s, 25資產) 🔥
+[256/334] P255: 2019-05-02~2019-10-21 ✓ Optimal (0.15s, 21資產) 🔥
+[257/334] P256: 2019-05-31~2019-11-18 ✓ Optimal (0.16s, 13資產) 🔥
+[258/334] P257: 2019-06-28~2019-12-17 ✓ Optimal (0.13s, 21資產) 🔥
+[259/334] P258: 2019-07-29~2020-01-16 ✓ Optimal (0.13s, 22資產) 🔥
+[260/334] P259: 2019-08-26~2020-02-14 ✓ Optimal (0.14s, 26資產) 🔥
+[261/334] P260: 2019-09-24~2020-03-16 ✓ Optimal (0.15s, 9資產) 🔥
+[262/334] P261: 2019-10-22~2020-04-14 ✓ Optimal (0.12s, 11資產) 🔥
+[263/334] P262: 2019-11-19~2020-05-12 ✓ Optimal (0.12s, 18資產) 🔥
+[264/334] P263: 2019-12-18~2020-06-10 ✓ Optimal (0.11s, 16資產) 🔥
+[265/334] P264: 2020-01-17~2020-07-09 ✓ Optimal (0.12s, 14資產) 🔥
+[266/334] P265: 2020-02-18~2020-08-06 ✓ Optimal (0.12s, 8資產) 🔥
+[267/334] P266: 2020-03-17~2020-09-03 ✓ Optimal (0.17s, 14資產) 🔥
+[268/334] P267: 2020-04-15~2020-10-02 ✓ Optimal (0.13s, 20資產) 🔥
+[269/334] P268: 2020-05-13~2020-10-30 ✓ Optimal (0.14s, 17資產) 🔥
+[270/334] P269: 2020-06-11~2020-11-30 ✓ Optimal (0.12s, 22資產) 🔥
+[271/334] P270: 2020-07-10~2020-12-29 ✓ Optimal (0.12s, 20資產) 🔥
+[272/334] P271: 2020-08-07~2021-01-28 ✓ Optimal (0.12s, 17資產) 🔥
+[273/334] P272: 2020-09-04~2021-02-26 ✓ Optimal (0.11s, 19資產) 🔥
+[274/334] P273: 2020-10-05~2021-03-26 ✓ Optimal (0.11s, 62資產) 🔥
+[275/334] P274: 2020-11-02~2021-04-26 ✓ Optimal (0.11s, 22資產) 🔥
+[276/334] P275: 2020-12-01~2021-05-24 ✓ Optimal (0.12s, 28資產) 🔥
+[277/334] P276: 2020-12-30~2021-06-22 ✓ Optimal (0.10s, 22資產) 🔥
+[278/334] P277: 2021-01-29~2021-07-21 ✓ Optimal (0.13s, 22資產) 🔥
+[279/334] P278: 2021-03-01~2021-08-18 ✓ Optimal (0.11s, 18資產) 🔥
+[280/334] P279: 2021-03-29~2021-09-16 ✓ Optimal (0.11s, 28資產) 🔥
+[281/334] P280: 2021-04-27~2021-10-14 ✓ Optimal (0.11s, 27資產) 🔥
+[282/334] P281: 2021-05-25~2021-11-11 ✓ Optimal (0.13s, 14資產) 🔥
+[283/334] P282: 2021-06-23~2021-12-10 ✓ Optimal (0.13s, 29資產) 🔥
+[284/334] P283: 2021-07-22~2022-01-10 ✓ Optimal (0.12s, 49資產) 🔥
+[285/334] P284: 2021-08-19~2022-02-08 ✓ Optimal (0.14s, 22資產) 🔥
+[286/334] P285: 2021-09-17~2022-03-09 ✓ Optimal (0.11s, 26資產) 🔥
+[287/334] P286: 2021-10-15~2022-04-06 ✓ Optimal (0.11s, 23資產) 🔥
+[288/334] P287: 2021-11-12~2022-05-05 ✓ Optimal (0.13s, 16資產) 🔥
+[289/334] P288: 2021-12-13~2022-06-03 ✓ Optimal (0.14s, 17資產) 🔥
+[290/334] P289: 2022-01-11~2022-07-05 ✓ Optimal (0.12s, 16資產) 🔥
+[291/334] P290: 2022-02-09~2022-08-02 ✓ Optimal (0.14s, 12資產) 🔥
+[292/334] P291: 2022-03-10~2022-08-30 ✓ Optimal (0.15s, 15資產) 🔥
+[293/334] P292: 2022-04-07~2022-09-28 ✓ Optimal (0.15s, 14資產) 🔥
+[294/334] P293: 2022-05-06~2022-10-26 ✓ Optimal (0.14s, 11資產) 🔥
+[295/334] P294: 2022-06-06~2022-11-23 ✓ Optimal (0.12s, 19資產) 🔥
+[296/334] P295: 2022-07-06~2022-12-22 ✓ Optimal (0.16s, 14資產) 🔥
+[297/334] P296: 2022-08-03~2023-01-24 ✓ Optimal (0.15s, 18資產) 🔥
+[298/334] P297: 2022-08-31~2023-02-22 ✓ Optimal (0.11s, 23資產) 🔥
+[299/334] P298: 2022-09-29~2023-03-22 ✓ Optimal (0.14s, 22資產) 🔥
+[300/334] P299: 2022-10-27~2023-04-20 ✓ Optimal (0.12s, 57資產) 🔥
+[301/334] P300: 2022-11-25~2023-05-18 ✓ Optimal (0.10s, 38資產) 🔥
+[302/334] P301: 2022-12-23~2023-06-16 ✓ Optimal (0.12s, 21資產) 🔥
+[303/334] P302: 2023-01-25~2023-07-18 ✓ Optimal (0.14s, 22資產) 🔥
+[304/334] P303: 2023-02-23~2023-08-15 ✓ Optimal (0.20s, 24資產) 🔥
+[305/334] P304: 2023-03-23~2023-09-13 ✓ Optimal (0.11s, 56資產) 🔥
+[306/334] P305: 2023-04-21~2023-10-11 ✓ Optimal (0.11s, 27資產) 🔥
+[307/334] P306: 2023-05-19~2023-11-08 ✓ Optimal (0.14s, 31資產) 🔥
+[308/334] P307: 2023-06-20~2023-12-07 ✓ Optimal (0.12s, 64資產) 🔥
+[309/334] P308: 2023-07-19~2024-01-08 ✓ Optimal (0.13s, 29資產) 🔥
+[310/334] P309: 2023-08-16~2024-02-06 ✓ Optimal (0.12s, 31資產) 🔥
+[311/334] P310: 2023-09-14~2024-03-06 ✓ Optimal (0.11s, 23資產) 🔥
+[312/334] P311: 2023-10-12~2024-04-04 ✓ Optimal (0.12s, 22資產) 🔥
+[313/334] P312: 2023-11-09~2024-05-02 ✓ Optimal (0.12s, 33資產) 🔥
+[314/334] P313: 2023-12-08~2024-05-31 ✓ Optimal (0.20s, 27資產) 🔥
+[315/334] P314: 2024-01-09~2024-07-01 ✓ Optimal (0.13s, 36資產) 🔥
+[316/334] P315: 2024-02-07~2024-07-30 ✓ Optimal (0.14s, 63資產) 🔥
+[317/334] P316: 2024-03-07~2024-08-27 ✓ Optimal (0.19s, 16資產) 🔥
+[318/334] P317: 2024-04-05~2024-09-25 ✓ Optimal (0.15s, 25資產) 🔥
+[319/334] P318: 2024-05-03~2024-10-23 ✓ Optimal (0.15s, 27資產) 🔥
+[320/334] P319: 2024-06-03~2024-11-20 ✓ Optimal (0.16s, 26資產) 🔥
+[321/334] P320: 2024-07-02~2024-12-19 ✓ Optimal (0.14s, 23資產) 🔥
+[322/334] P321: 2024-07-31~2025-01-22 ✓ Optimal (0.15s, 20資產) 🔥
+[323/334] P322: 2024-08-28~2025-02-20 ✓ Optimal (0.16s, 25資產) 🔥
+[324/334] P323: 2024-09-26~2025-03-20 ✓ Optimal (0.13s, 26資產) 🔥
+[325/334] P324: 2024-10-24~2025-04-17 ✓ Optimal (0.14s, 18資產) 🔥
+[326/334] P325: 2024-11-21~2025-05-16 ✓ Optimal (0.13s, 23資產) 🔥
+[327/334] P326: 2024-12-20~2025-06-16 ✓ Optimal (0.14s, 18資產) 🔥
+[328/334] P327: 2025-01-23~2025-07-16 ✓ Optimal (0.15s, 22資產) 🔥
+[329/334] P328: 2025-02-21~2025-08-13 ✓ Optimal (0.16s, 18資產) 🔥
+[330/334] P329: 2025-03-21~2025-09-11 ✓ Optimal (0.12s, 22資產) 🔥
+[331/334] P330: 2025-04-21~2025-10-09 ✓ Optimal (0.13s, 15資產) 🔥
+[332/334] P331: 2025-05-19~2025-11-06 ✓ Optimal (0.11s, 21資產) 🔥
+[333/334] P332: 2025-06-17~2025-12-05 ✓ Optimal (0.11s, 24資產) 🔥
+[334/334] P333: 2025-07-17~2026-01-06 ✓ Optimal (0.13s, 21資產) 🔥
+
+================================================================================
+執行摘要
+================================================================================
+成功率: 334/334 (100.0%)
+Warm Start 使用率: 333/334 (99.7%)
+平均求解時間: 0.130s
+
+解的質量:
+  平均目標值: -0.002276
+  平均 CVaR: 0.008388
+  平均回報: 0.001918
+  平均資產數: 25.8
+
+結果: results/mean-cvar/sp500/cuopt_warmstart/mean_cvar_cuopt_warmstart_120d_20261212_151727.xlsx
+完成: 2026-12-12 15:17:28
+================================================================================
+[saved /mnt/c/NCNU/im/lab/test-cuopt-portfolio/results/mean-cvar/rerun_20261212_231300_zeta_free_warmstart/sp500/mean_cvar_cuopt_warmstart_120d_20261212_151727.xlsx]
+================================================================================
+Mean-CVaR Sliding Window - cuOpt (WARM START)
+================================================================================
+開始: 2026-12-12 15:17:31
+數據集: sp500
+窗口: 240d | Rebalance: 20d | 時限: 1800s
+🔥 Warm Start: 啟用
+
+數據: 6818天 × 338股
+期數: 328
+
+[1/328] P0: 1999-01-25~2000-01-04 ✓ Optimal (0.35s, 44資產) ❄️
+[2/328] P1: 1999-02-23~2000-02-02 ✓ Optimal (0.14s, 40資產) 🔥
+[3/328] P2: 1999-03-23~2000-03-02 ✓ Optimal (0.16s, 38資產) 🔥
+[4/328] P3: 1999-04-21~2000-03-30 ✓ Optimal (0.13s, 33資產) 🔥
+[5/328] P4: 1999-05-19~2000-04-28 ✓ Optimal (0.11s, 61資產) 🔥
+[6/328] P5: 1999-06-17~2000-05-26 ✓ Optimal (0.12s, 48資產) 🔥
+[7/328] P6: 1999-07-16~2000-06-26 ✓ Optimal (0.15s, 45資產) 🔥
+[8/328] P7: 1999-08-13~2000-07-25 ✓ Optimal (0.12s, 37資產) 🔥
+[9/328] P8: 1999-09-13~2000-08-22 ✓ Optimal (0.14s, 42資產) 🔥
+[10/328] P9: 1999-10-11~2000-09-20 ✓ Optimal (0.17s, 34資產) 🔥
+[11/328] P10: 1999-11-08~2000-10-18 ✓ Optimal (0.14s, 35資產) 🔥
+[12/328] P11: 1999-12-07~2000-11-15 ✓ Optimal (0.13s, 29資產) 🔥
+[13/328] P12: 2000-01-05~2000-12-14 ✓ Optimal (0.16s, 30資產) 🔥
+[14/328] P13: 2000-02-03~2001-01-16 ✓ Optimal (0.18s, 45資產) 🔥
+[15/328] P14: 2000-03-03~2001-02-13 ✓ Optimal (0.15s, 49資產) 🔥
+[16/328] P15: 2000-03-31~2001-03-14 ✓ Optimal (0.16s, 34資產) 🔥
+[17/328] P16: 2000-05-01~2001-04-11 ✓ Optimal (0.16s, 37資產) 🔥
+[18/328] P17: 2000-05-30~2001-05-10 ✓ Optimal (0.16s, 37資產) 🔥
+[19/328] P18: 2000-06-27~2001-06-08 ✓ Optimal (0.15s, 40資產) 🔥
+[20/328] P19: 2000-07-26~2001-07-09 ✓ Optimal (0.13s, 44資產) 🔥
+[21/328] P20: 2000-08-23~2001-08-06 ✓ Optimal (0.13s, 33資產) 🔥
+[22/328] P21: 2000-09-21~2001-09-04 ✓ Optimal (0.14s, 38資產) 🔥
+[23/328] P22: 2000-10-19~2001-10-08 ✓ Optimal (0.15s, 35資產) 🔥
+[24/328] P23: 2000-11-16~2001-11-05 ✓ Optimal (0.18s, 33資產) 🔥
+[25/328] P24: 2000-12-15~2001-12-04 ✓ Optimal (0.19s, 33資產) 🔥
+[26/328] P25: 2001-01-17~2002-01-03 ✓ Optimal (0.18s, 32資產) 🔥
+[27/328] P26: 2001-02-14~2002-02-01 ✓ Optimal (0.20s, 28資產) 🔥
+[28/328] P27: 2001-03-15~2002-03-04 ✓ Optimal (0.17s, 35資產) 🔥
+[29/328] P28: 2001-04-12~2002-04-02 ✓ Optimal (0.17s, 39資產) 🔥
+[30/328] P29: 2001-05-11~2002-04-30 ✓ Optimal (0.24s, 38資產) 🔥
+[31/328] P30: 2001-06-11~2002-05-29 ✓ Optimal (0.19s, 37資產) 🔥
+[32/328] P31: 2001-07-10~2002-06-26 ✓ Optimal (0.17s, 32資產) 🔥
+[33/328] P32: 2001-08-07~2002-07-25 ✓ Optimal (0.20s, 24資產) 🔥
+[34/328] P33: 2001-09-05~2002-08-22 ✓ Optimal (0.20s, 25資產) 🔥
+[35/328] P34: 2001-10-09~2002-09-20 ✓ Optimal (0.14s, 28資產) 🔥
+[36/328] P35: 2001-11-06~2002-10-18 ✓ Optimal (0.14s, 29資產) 🔥
+[37/328] P36: 2001-12-05~2002-11-15 ✓ Optimal (0.16s, 24資產) 🔥
+[38/328] P37: 2002-01-04~2002-12-16 ✓ Optimal (0.15s, 26資產) 🔥
+[39/328] P38: 2002-02-04~2003-01-15 ✓ Optimal (0.16s, 29資產) 🔥
+[40/328] P39: 2002-03-05~2003-02-13 ✓ Optimal (0.17s, 27資產) 🔥
+[41/328] P40: 2002-04-03~2003-03-14 ✓ Optimal (0.17s, 24資產) 🔥
+[42/328] P41: 2002-05-01~2003-04-11 ✓ Optimal (0.17s, 27資產) 🔥
+[43/328] P42: 2002-05-30~2003-05-12 ✓ Optimal (0.17s, 23資產) 🔥
+[44/328] P43: 2002-06-27~2003-06-10 ✓ Optimal (0.15s, 28資產) 🔥
+[45/328] P44: 2002-07-26~2003-07-09 ✓ Optimal (0.16s, 23資產) 🔥
+[46/328] P45: 2002-08-23~2003-08-06 ✓ Optimal (0.14s, 31資產) 🔥
+[47/328] P46: 2002-09-23~2003-09-04 ✓ Optimal (0.17s, 25資產) 🔥
+[48/328] P47: 2002-10-21~2003-10-02 ✓ Optimal (0.15s, 32資產) 🔥
+[49/328] P48: 2002-11-18~2003-10-30 ✓ Optimal (0.17s, 25資產) 🔥
+[50/328] P49: 2002-12-17~2003-11-28 ✓ Optimal (0.14s, 32資產) 🔥
+[51/328] P50: 2003-01-16~2003-12-29 ✓ Optimal (0.19s, 21資產) 🔥
+[52/328] P51: 2003-02-14~2004-01-28 ✓ Optimal (0.14s, 36資產) 🔥
+[53/328] P52: 2003-03-17~2004-02-26 ✓ Optimal (0.16s, 27資產) 🔥
+[54/328] P53: 2003-04-14~2004-03-25 ✓ Optimal (0.14s, 38資產) 🔥
+[55/328] P54: 2003-05-13~2004-04-23 ✓ Optimal (0.15s, 31資產) 🔥
+[56/328] P55: 2003-06-11~2004-05-21 ✓ Optimal (0.15s, 32資產) 🔥
+[57/328] P56: 2003-07-10~2004-06-22 ✓ Optimal (0.14s, 38資產) 🔥
+[58/328] P57: 2003-08-07~2004-07-21 ✓ Optimal (0.15s, 35資產) 🔥
+[59/328] P58: 2003-09-05~2004-08-18 ✓ Optimal (0.17s, 23資產) 🔥
+[60/328] P59: 2003-10-03~2004-09-16 ✓ Optimal (0.14s, 28資產) 🔥
+[61/328] P60: 2003-10-31~2004-10-14 ✓ Optimal (0.14s, 28資產) 🔥
+[62/328] P61: 2003-12-01~2004-11-11 ✓ Optimal (0.13s, 29資產) 🔥
+[63/328] P62: 2003-12-30~2004-12-10 ✓ Optimal (0.15s, 28資產) 🔥
+[64/328] P63: 2004-01-29~2005-01-10 ✓ Optimal (0.13s, 23資產) 🔥
+[65/328] P64: 2004-02-27~2005-02-08 ✓ Optimal (0.19s, 24資產) 🔥
+[66/328] P65: 2004-03-26~2005-03-09 ✓ Optimal (0.15s, 32資產) 🔥
+[67/328] P66: 2004-04-26~2005-04-07 ✓ Optimal (0.13s, 30資產) 🔥
+[68/328] P67: 2004-05-24~2005-05-05 ✓ Optimal (0.14s, 23資產) 🔥
+[69/328] P68: 2004-06-23~2005-06-03 ✓ Optimal (0.14s, 26資產) 🔥
+[70/328] P69: 2004-07-22~2005-07-01 ✓ Optimal (0.14s, 25資產) 🔥
+[71/328] P70: 2004-08-19~2005-08-01 ✓ Optimal (0.15s, 43資產) 🔥
+[72/328] P71: 2004-09-17~2005-08-29 ✓ Optimal (0.13s, 29資產) 🔥
+[73/328] P72: 2004-10-15~2005-09-27 ✓ Optimal (0.15s, 38資產) 🔥
+[74/328] P73: 2004-11-12~2005-10-25 ✓ Optimal (0.12s, 39資產) 🔥
+[75/328] P74: 2004-12-13~2005-11-22 ✓ Optimal (0.13s, 34資產) 🔥
+[76/328] P75: 2005-01-11~2005-12-21 ✓ Optimal (0.13s, 38資產) 🔥
+[77/328] P76: 2005-02-09~2006-01-23 ✓ Optimal (0.16s, 31資產) 🔥
+[78/328] P77: 2005-03-10~2006-02-21 ✓ Optimal (0.15s, 36資產) 🔥
+[79/328] P78: 2005-04-08~2006-03-21 ✓ Optimal (0.16s, 28資產) 🔥
+[80/328] P79: 2005-05-06~2006-04-19 ✓ Optimal (0.15s, 35資產) 🔥
+[81/328] P80: 2005-06-06~2006-05-17 ✓ Optimal (0.14s, 46資產) 🔥
+[82/328] P81: 2005-07-05~2006-06-15 ✓ Optimal (0.14s, 31資產) 🔥
+[83/328] P82: 2005-08-02~2006-07-14 ✓ Optimal (0.14s, 28資產) 🔥
+[84/328] P83: 2005-08-30~2006-08-11 ✓ Optimal (0.14s, 28資產) 🔥
+[85/328] P84: 2005-09-28~2006-09-11 ✓ Optimal (0.15s, 25資產) 🔥
+[86/328] P85: 2005-10-26~2006-10-09 ✓ Optimal (0.15s, 33資產) 🔥
+[87/328] P86: 2005-11-23~2006-11-06 ✓ Optimal (0.14s, 32資產) 🔥
+[88/328] P87: 2005-12-22~2006-12-05 ✓ Optimal (0.15s, 31資產) 🔥
+[89/328] P88: 2006-01-24~2007-01-05 ✓ Optimal (0.17s, 25資產) 🔥
+[90/328] P89: 2006-02-22~2007-02-05 ✓ Optimal (0.16s, 28資產) 🔥
+[91/328] P90: 2006-03-22~2007-03-06 ✓ Optimal (0.19s, 18資產) 🔥
+[92/328] P91: 2006-04-20~2007-04-03 ✓ Optimal (0.21s, 23資產) 🔥
+[93/328] P92: 2006-05-18~2007-05-02 ✓ Optimal (0.19s, 19資產) 🔥
+[94/328] P93: 2006-06-16~2007-05-31 ✓ Optimal (0.20s, 22資產) 🔥
+[95/328] P94: 2006-07-17~2007-06-28 ✓ Optimal (0.17s, 27資產) 🔥
+[96/328] P95: 2006-08-14~2007-07-27 ✓ Optimal (0.22s, 14資產) 🔥
+[97/328] P96: 2006-09-12~2007-08-24 ✓ Optimal (0.21s, 18資產) 🔥
+[98/328] P97: 2006-10-10~2007-09-24 ✓ Optimal (0.19s, 23資產) 🔥
+[99/328] P98: 2006-11-07~2007-10-22 ✓ Optimal (0.17s, 21資產) 🔥
+[100/328] P99: 2006-12-06~2007-11-19 ✓ Optimal (0.21s, 16資產) 🔥
+[101/328] P100: 2007-01-08~2007-12-18 ✓ Optimal (0.20s, 17資產) 🔥
+[102/328] P101: 2007-02-06~2008-01-17 ✓ Optimal (0.18s, 20資產) 🔥
+[103/328] P102: 2007-03-07~2008-02-15 ✓ Optimal (0.18s, 19資產) 🔥
+[104/328] P103: 2007-04-04~2008-03-17 ✓ Optimal (0.19s, 21資產) 🔥
+[105/328] P104: 2007-05-03~2008-04-15 ✓ Optimal (0.22s, 20資產) 🔥
+[106/328] P105: 2007-06-01~2008-05-13 ✓ Optimal (0.14s, 25資產) 🔥
+[107/328] P106: 2007-06-29~2008-06-11 ✓ Optimal (0.16s, 24資產) 🔥
+[108/328] P107: 2007-07-30~2008-07-10 ✓ Optimal (0.20s, 24資產) 🔥
+[109/328] P108: 2007-08-27~2008-08-07 ✓ Optimal (0.17s, 22資產) 🔥
+[110/328] P109: 2007-09-25~2008-09-05 ✓ Optimal (0.18s, 22資產) 🔥
+[111/328] P110: 2007-10-23~2008-10-03 ✓ Optimal (0.14s, 15資產) 🔥
+[112/328] P111: 2007-11-20~2008-10-31 ✓ Optimal (0.18s, 12資產) 🔥
+[113/328] P112: 2007-12-19~2008-12-01 ✓ Optimal (0.17s, 12資產) 🔥
+[114/328] P113: 2008-01-18~2008-12-30 ✓ Optimal (0.21s, 9資產) 🔥
+[115/328] P114: 2008-02-19~2009-01-29 ✓ Optimal (0.19s, 13資產) 🔥
+[116/328] P115: 2008-03-18~2009-02-27 ✓ Optimal (0.15s, 12資產) 🔥
+[117/328] P116: 2008-04-16~2009-03-27 ✓ Optimal (0.18s, 14資產) 🔥
+[118/328] P117: 2008-05-14~2009-04-27 ✓ Optimal (0.20s, 8資產) 🔥
+[119/328] P118: 2008-06-12~2009-05-26 ✓ Optimal (0.15s, 9資產) 🔥
+[120/328] P119: 2008-07-11~2009-06-23 ✓ Optimal (0.15s, 12資產) 🔥
+[121/328] P120: 2008-08-08~2009-07-22 ✓ Optimal (0.15s, 14資產) 🔥
+[122/328] P121: 2008-09-08~2009-08-19 ✓ Optimal (0.13s, 11資產) 🔥
+[123/328] P122: 2008-10-06~2009-09-17 ✓ Optimal (0.14s, 12資產) 🔥
+[124/328] P123: 2008-11-03~2009-10-15 ✓ Optimal (0.21s, 17資產) 🔥
+[125/328] P124: 2008-12-02~2009-11-12 ✓ Optimal (0.18s, 18資產) 🔥
+[126/328] P125: 2008-12-31~2009-12-11 ✓ Optimal (0.14s, 23資產) 🔥
+[127/328] P126: 2009-01-30~2010-01-12 ✓ Optimal (0.19s, 19資產) 🔥
+[128/328] P127: 2009-03-02~2010-02-10 ✓ Optimal (0.15s, 22資產) 🔥
+[129/328] P128: 2009-03-30~2010-03-11 ✓ Optimal (0.19s, 30資產) 🔥
+[130/328] P129: 2009-04-28~2010-04-09 ✓ Optimal (0.20s, 23資產) 🔥
+[131/328] P130: 2009-05-27~2010-05-07 ✓ Optimal (0.20s, 13資產) 🔥
+[132/328] P131: 2009-06-24~2010-06-07 ✓ Optimal (0.15s, 10資產) 🔥
+[133/328] P132: 2009-07-23~2010-07-06 ✓ Optimal (0.14s, 22資產) 🔥
+[134/328] P133: 2009-08-20~2010-08-03 ✓ Optimal (0.14s, 16資產) 🔥
+[135/328] P134: 2009-09-18~2010-08-31 ✓ Optimal (0.17s, 15資產) 🔥
+[136/328] P135: 2009-10-16~2010-09-29 ✓ Optimal (0.15s, 15資產) 🔥
+[137/328] P136: 2009-11-13~2010-10-27 ✓ Optimal (0.16s, 10資產) 🔥
+[138/328] P137: 2009-12-14~2010-11-24 ✓ Optimal (0.17s, 11資產) 🔥
+[139/328] P138: 2010-01-13~2010-12-23 ✓ Optimal (0.16s, 14資產) 🔥
+[140/328] P139: 2010-02-11~2011-01-24 ✓ Optimal (0.18s, 14資產) 🔥
+[141/328] P140: 2010-03-12~2011-02-22 ✓ Optimal (0.15s, 16資產) 🔥
+[142/328] P141: 2010-04-12~2011-03-22 ✓ Optimal (0.16s, 18資產) 🔥
+[143/328] P142: 2010-05-10~2011-04-19 ✓ Optimal (0.16s, 17資產) 🔥
+[144/328] P143: 2010-06-08~2011-05-18 ✓ Optimal (0.18s, 17資產) 🔥
+[145/328] P144: 2010-07-07~2011-06-16 ✓ Optimal (0.17s, 20資產) 🔥
+[146/328] P145: 2010-08-04~2011-07-15 ✓ Optimal (0.19s, 18資產) 🔥
+[147/328] P146: 2010-09-01~2011-08-12 ✓ Optimal (0.15s, 15資產) 🔥
+[148/328] P147: 2010-09-30~2011-09-12 ✓ Optimal (0.22s, 11資產) 🔥
+[149/328] P148: 2010-10-28~2011-10-10 ✓ Optimal (0.15s, 11資產) 🔥
+[150/328] P149: 2010-11-26~2011-11-07 ✓ Optimal (0.15s, 12資產) 🔥
+[151/328] P150: 2010-12-27~2011-12-06 ✓ Optimal (0.16s, 7資產) 🔥
+[152/328] P151: 2011-01-25~2012-01-05 ✓ Optimal (0.23s, 10資產) 🔥
+[153/328] P152: 2011-02-23~2012-02-03 ✓ Optimal (0.18s, 14資產) 🔥
+[154/328] P153: 2011-03-23~2012-03-05 ✓ Optimal (0.18s, 11資產) 🔥
+[155/328] P154: 2011-04-20~2012-04-02 ✓ Optimal (0.20s, 7資產) 🔥
+[156/328] P155: 2011-05-19~2012-05-01 ✓ Optimal (0.20s, 5資產) 🔥
+[157/328] P156: 2011-06-17~2012-05-30 ✓ Optimal (0.20s, 16資產) 🔥
+[158/328] P157: 2011-07-18~2012-06-27 ✓ Optimal (0.23s, 15資產) 🔥
+[159/328] P158: 2011-08-15~2012-07-26 ✓ Optimal (0.23s, 16資產) 🔥
+[160/328] P159: 2011-09-13~2012-08-23 ✓ Optimal (0.23s, 21資產) 🔥
+[161/328] P160: 2011-10-11~2012-09-21 ✓ Optimal (0.21s, 19資產) 🔥
+[162/328] P161: 2011-11-08~2012-10-19 ✓ Optimal (0.17s, 24資產) 🔥
+[163/328] P162: 2011-12-07~2012-11-20 ✓ Optimal (0.13s, 15資產) 🔥
+[164/328] P163: 2012-01-06~2012-12-19 ✓ Optimal (0.15s, 22資產) 🔥
+[165/328] P164: 2012-02-06~2013-01-18 ✓ Optimal (0.17s, 25資產) 🔥
+[166/328] P165: 2012-03-06~2013-02-19 ✓ Optimal (0.16s, 25資產) 🔥
+[167/328] P166: 2012-04-03~2013-03-19 ✓ Optimal (0.18s, 25資產) 🔥
+[168/328] P167: 2012-05-02~2013-04-17 ✓ Optimal (0.17s, 19資產) 🔥
+[169/328] P168: 2012-05-31~2013-05-15 ✓ Optimal (0.23s, 15資產) 🔥
+[170/328] P169: 2012-06-28~2013-06-13 ✓ Optimal (0.18s, 30資產) 🔥
+[171/328] P170: 2012-07-27~2013-07-12 ✓ Optimal (0.16s, 22資產) 🔥
+[172/328] P171: 2012-08-24~2013-08-09 ✓ Optimal (0.18s, 21資產) 🔥
+[173/328] P172: 2012-09-24~2013-09-09 ✓ Optimal (0.15s, 33資產) 🔥
+[174/328] P173: 2012-10-22~2013-10-07 ✓ Optimal (0.15s, 30資產) 🔥
+[175/328] P174: 2012-11-21~2013-11-04 ✓ Optimal (0.17s, 18資產) 🔥
+[176/328] P175: 2012-12-20~2013-12-03 ✓ Optimal (0.16s, 21資產) 🔥
+[177/328] P176: 2013-01-22~2014-01-02 ✓ Optimal (0.14s, 26資產) 🔥
+[178/328] P177: 2013-02-20~2014-01-31 ✓ Optimal (0.13s, 22資產) 🔥
+[179/328] P178: 2013-03-20~2014-03-03 ✓ Optimal (0.15s, 21資產) 🔥
+[180/328] P179: 2013-04-18~2014-03-31 ✓ Optimal (0.15s, 21資產) 🔥
+[181/328] P180: 2013-05-16~2014-04-29 ✓ Optimal (0.17s, 15資產) 🔥
+[182/328] P181: 2013-06-14~2014-05-28 ✓ Optimal (0.16s, 16資產) 🔥
+[183/328] P182: 2013-07-15~2014-06-25 ✓ Optimal (0.16s, 18資產) 🔥
+[184/328] P183: 2013-08-12~2014-07-24 ✓ Optimal (0.15s, 30資產) 🔥
+[185/328] P184: 2013-09-10~2014-08-21 ✓ Optimal (0.16s, 33資產) 🔥
+[186/328] P185: 2013-10-08~2014-09-19 ✓ Optimal (0.18s, 27資產) 🔥
+[187/328] P186: 2013-11-05~2014-10-17 ✓ Optimal (0.17s, 18資產) 🔥
+[188/328] P187: 2013-12-04~2014-11-14 ✓ Optimal (0.17s, 17資產) 🔥
+[189/328] P188: 2014-01-03~2014-12-15 ✓ Optimal (0.20s, 17資產) 🔥
+[190/328] P189: 2014-02-03~2015-01-14 ✓ Optimal (0.15s, 27資產) 🔥
+[191/328] P190: 2014-03-04~2015-02-12 ✓ Optimal (0.14s, 22資產) 🔥
+[192/328] P191: 2014-04-01~2015-03-13 ✓ Optimal (0.15s, 23資產) 🔥
+[193/328] P192: 2014-04-30~2015-04-13 ✓ Optimal (0.17s, 17資產) 🔥
+[194/328] P193: 2014-05-29~2015-05-11 ✓ Optimal (0.18s, 24資產) 🔥
+[195/328] P194: 2014-06-26~2015-06-09 ✓ Optimal (0.15s, 31資產) 🔥
+[196/328] P195: 2014-07-25~2015-07-08 ✓ Optimal (0.16s, 31資產) 🔥
+[197/328] P196: 2014-08-22~2015-08-05 ✓ Optimal (0.17s, 22資產) 🔥
+[198/328] P197: 2014-09-22~2015-09-02 ✓ Optimal (0.16s, 18資產) 🔥
+[199/328] P198: 2014-10-20~2015-10-01 ✓ Optimal (0.17s, 15資產) 🔥
+[200/328] P199: 2014-11-17~2015-10-29 ✓ Optimal (0.17s, 18資產) 🔥
+[201/328] P200: 2014-12-16~2015-11-27 ✓ Optimal (0.16s, 19資產) 🔥
+[202/328] P201: 2015-01-15~2015-12-28 ✓ Optimal (0.15s, 22資產) 🔥
+[203/328] P202: 2015-02-13~2016-01-27 ✓ Optimal (0.21s, 9資產) 🔥
+[204/328] P203: 2015-03-16~2016-02-25 ✓ Optimal (0.18s, 11資產) 🔥
+[205/328] P204: 2015-04-14~2016-03-24 ✓ Optimal (0.15s, 17資產) 🔥
+[206/328] P205: 2015-05-12~2016-04-22 ✓ Optimal (0.19s, 16資產) 🔥
+[207/328] P206: 2015-06-10~2016-05-20 ✓ Optimal (0.20s, 11資產) 🔥
+[208/328] P207: 2015-07-09~2016-06-20 ✓ Optimal (0.23s, 14資產) 🔥
+[209/328] P208: 2015-08-06~2016-07-19 ✓ Optimal (0.21s, 14資產) 🔥
+[210/328] P209: 2015-09-03~2016-08-16 ✓ Optimal (0.15s, 27資產) 🔥
+[211/328] P210: 2015-10-02~2016-09-14 ✓ Optimal (0.16s, 22資產) 🔥
+[212/328] P211: 2015-10-30~2016-10-12 ✓ Optimal (0.16s, 28資產) 🔥
+[213/328] P212: 2015-11-30~2016-11-09 ✓ Optimal (0.18s, 28資產) 🔥
+[214/328] P213: 2015-12-29~2016-12-08 ✓ Optimal (0.20s, 24資產) 🔥
+[215/328] P214: 2016-01-28~2017-01-09 ✓ Optimal (0.18s, 28資產) 🔥
+[216/328] P215: 2016-02-26~2017-02-07 ✓ Optimal (0.18s, 17資產) 🔥
+[217/328] P216: 2016-03-28~2017-03-08 ✓ Optimal (0.19s, 30資產) 🔥
+[218/328] P217: 2016-04-25~2017-04-05 ✓ Optimal (0.18s, 23資產) 🔥
+[219/328] P218: 2016-05-23~2017-05-04 ✓ Optimal (0.18s, 30資產) 🔥
+[220/328] P219: 2016-06-21~2017-06-02 ✓ Optimal (0.17s, 26資產) 🔥
+[221/328] P220: 2016-07-20~2017-06-30 ✓ Optimal (0.18s, 31資產) 🔥
+[222/328] P221: 2016-08-17~2017-07-31 ✓ Optimal (0.18s, 20資產) 🔥
+[223/328] P222: 2016-09-15~2017-08-28 ✓ Optimal (0.18s, 28資產) 🔥
+[224/328] P223: 2016-10-13~2017-09-26 ✓ Optimal (0.18s, 35資產) 🔥
+[225/328] P224: 2016-11-10~2017-10-24 ✓ Optimal (0.16s, 40資產) 🔥
+[226/328] P225: 2016-12-09~2017-11-21 ✓ Optimal (0.14s, 28資產) 🔥
+[227/328] P226: 2017-01-10~2017-12-20 ✓ Optimal (0.16s, 29資產) 🔥
+[228/328] P227: 2017-02-08~2018-01-22 ✓ Optimal (0.16s, 29資產) 🔥
+[229/328] P228: 2017-03-09~2018-02-20 ✓ Optimal (0.17s, 31資產) 🔥
+[230/328] P229: 2017-04-06~2018-03-20 ✓ Optimal (0.17s, 25資產) 🔥
+[231/328] P230: 2017-05-05~2018-04-18 ✓ Optimal (0.17s, 20資產) 🔥
+[232/328] P231: 2017-06-05~2018-05-16 ✓ Optimal (0.15s, 26資產) 🔥
+[233/328] P232: 2017-07-03~2018-06-14 ✓ Optimal (0.19s, 21資產) 🔥
+[234/328] P233: 2017-08-01~2018-07-13 ✓ Optimal (0.16s, 18資產) 🔥
+[235/328] P234: 2017-08-29~2018-08-10 ✓ Optimal (0.14s, 27資產) 🔥
+[236/328] P235: 2017-09-27~2018-09-10 ✓ Optimal (0.17s, 29資產) 🔥
+[237/328] P236: 2017-10-25~2018-10-08 ✓ Optimal (0.16s, 24資產) 🔥
+[238/328] P237: 2017-11-22~2018-11-05 ✓ Optimal (0.18s, 27資產) 🔥
+[239/328] P238: 2017-12-21~2018-12-04 ✓ Optimal (0.16s, 25資產) 🔥
+[240/328] P239: 2018-01-23~2019-01-04 ✓ Optimal (0.16s, 26資產) 🔥
+[241/328] P240: 2018-02-21~2019-02-04 ✓ Optimal (0.17s, 33資產) 🔥
+[242/328] P241: 2018-03-21~2019-03-05 ✓ Optimal (0.17s, 28資產) 🔥
+[243/328] P242: 2018-04-19~2019-04-02 ✓ Optimal (0.15s, 36資產) 🔥
+[244/328] P243: 2018-05-17~2019-05-01 ✓ Optimal (0.14s, 23資產) 🔥
+[245/328] P244: 2018-06-15~2019-05-30 ✓ Optimal (0.20s, 21資產) 🔥
+[246/328] P245: 2018-07-16~2019-06-27 ✓ Optimal (0.17s, 18資產) 🔥
+[247/328] P246: 2018-08-13~2019-07-26 ✓ Optimal (0.20s, 20資產) 🔥
+[248/328] P247: 2018-09-11~2019-08-23 ✓ Optimal (0.18s, 16資產) 🔥
+[249/328] P248: 2018-10-09~2019-09-23 ✓ Optimal (0.16s, 25資產) 🔥
+[250/328] P249: 2018-11-06~2019-10-21 ✓ Optimal (0.18s, 20資產) 🔥
+[251/328] P250: 2018-12-06~2019-11-18 ✓ Optimal (0.18s, 18資產) 🔥
+[252/328] P251: 2019-01-07~2019-12-17 ✓ Optimal (0.16s, 23資產) 🔥
+[253/328] P252: 2019-02-05~2020-01-16 ✓ Optimal (0.17s, 20資產) 🔥
+[254/328] P253: 2019-03-06~2020-02-14 ✓ Optimal (0.18s, 23資產) 🔥
+[255/328] P254: 2019-04-03~2020-03-16 ✓ Optimal (0.18s, 13資產) 🔥
+[256/328] P255: 2019-05-02~2020-04-14 ✓ Optimal (0.14s, 16資產) 🔥
+[257/328] P256: 2019-05-31~2020-05-12 ✓ Optimal (0.23s, 11資產) 🔥
+[258/328] P257: 2019-06-28~2020-06-10 ✓ Optimal (0.14s, 17資產) 🔥
+[259/328] P258: 2019-07-29~2020-07-09 ✓ Optimal (0.15s, 13資產) 🔥
+[260/328] P259: 2019-08-26~2020-08-06 ✓ Optimal (0.14s, 18資產) 🔥
+[261/328] P260: 2019-09-24~2020-09-03 ✓ Optimal (0.22s, 16資產) 🔥
+[262/328] P261: 2019-10-22~2020-10-02 ✓ Optimal (0.16s, 14資產) 🔥
+[263/328] P262: 2019-11-19~2020-10-30 ✓ Optimal (0.16s, 15資產) 🔥
+[264/328] P263: 2019-12-18~2020-11-30 ✓ Optimal (0.15s, 15資產) 🔥
+[265/328] P264: 2020-01-17~2020-12-29 ✓ Optimal (0.14s, 18資產) 🔥
+[266/328] P265: 2020-02-18~2021-01-28 ✓ Optimal (0.15s, 21資產) 🔥
+[267/328] P266: 2020-03-17~2021-02-26 ✓ Optimal (0.19s, 17資產) 🔥
+[268/328] P267: 2020-04-15~2021-03-26 ✓ Optimal (0.17s, 32資產) 🔥
+[269/328] P268: 2020-05-13~2021-04-26 ✓ Optimal (0.17s, 34資產) 🔥
+[270/328] P269: 2020-06-11~2021-05-24 ✓ Optimal (0.13s, 28資產) 🔥
+[271/328] P270: 2020-07-10~2021-06-22 ✓ Optimal (0.14s, 31資產) 🔥
+[272/328] P271: 2020-08-07~2021-07-21 ✓ Optimal (0.13s, 22資產) 🔥
+[273/328] P272: 2020-09-04~2021-08-18 ✓ Optimal (0.14s, 27資產) 🔥
+[274/328] P273: 2020-10-05~2021-09-16 ✓ Optimal (0.16s, 29資產) 🔥
+[275/328] P274: 2020-11-02~2021-10-14 ✓ Optimal (0.16s, 29資產) 🔥
+[276/328] P275: 2020-12-01~2021-11-11 ✓ Optimal (0.12s, 30資產) 🔥
+[277/328] P276: 2020-12-30~2021-12-10 ✓ Optimal (0.18s, 34資產) 🔥
+[278/328] P277: 2021-01-29~2022-01-10 ✓ Optimal (0.18s, 24資產) 🔥
+[279/328] P278: 2021-03-01~2022-02-08 ✓ Optimal (0.22s, 30資產) 🔥
+[280/328] P279: 2021-03-29~2022-03-09 ✓ Optimal (0.22s, 32資產) 🔥
+[281/328] P280: 2021-04-27~2022-04-06 ✓ Optimal (0.20s, 31資產) 🔥
+[282/328] P281: 2021-05-25~2022-05-05 ✓ Optimal (0.18s, 23資產) 🔥
+[283/328] P282: 2021-06-23~2022-06-03 ✓ Optimal (0.20s, 27資產) 🔥
+[284/328] P283: 2021-07-22~2022-07-05 ✓ Optimal (0.23s, 24資產) 🔥
+[285/328] P284: 2021-08-19~2022-08-02 ✓ Optimal (0.21s, 21資產) 🔥
+[286/328] P285: 2021-09-17~2022-08-30 ✓ Optimal (0.28s, 20資產) 🔥
+[287/328] P286: 2021-10-15~2022-09-28 ✓ Optimal (0.22s, 15資產) 🔥
+[288/328] P287: 2021-11-12~2022-10-26 ✓ Optimal (0.16s, 17資產) 🔥
+[289/328] P288: 2021-12-13~2022-11-23 ✓ Optimal (0.16s, 15資產) 🔥
+[290/328] P289: 2022-01-11~2022-12-22 ✓ Optimal (0.18s, 20資產) 🔥
+[291/328] P290: 2022-02-09~2023-01-24 ✓ Optimal (0.20s, 29資產) 🔥
+[292/328] P291: 2022-03-10~2023-02-22 ✓ Optimal (0.19s, 23資產) 🔥
+[293/328] P292: 2022-04-07~2023-03-22 ✓ Optimal (0.18s, 26資產) 🔥
+[294/328] P293: 2022-05-06~2023-04-20 ✓ Optimal (0.15s, 28資產) 🔥
+[295/328] P294: 2022-06-06~2023-05-18 ✓ Optimal (0.18s, 29資產) 🔥
+[296/328] P295: 2022-07-06~2023-06-16 ✓ Optimal (0.16s, 23資產) 🔥
+[297/328] P296: 2022-08-03~2023-07-18 ✓ Optimal (0.17s, 27資產) 🔥
+[298/328] P297: 2022-08-31~2023-08-15 ✓ Optimal (0.20s, 28資產) 🔥
+[299/328] P298: 2022-09-29~2023-09-13 ✓ Optimal (0.19s, 28資產) 🔥
+[300/328] P299: 2022-10-27~2023-10-11 ✓ Optimal (0.19s, 27資產) 🔥
+[301/328] P300: 2022-11-25~2023-11-08 ✓ Optimal (0.20s, 30資產) 🔥
+[302/328] P301: 2022-12-23~2023-12-07 ✓ Optimal (0.17s, 37資產) 🔥
+[303/328] P302: 2023-01-25~2024-01-08 ✓ Optimal (0.18s, 27資產) 🔥
+[304/328] P303: 2023-02-23~2024-02-06 ✓ Optimal (0.15s, 28資產) 🔥
+[305/328] P304: 2023-03-23~2024-03-06 ✓ Optimal (0.17s, 31資產) 🔥
+[306/328] P305: 2023-04-21~2024-04-04 ✓ Optimal (0.15s, 37資產) 🔥
+[307/328] P306: 2023-05-19~2024-05-02 ✓ Optimal (0.17s, 33資產) 🔥
+[308/328] P307: 2023-06-20~2024-05-31 ✓ Optimal (0.15s, 41資產) 🔥
+[309/328] P308: 2023-07-19~2024-07-01 ✓ Optimal (0.14s, 29資產) 🔥
+[310/328] P309: 2023-08-16~2024-07-30 ✓ Optimal (0.15s, 31資產) 🔥
+[311/328] P310: 2023-09-14~2024-08-27 ✓ Optimal (0.14s, 38資產) 🔥
+[312/328] P311: 2023-10-12~2024-09-25 ✓ Optimal (0.16s, 37資產) 🔥
+[313/328] P312: 2023-11-09~2024-10-23 ✓ Optimal (0.14s, 37資產) 🔥
+[314/328] P313: 2023-12-08~2024-11-20 ✓ Optimal (0.15s, 38資產) 🔥
+[315/328] P314: 2024-01-09~2024-12-19 ✓ Optimal (0.14s, 40資產) 🔥
+[316/328] P315: 2024-02-07~2025-01-22 ✓ Optimal (0.16s, 33資產) 🔥
+[317/328] P316: 2024-03-07~2025-02-20 ✓ Optimal (0.17s, 31資產) 🔥
+[318/328] P317: 2024-04-05~2025-03-20 ✓ Optimal (0.14s, 38資產) 🔥
+[319/328] P318: 2024-05-03~2025-04-17 ✓ Optimal (0.17s, 34資產) 🔥
+[320/328] P319: 2024-06-03~2025-05-16 ✓ Optimal (0.17s, 26資產) 🔥
+[321/328] P320: 2024-07-02~2025-06-16 ✓ Optimal (0.15s, 22資產) 🔥
+[322/328] P321: 2024-07-31~2025-07-16 ✓ Optimal (0.18s, 27資產) 🔥
+[323/328] P322: 2024-08-28~2025-08-13 ✓ Optimal (0.16s, 26資產) 🔥
+[324/328] P323: 2024-09-26~2025-09-11 ✓ Optimal (0.15s, 28資產) 🔥
+[325/328] P324: 2024-10-24~2025-10-09 ✓ Optimal (0.16s, 24資產) 🔥
+[326/328] P325: 2024-11-21~2025-11-06 ✓ Optimal (0.17s, 28資產) 🔥
+[327/328] P326: 2024-12-20~2025-12-05 ✓ Optimal (0.15s, 26資產) 🔥
+[328/328] P327: 2025-01-23~2026-01-06 ✓ Optimal (0.14s, 33資產) 🔥
+
+================================================================================
+執行摘要
+================================================================================
+成功率: 328/328 (100.0%)
+Warm Start 使用率: 327/328 (99.7%)
+平均求解時間: 0.168s
+
+解的質量:
+  平均目標值: -0.004162
+  平均 CVaR: 0.010655
+  平均回報: 0.001166
+  平均資產數: 25.0
+
+結果: results/mean-cvar/sp500/cuopt_warmstart/mean_cvar_cuopt_warmstart_240d_20261212_151838.xlsx
+完成: 2026-12-12 15:18:39
+================================================================================
+[saved /mnt/c/NCNU/im/lab/test-cuopt-portfolio/results/mean-cvar/rerun_20261212_231300_zeta_free_warmstart/sp500/mean_cvar_cuopt_warmstart_240d_20261212_151838.xlsx]
+================================================================================
+Mean-CVaR Sliding Window - cuOpt (WARM START)
+================================================================================
+開始: 2026-12-12 15:18:43
+數據集: sp500
+窗口: 600d | Rebalance: 20d | 時限: 1800s
+🔥 Warm Start: 啟用
+
+數據: 6818天 × 338股
+期數: 310
+
+[1/310] P0: 1999-01-25~2001-06-08 ✓ Optimal (0.49s, 45資產) ❄️
+[2/310] P1: 1999-02-23~2001-07-09 ✓ Optimal (0.26s, 46資產) 🔥
+[3/310] P2: 1999-03-23~2001-08-06 ✓ Optimal (0.25s, 46資產) 🔥
+[4/310] P3: 1999-04-21~2001-09-04 ✓ Optimal (0.26s, 48資產) 🔥
+[5/310] P4: 1999-05-19~2001-10-08 ✓ Optimal (0.26s, 41資產) 🔥
+[6/310] P5: 1999-06-17~2001-11-05 ✓ Optimal (0.27s, 45資產) 🔥
+[7/310] P6: 1999-07-16~2001-12-04 ✓ Optimal (0.28s, 42資產) 🔥
+[8/310] P7: 1999-08-13~2002-01-03 ✓ Optimal (0.27s, 48資產) 🔥
+[9/310] P8: 1999-09-13~2002-02-01 ✓ Optimal (0.26s, 50資產) 🔥
+[10/310] P9: 1999-10-11~2002-03-04 ✓ Optimal (0.29s, 53資產) 🔥
+[11/310] P10: 1999-11-08~2002-04-02 ✓ Optimal (0.26s, 42資產) 🔥
+[12/310] P11: 1999-12-07~2002-04-30 ✓ Optimal (0.25s, 44資產) 🔥
+[13/310] P12: 2000-01-05~2002-05-29 ✓ Optimal (0.28s, 43資產) 🔥
+[14/310] P13: 2000-02-03~2002-06-26 ✓ Optimal (0.27s, 46資產) 🔥
+[15/310] P14: 2000-03-03~2002-07-25 ✓ Optimal (0.28s, 36資產) 🔥
+[16/310] P15: 2000-03-31~2002-08-22 ✓ Optimal (0.24s, 36資產) 🔥
+[17/310] P16: 2000-05-01~2002-09-20 ✓ Optimal (0.27s, 31資產) 🔥
+[18/310] P17: 2000-05-30~2002-10-18 ✓ Optimal (0.23s, 30資產) 🔥
+[19/310] P18: 2000-06-27~2002-11-15 ✓ Optimal (0.29s, 29資產) 🔥
+[20/310] P19: 2000-07-26~2002-12-16 ✓ Optimal (0.25s, 30資產) 🔥
+[21/310] P20: 2000-08-23~2003-01-15 ✓ Optimal (0.25s, 31資產) 🔥
+[22/310] P21: 2000-09-21~2003-02-13 ✓ Optimal (0.24s, 33資產) 🔥
+[23/310] P22: 2000-10-19~2003-03-14 ✓ Optimal (0.22s, 37資產) 🔥
+[24/310] P23: 2000-11-16~2003-04-11 ✓ Optimal (0.22s, 34資產) 🔥
+[25/310] P24: 2000-12-15~2003-05-12 ✓ Optimal (0.22s, 33資產) 🔥
+[26/310] P25: 2001-01-17~2003-06-10 ✓ Optimal (0.31s, 29資產) 🔥
+[27/310] P26: 2001-02-14~2003-07-09 ✓ Optimal (0.33s, 27資產) 🔥
+[28/310] P27: 2001-03-15~2003-08-06 ✓ Optimal (0.36s, 29資產) 🔥
+[29/310] P28: 2001-04-12~2003-09-04 ✓ Optimal (0.34s, 36資產) 🔥
+[30/310] P29: 2001-05-11~2003-10-02 ✓ Optimal (0.35s, 33資產) 🔥
+[31/310] P30: 2001-06-11~2003-10-30 ✓ Optimal (0.35s, 33資產) 🔥
+[32/310] P31: 2001-07-10~2003-11-28 ✓ Optimal (0.29s, 31資產) 🔥
+[33/310] P32: 2001-08-07~2003-12-29 ✓ Optimal (0.27s, 34資產) 🔥
+[34/310] P33: 2001-09-05~2004-01-28 ✓ Optimal (0.27s, 33資產) 🔥
+[35/310] P34: 2001-10-09~2004-02-26 ✓ Optimal (0.27s, 37資產) 🔥
+[36/310] P35: 2001-11-06~2004-03-25 ✓ Optimal (0.28s, 36資產) 🔥
+[37/310] P36: 2001-12-05~2004-04-23 ✓ Optimal (0.26s, 33資產) 🔥
+[38/310] P37: 2002-01-04~2004-05-21 ✓ Optimal (0.26s, 37資產) 🔥
+[39/310] P38: 2002-02-04~2004-06-22 ✓ Optimal (0.34s, 31資產) 🔥
+[40/310] P39: 2002-03-05~2004-07-21 ✓ Optimal (0.31s, 34資產) 🔥
+[41/310] P40: 2002-04-03~2004-08-18 ✓ Optimal (0.29s, 33資產) 🔥
+[42/310] P41: 2002-05-01~2004-09-16 ✓ Optimal (0.26s, 32資產) 🔥
+[43/310] P42: 2002-05-30~2004-10-14 ✓ Optimal (0.31s, 36資產) 🔥
+[44/310] P43: 2002-06-27~2004-11-11 ✓ Optimal (0.25s, 39資產) 🔥
+[45/310] P44: 2002-07-26~2004-12-10 ✓ Optimal (0.27s, 41資產) 🔥
+[46/310] P45: 2002-08-23~2005-01-10 ✓ Optimal (0.28s, 37資產) 🔥
+[47/310] P46: 2002-09-23~2005-02-08 ✓ Optimal (0.26s, 45資產) 🔥
+[48/310] P47: 2002-10-21~2005-03-09 ✓ Optimal (0.25s, 33資產) 🔥
+[49/310] P48: 2002-11-18~2005-04-07 ✓ Optimal (0.27s, 34資產) 🔥
+[50/310] P49: 2002-12-17~2005-05-05 ✓ Optimal (0.29s, 39資產) 🔥
+[51/310] P50: 2003-01-16~2005-06-03 ✓ Optimal (0.27s, 30資產) 🔥
+[52/310] P51: 2003-02-14~2005-07-01 ✓ Optimal (0.26s, 34資產) 🔥
+[53/310] P52: 2003-03-17~2005-08-01 ✓ Optimal (0.28s, 43資產) 🔥
+[54/310] P53: 2003-04-14~2005-08-29 ✓ Optimal (0.26s, 51資產) 🔥
+[55/310] P54: 2003-05-13~2005-09-27 ✓ Optimal (0.24s, 43資產) 🔥
+[56/310] P55: 2003-06-11~2005-10-25 ✓ Optimal (0.22s, 49資產) 🔥
+[57/310] P56: 2003-07-10~2005-11-22 ✓ Optimal (0.25s, 41資產) 🔥
+[58/310] P57: 2003-08-07~2005-12-21 ✓ Optimal (0.22s, 48資產) 🔥
+[59/310] P58: 2003-09-05~2006-01-23 ✓ Optimal (0.22s, 44資產) 🔥
+[60/310] P59: 2003-10-03~2006-02-21 ✓ Optimal (0.27s, 42資產) 🔥
+[61/310] P60: 2003-10-31~2006-03-21 ✓ Optimal (0.31s, 37資產) 🔥
+[62/310] P61: 2003-12-01~2006-04-19 ✓ Optimal (0.34s, 44資產) 🔥
+[63/310] P62: 2003-12-30~2006-05-17 ✓ Optimal (0.33s, 42資產) 🔥
+[64/310] P63: 2004-01-29~2006-06-15 ✓ Optimal (0.30s, 47資產) 🔥
+[65/310] P64: 2004-02-27~2006-07-14 ✓ Optimal (0.36s, 39資產) 🔥
+[66/310] P65: 2004-03-26~2006-08-11 ✓ Optimal (0.32s, 35資產) 🔥
+[67/310] P66: 2004-04-26~2006-09-11 ✓ Optimal (0.30s, 36資產) 🔥
+[68/310] P67: 2004-05-24~2006-10-09 ✓ Optimal (0.25s, 38資產) 🔥
+[69/310] P68: 2004-06-23~2006-11-06 ✓ Optimal (0.23s, 47資產) 🔥
+[70/310] P69: 2004-07-22~2006-12-05 ✓ Optimal (0.22s, 46資產) 🔥
+[71/310] P70: 2004-08-19~2007-01-05 ✓ Optimal (0.22s, 44資產) 🔥
+[72/310] P71: 2004-09-17~2007-02-05 ✓ Optimal (0.22s, 39資產) 🔥
+[73/310] P72: 2004-10-15~2007-03-06 ✓ Optimal (0.26s, 38資產) 🔥
+[74/310] P73: 2004-11-12~2007-04-03 ✓ Optimal (0.24s, 36資產) 🔥
+[75/310] P74: 2004-12-13~2007-05-02 ✓ Optimal (0.22s, 38資產) 🔥
+[76/310] P75: 2005-01-11~2007-05-31 ✓ Optimal (0.23s, 40資產) 🔥
+[77/310] P76: 2005-02-09~2007-06-28 ✓ Optimal (0.25s, 35資產) 🔥
+[78/310] P77: 2005-03-10~2007-07-27 ✓ Optimal (0.27s, 25資產) 🔥
+[79/310] P78: 2005-04-08~2007-08-24 ✓ Optimal (0.27s, 27資產) 🔥
+[80/310] P79: 2005-05-06~2007-09-24 ✓ Optimal (0.23s, 38資產) 🔥
+[81/310] P80: 2005-06-06~2007-10-22 ✓ Optimal (0.25s, 30資產) 🔥
+[82/310] P81: 2005-07-05~2007-11-19 ✓ Optimal (0.25s, 29資產) 🔥
+[83/310] P82: 2005-08-02~2007-12-18 ✓ Optimal (0.26s, 24資產) 🔥
+[84/310] P83: 2005-08-30~2008-01-17 ✓ Optimal (0.26s, 18資產) 🔥
+[85/310] P84: 2005-09-28~2008-02-15 ✓ Optimal (0.24s, 21資產) 🔥
+[86/310] P85: 2005-10-26~2008-03-17 ✓ Optimal (0.27s, 22資產) 🔥
+[87/310] P86: 2005-11-23~2008-04-15 ✓ Optimal (0.26s, 21資產) 🔥
+[88/310] P87: 2005-12-22~2008-05-13 ✓ Optimal (0.25s, 26資產) 🔥
+[89/310] P88: 2006-01-24~2008-06-11 ✓ Optimal (0.27s, 21資產) 🔥
+[90/310] P89: 2006-02-22~2008-07-10 ✓ Optimal (0.25s, 24資產) 🔥
+[91/310] P90: 2006-03-22~2008-08-07 ✓ Optimal (0.23s, 22資產) 🔥
+[92/310] P91: 2006-04-20~2008-09-05 ✓ Optimal (0.24s, 25資產) 🔥
+[93/310] P92: 2006-05-18~2008-10-03 ✓ Optimal (0.26s, 17資產) 🔥
+[94/310] P93: 2006-06-16~2008-10-31 ✓ Optimal (0.25s, 15資產) 🔥
+[95/310] P94: 2006-07-17~2008-12-01 ✓ Optimal (0.26s, 11資產) 🔥
+[96/310] P95: 2006-08-14~2008-12-30 ✓ Optimal (0.28s, 12資產) 🔥
+[97/310] P96: 2006-09-12~2009-01-29 ✓ Optimal (0.22s, 18資產) 🔥
+[98/310] P97: 2006-10-10~2009-02-27 ✓ Optimal (0.28s, 14資產) 🔥
+[99/310] P98: 2006-11-07~2009-03-27 ✓ Optimal (0.39s, 14資產) 🔥
+[100/310] P99: 2006-12-06~2009-04-27 ✓ Optimal (0.40s, 13資產) 🔥
+[101/310] P100: 2007-01-08~2009-05-26 ✓ Optimal (0.34s, 12資產) 🔥
+[102/310] P101: 2007-02-06~2009-06-23 ✓ Optimal (0.31s, 13資產) 🔥
+[103/310] P102: 2007-03-07~2009-07-22 ✓ Optimal (0.37s, 14資產) 🔥
+[104/310] P103: 2007-04-04~2009-08-19 ✓ Optimal (0.29s, 14資產) 🔥
+[105/310] P104: 2007-05-03~2009-09-17 ✓ Optimal (0.24s, 13資產) 🔥
+[106/310] P105: 2007-06-01~2009-10-15 ✓ Optimal (0.32s, 12資產) 🔥
+[107/310] P106: 2007-06-29~2009-11-12 ✓ Optimal (0.33s, 11資產) 🔥
+[108/310] P107: 2007-07-30~2009-12-11 ✓ Optimal (0.34s, 15資產) 🔥
+[109/310] P108: 2007-08-27~2010-01-12 ✓ Optimal (0.31s, 12資產) 🔥
+[110/310] P109: 2007-09-25~2010-02-10 ✓ Optimal (0.25s, 12資產) 🔥
+[111/310] P110: 2007-10-23~2010-03-11 ✓ Optimal (0.25s, 13資產) 🔥
+[112/310] P111: 2007-11-20~2010-04-09 ✓ Optimal (0.26s, 13資產) 🔥
+[113/310] P112: 2007-12-19~2010-05-07 ✓ Optimal (0.29s, 10資產) 🔥
+[114/310] P113: 2008-01-18~2010-06-07 ✓ Optimal (0.26s, 10資產) 🔥
+[115/310] P114: 2008-02-19~2010-07-06 ✓ Optimal (0.27s, 13資產) 🔥
+[116/310] P115: 2008-03-18~2010-08-03 ✓ Optimal (0.24s, 11資產) 🔥
+[117/310] P116: 2008-04-16~2010-08-31 ✓ Optimal (0.33s, 11資產) 🔥
+[118/310] P117: 2008-05-14~2010-09-29 ✓ Optimal (0.26s, 13資產) 🔥
+[119/310] P118: 2008-06-12~2010-10-27 ✓ Optimal (0.32s, 12資產) 🔥
+[120/310] P119: 2008-07-11~2010-11-24 ✓ Optimal (0.25s, 11資產) 🔥
+[121/310] P120: 2008-08-08~2010-12-23 ✓ Optimal (0.23s, 13資產) 🔥
+[122/310] P121: 2008-09-08~2011-01-24 ✓ Optimal (0.26s, 12資產) 🔥
+[123/310] P122: 2008-10-06~2011-02-22 ✓ Optimal (0.22s, 18資產) 🔥
+[124/310] P123: 2008-11-03~2011-03-22 ✓ Optimal (0.27s, 15資產) 🔥
+[125/310] P124: 2008-12-02~2011-04-19 ✓ Optimal (0.27s, 25資產) 🔥
+[126/310] P125: 2008-12-31~2011-05-18 ✓ Optimal (0.28s, 23資產) 🔥
+[127/310] P126: 2009-01-30~2011-06-16 ✓ Optimal (0.25s, 24資產) 🔥
+[128/310] P127: 2009-03-02~2011-07-15 ✓ Optimal (0.30s, 14資產) 🔥
+[129/310] P128: 2009-03-30~2011-08-12 ✓ Optimal (0.26s, 20資產) 🔥
+[130/310] P129: 2009-04-28~2011-09-12 ✓ Optimal (0.27s, 17資產) 🔥
+[131/310] P130: 2009-05-27~2011-10-10 ✓ Optimal (0.29s, 10資產) 🔥
+[132/310] P131: 2009-06-24~2011-11-07 ✓ Optimal (0.26s, 16資產) 🔥
+[133/310] P132: 2009-07-23~2011-12-06 ✓ Optimal (0.40s, 15資產) 🔥
+[134/310] P133: 2009-08-20~2012-01-05 ✓ Optimal (0.34s, 19資產) 🔥
+[135/310] P134: 2009-09-18~2012-02-03 ✓ Optimal (0.38s, 18資產) 🔥
+[136/310] P135: 2009-10-16~2012-03-05 ✓ Optimal (0.37s, 19資產) 🔥
+[137/310] P136: 2009-11-13~2012-04-02 ✓ Optimal (0.43s, 10資產) 🔥
+[138/310] P137: 2009-12-14~2012-05-01 ✓ Optimal (0.36s, 9資產) 🔥
+[139/310] P138: 2010-01-13~2012-05-30 ✓ Optimal (0.32s, 10資產) 🔥
+[140/310] P139: 2010-02-11~2012-06-27 ✓ Optimal (0.34s, 8資產) 🔥
+[141/310] P140: 2010-03-12~2012-07-26 ✓ Optimal (0.35s, 8資產) 🔥
+[142/310] P141: 2010-04-12~2012-08-23 ✓ Optimal (0.35s, 9資產) 🔥
+[143/310] P142: 2010-05-10~2012-09-21 ✓ Optimal (0.29s, 10資產) 🔥
+[144/310] P143: 2010-06-08~2012-10-19 ✓ Optimal (0.32s, 12資產) 🔥
+[145/310] P144: 2010-07-07~2012-11-20 ✓ Optimal (0.28s, 16資產) 🔥
+[146/310] P145: 2010-08-04~2012-12-19 ✓ Optimal (0.27s, 13資產) 🔥
+[147/310] P146: 2010-09-01~2013-01-18 ✓ Optimal (0.27s, 18資產) 🔥
+[148/310] P147: 2010-09-30~2013-02-19 ✓ Optimal (0.26s, 17資產) 🔥
+[149/310] P148: 2010-10-28~2013-03-19 ✓ Optimal (0.27s, 18資產) 🔥
+[150/310] P149: 2010-11-26~2013-04-17 ✓ Optimal (0.30s, 13資產) 🔥
+[151/310] P150: 2010-12-27~2013-05-15 ✓ Optimal (0.30s, 17資產) 🔥
+[152/310] P151: 2011-01-25~2013-06-13 ✓ Optimal (0.33s, 14資產) 🔥
+[153/310] P152: 2011-02-23~2013-07-12 ✓ Optimal (0.26s, 15資產) 🔥
+[154/310] P153: 2011-03-23~2013-08-09 ✓ Optimal (0.25s, 18資產) 🔥
+[155/310] P154: 2011-04-20~2013-09-09 ✓ Optimal (0.33s, 14資產) 🔥
+[156/310] P155: 2011-05-19~2013-10-07 ✓ Optimal (0.29s, 16資產) 🔥
+[157/310] P156: 2011-06-17~2013-11-04 ✓ Optimal (0.29s, 15資產) 🔥
+[158/310] P157: 2011-07-18~2013-12-03 ✓ Optimal (0.25s, 17資產) 🔥
+[159/310] P158: 2011-08-15~2014-01-02 ✓ Optimal (0.26s, 18資產) 🔥
+[160/310] P159: 2011-09-13~2014-01-31 ✓ Optimal (0.27s, 22資產) 🔥
+[161/310] P160: 2011-10-11~2014-03-03 ✓ Optimal (0.30s, 23資產) 🔥
+[162/310] P161: 2011-11-08~2014-03-31 ✓ Optimal (0.29s, 26資產) 🔥
+[163/310] P162: 2011-12-07~2014-04-29 ✓ Optimal (0.26s, 29資產) 🔥
+[164/310] P163: 2012-01-06~2014-05-28 ✓ Optimal (0.26s, 25資產) 🔥
+[165/310] P164: 2012-02-06~2014-06-25 ✓ Optimal (0.26s, 28資產) 🔥
+[166/310] P165: 2012-03-06~2014-07-24 ✓ Optimal (0.31s, 28資產) 🔥
+[167/310] P166: 2012-04-03~2014-08-21 ✓ Optimal (0.32s, 26資產) 🔥
+[168/310] P167: 2012-05-02~2014-09-19 ✓ Optimal (0.31s, 30資產) 🔥
+[169/310] P168: 2012-05-31~2014-10-17 ✓ Optimal (0.35s, 28資產) 🔥
+[170/310] P169: 2012-06-28~2014-11-14 ✓ Optimal (0.36s, 21資產) 🔥
+[171/310] P170: 2012-07-27~2014-12-15 ✓ Optimal (0.37s, 21資產) 🔥
+[172/310] P171: 2012-08-24~2015-01-14 ✓ Optimal (0.29s, 20資產) 🔥
+[173/310] P172: 2012-09-24~2015-02-12 ✓ Optimal (0.32s, 18資產) 🔥
+[174/310] P173: 2012-10-22~2015-03-13 ✓ Optimal (0.27s, 31資產) 🔥
+[175/310] P174: 2012-11-21~2015-04-13 ✓ Optimal (0.27s, 22資產) 🔥
+[176/310] P175: 2012-12-20~2015-05-11 ✓ Optimal (0.26s, 27資產) 🔥
+[177/310] P176: 2013-01-22~2015-06-09 ✓ Optimal (0.29s, 24資產) 🔥
+[178/310] P177: 2013-02-20~2015-07-08 ✓ Optimal (0.23s, 28資產) 🔥
+[179/310] P178: 2013-03-20~2015-08-05 ✓ Optimal (0.26s, 31資產) 🔥
+[180/310] P179: 2013-04-18~2015-09-02 ✓ Optimal (0.24s, 29資產) 🔥
+[181/310] P180: 2013-05-16~2015-10-01 ✓ Optimal (0.34s, 15資產) 🔥
+[182/310] P181: 2013-06-14~2015-10-29 ✓ Optimal (0.26s, 24資產) 🔥
+[183/310] P182: 2013-07-15~2015-11-27 ✓ Optimal (0.25s, 26資產) 🔥
+[184/310] P183: 2013-08-12~2015-12-28 ✓ Optimal (0.25s, 26資產) 🔥
+[185/310] P184: 2013-09-10~2016-01-27 ✓ Optimal (0.27s, 23資產) 🔥
+[186/310] P185: 2013-10-08~2016-02-25 ✓ Optimal (0.30s, 26資產) 🔥
+[187/310] P186: 2013-11-05~2016-03-24 ✓ Optimal (0.27s, 29資產) 🔥
+[188/310] P187: 2013-12-04~2016-04-22 ✓ Optimal (0.26s, 27資產) 🔥
+[189/310] P188: 2014-01-03~2016-05-20 ✓ Optimal (0.26s, 33資產) 🔥
+[190/310] P189: 2014-02-03~2016-06-20 ✓ Optimal (0.26s, 32資產) 🔥
+[191/310] P190: 2014-03-04~2016-07-19 ✓ Optimal (0.36s, 17資產) 🔥
+[192/310] P191: 2014-04-01~2016-08-16 ✓ Optimal (0.27s, 32資產) 🔥
+[193/310] P192: 2014-04-30~2016-09-14 ✓ Optimal (0.27s, 32資產) 🔥
+[194/310] P193: 2014-05-29~2016-10-12 ✓ Optimal (0.28s, 33資產) 🔥
+[195/310] P194: 2014-06-26~2016-11-09 ✓ Optimal (0.26s, 37資產) 🔥
+[196/310] P195: 2014-07-25~2016-12-08 ✓ Optimal (0.25s, 34資產) 🔥
+[197/310] P196: 2014-08-22~2017-01-09 ✓ Optimal (0.30s, 35資產) 🔥
+[198/310] P197: 2014-09-22~2017-02-07 ✓ Optimal (0.28s, 37資產) 🔥
+[199/310] P198: 2014-10-20~2017-03-08 ✓ Optimal (0.30s, 28資產) 🔥
+[200/310] P199: 2014-11-17~2017-04-05 ✓ Optimal (0.29s, 32資產) 🔥
+[201/310] P200: 2014-12-16~2017-05-04 ✓ Optimal (0.38s, 28資產) 🔥
+[202/310] P201: 2015-01-15~2017-06-02 ✓ Optimal (0.34s, 24資產) 🔥
+[203/310] P202: 2015-02-13~2017-06-30 ✓ Optimal (0.39s, 22資產) 🔥
+[204/310] P203: 2015-03-16~2017-07-31 ✓ Optimal (0.32s, 24資產) 🔥
+[205/310] P204: 2015-04-14~2017-08-28 ✓ Optimal (0.33s, 25資產) 🔥
+[206/310] P205: 2015-05-12~2017-09-26 ✓ Optimal (0.32s, 26資產) 🔥
+[207/310] P206: 2015-06-10~2017-10-24 ✓ Optimal (0.24s, 22資產) 🔥
+[208/310] P207: 2015-07-09~2017-11-21 ✓ Optimal (0.24s, 22資產) 🔥
+[209/310] P208: 2015-08-06~2017-12-20 ✓ Optimal (0.24s, 22資產) 🔥
+[210/310] P209: 2015-09-03~2018-01-22 ✓ Optimal (0.25s, 27資產) 🔥
+[211/310] P210: 2015-10-02~2018-02-20 ✓ Optimal (0.31s, 22資產) 🔥
+[212/310] P211: 2015-10-30~2018-03-20 ✓ Optimal (0.26s, 26資產) 🔥
+[213/310] P212: 2015-11-30~2018-04-18 ✓ Optimal (0.33s, 24資產) 🔥
+[214/310] P213: 2015-12-29~2018-05-16 ✓ Optimal (0.25s, 27資產) 🔥
+[215/310] P214: 2016-01-28~2018-06-14 ✓ Optimal (0.25s, 30資產) 🔥
+[216/310] P215: 2016-02-26~2018-07-13 ✓ Optimal (0.27s, 27資產) 🔥
+[217/310] P216: 2016-03-28~2018-08-10 ✓ Optimal (0.26s, 36資產) 🔥
+[218/310] P217: 2016-04-25~2018-09-10 ✓ Optimal (0.27s, 34資產) 🔥
+[219/310] P218: 2016-05-23~2018-10-08 ✓ Optimal (0.26s, 30資產) 🔥
+[220/310] P219: 2016-06-21~2018-11-05 ✓ Optimal (0.23s, 36資產) 🔥
+[221/310] P220: 2016-07-20~2018-12-04 ✓ Optimal (0.25s, 34資產) 🔥
+[222/310] P221: 2016-08-17~2019-01-04 ✓ Optimal (0.23s, 28資產) 🔥
+[223/310] P222: 2016-09-15~2019-02-04 ✓ Optimal (0.26s, 28資產) 🔥
+[224/310] P223: 2016-10-13~2019-03-05 ✓ Optimal (0.24s, 29資產) 🔥
+[225/310] P224: 2016-11-10~2019-04-02 ✓ Optimal (0.25s, 31資產) 🔥
+[226/310] P225: 2016-12-09~2019-05-01 ✓ Optimal (0.24s, 31資產) 🔥
+[227/310] P226: 2017-01-10~2019-05-30 ✓ Optimal (0.28s, 25資產) 🔥
+[228/310] P227: 2017-02-08~2019-06-27 ✓ Optimal (0.25s, 31資產) 🔥
+[229/310] P228: 2017-03-09~2019-07-26 ✓ Optimal (0.25s, 24資產) 🔥
+[230/310] P229: 2017-04-06~2019-08-23 ✓ Optimal (0.29s, 23資產) 🔥
+[231/310] P230: 2017-05-05~2019-09-23 ✓ Optimal (0.24s, 32資產) 🔥
+[232/310] P231: 2017-06-05~2019-10-21 ✓ Optimal (0.25s, 38資產) 🔥
+[233/310] P232: 2017-07-03~2019-11-18 ✓ Optimal (0.26s, 30資產) 🔥
+[234/310] P233: 2017-08-01~2019-12-17 ✓ Optimal (0.26s, 32資產) 🔥
+[235/310] P234: 2017-08-29~2020-01-16 ✓ Optimal (0.28s, 29資產) 🔥
+[236/310] P235: 2017-09-27~2020-02-14 ✓ Optimal (0.27s, 29資產) 🔥
+[237/310] P236: 2017-10-25~2020-03-16 ✓ Optimal (0.35s, 20資產) 🔥
+[238/310] P237: 2017-11-22~2020-04-14 ✓ Optimal (0.35s, 23資產) 🔥
+[239/310] P238: 2017-12-21~2020-05-12 ✓ Optimal (0.34s, 19資產) 🔥
+[240/310] P239: 2018-01-23~2020-06-10 ✓ Optimal (0.35s, 22資產) 🔥
+[241/310] P240: 2018-02-21~2020-07-09 ✓ Optimal (0.33s, 19資產) 🔥
+[242/310] P241: 2018-03-21~2020-08-06 ✓ Optimal (0.42s, 19資產) 🔥
+[243/310] P242: 2018-04-19~2020-09-03 ✓ Optimal (0.31s, 20資產) 🔥
+[244/310] P243: 2018-05-17~2020-10-02 ✓ Optimal (0.46s, 14資產) 🔥
+[245/310] P244: 2018-06-15~2020-10-30 ✓ Optimal (0.40s, 14資產) 🔥
+[246/310] P245: 2018-07-16~2020-11-30 ✓ Optimal (0.35s, 14資產) 🔥
+[247/310] P246: 2018-08-13~2020-12-29 ✓ Optimal (0.37s, 14資產) 🔥
+[248/310] P247: 2018-09-11~2021-01-28 ✓ Optimal (0.31s, 16資產) 🔥
+[249/310] P248: 2018-10-09~2021-02-26 ✓ Optimal (0.33s, 18資產) 🔥
+[250/310] P249: 2018-11-06~2021-03-26 ✓ Optimal (0.32s, 16資產) 🔥
+[251/310] P250: 2018-12-06~2021-04-26 ✓ Optimal (0.30s, 15資產) 🔥
+[252/310] P251: 2019-01-07~2021-05-24 ✓ Optimal (0.33s, 17資產) 🔥
+[253/310] P252: 2019-02-05~2021-06-22 ✓ Optimal (0.31s, 19資產) 🔥
+[254/310] P253: 2019-03-06~2021-07-21 ✓ Optimal (0.30s, 15資產) 🔥
+[255/310] P254: 2019-04-03~2021-08-18 ✓ Optimal (0.28s, 16資產) 🔥
+[256/310] P255: 2019-05-02~2021-09-16 ✓ Optimal (0.28s, 18資產) 🔥
+[257/310] P256: 2019-05-31~2021-10-14 ✓ Optimal (0.28s, 17資產) 🔥
+[258/310] P257: 2019-06-28~2021-11-11 ✓ Optimal (0.34s, 18資產) 🔥
+[259/310] P258: 2019-07-29~2021-12-10 ✓ Optimal (0.32s, 16資產) 🔥
+[260/310] P259: 2019-08-26~2022-01-10 ✓ Optimal (0.27s, 21資產) 🔥
+[261/310] P260: 2019-09-24~2022-02-08 ✓ Optimal (0.27s, 29資產) 🔥
+[262/310] P261: 2019-10-22~2022-03-09 ✓ Optimal (0.28s, 22資產) 🔥
+[263/310] P262: 2019-11-19~2022-04-06 ✓ Optimal (0.26s, 25資產) 🔥
+[264/310] P263: 2019-12-18~2022-05-05 ✓ Optimal (0.30s, 19資產) 🔥
+[265/310] P264: 2020-01-17~2022-06-03 ✓ Optimal (0.29s, 20資產) 🔥
+[266/310] P265: 2020-02-18~2022-07-05 ✓ Optimal (0.25s, 19資產) 🔥
+[267/310] P266: 2020-03-17~2022-08-02 ✓ Optimal (0.27s, 23資產) 🔥
+[268/310] P267: 2020-04-15~2022-08-30 ✓ Optimal (0.30s, 29資產) 🔥
+[269/310] P268: 2020-05-13~2022-09-28 ✓ Optimal (0.35s, 25資產) 🔥
+[270/310] P269: 2020-06-11~2022-10-26 ✓ Optimal (0.34s, 24資產) 🔥
+[271/310] P270: 2020-07-10~2022-11-23 ✓ Optimal (0.39s, 27資產) 🔥
+[272/310] P271: 2020-08-07~2022-12-22 ✓ Optimal (0.35s, 26資產) 🔥
+[273/310] P272: 2020-09-04~2023-01-24 ✓ Optimal (0.37s, 25資產) 🔥
+[274/310] P273: 2020-10-05~2023-02-22 ✓ Optimal (0.29s, 30資產) 🔥
+[275/310] P274: 2020-11-02~2023-03-22 ✓ Optimal (0.25s, 36資產) 🔥
+[276/310] P275: 2020-12-01~2023-04-20 ✓ Optimal (0.28s, 29資產) 🔥
+[277/310] P276: 2020-12-30~2023-05-18 ✓ Optimal (0.26s, 30資產) 🔥
+[278/310] P277: 2021-01-29~2023-06-16 ✓ Optimal (0.27s, 31資產) 🔥
+[279/310] P278: 2021-03-01~2023-07-18 ✓ Optimal (0.29s, 34資產) 🔥
+[280/310] P279: 2021-03-29~2023-08-15 ✓ Optimal (0.28s, 33資產) 🔥
+[281/310] P280: 2021-04-27~2023-09-13 ✓ Optimal (0.27s, 30資產) 🔥
+[282/310] P281: 2021-05-25~2023-10-11 ✓ Optimal (0.30s, 31資產) 🔥
+[283/310] P282: 2021-06-23~2023-11-08 ✓ Optimal (0.27s, 39資產) 🔥
+[284/310] P283: 2021-07-22~2023-12-07 ✓ Optimal (0.25s, 32資產) 🔥
+[285/310] P284: 2021-08-19~2024-01-08 ✓ Optimal (0.27s, 29資產) 🔥
+[286/310] P285: 2021-09-17~2024-02-06 ✓ Optimal (0.27s, 33資產) 🔥
+[287/310] P286: 2021-10-15~2024-03-06 ✓ Optimal (0.30s, 28資產) 🔥
+[288/310] P287: 2021-11-12~2024-04-04 ✓ Optimal (0.31s, 27資產) 🔥
+[289/310] P288: 2021-12-13~2024-05-02 ✓ Optimal (0.26s, 31資產) 🔥
+[290/310] P289: 2022-01-11~2024-05-31 ✓ Optimal (0.27s, 23資產) 🔥
+[291/310] P290: 2022-02-09~2024-07-01 ✓ Optimal (0.25s, 31資產) 🔥
+[292/310] P291: 2022-03-10~2024-07-30 ✓ Optimal (0.27s, 33資產) 🔥
+[293/310] P292: 2022-04-07~2024-08-27 ✓ Optimal (0.26s, 24資產) 🔥
+[294/310] P293: 2022-05-06~2024-09-25 ✓ Optimal (0.27s, 26資產) 🔥
+[295/310] P294: 2022-06-06~2024-10-23 ✓ Optimal (0.28s, 31資產) 🔥
+[296/310] P295: 2022-07-06~2024-11-20 ✓ Optimal (0.26s, 39資產) 🔥
+[297/310] P296: 2022-08-03~2024-12-19 ✓ Optimal (0.27s, 39資產) 🔥
+[298/310] P297: 2022-08-31~2025-01-22 ✓ Optimal (0.25s, 34資產) 🔥
+[299/310] P298: 2022-09-29~2025-02-20 ✓ Optimal (0.28s, 30資產) 🔥
+[300/310] P299: 2022-10-27~2025-03-20 ✓ Optimal (0.27s, 41資產) 🔥
+[301/310] P300: 2022-11-25~2025-04-17 ✓ Optimal (0.28s, 38資產) 🔥
+[302/310] P301: 2022-12-23~2025-05-16 ✓ Optimal (0.26s, 44資產) 🔥
+[303/310] P302: 2023-01-25~2025-06-16 ✓ Optimal (0.30s, 36資產) 🔥
+[304/310] P303: 2023-02-23~2025-07-16 ✓ Optimal (0.34s, 36資產) 🔥
+[305/310] P304: 2023-03-23~2025-08-13 ✓ Optimal (0.35s, 37資產) 🔥
+[306/310] P305: 2023-04-21~2025-09-11 ✓ Optimal (0.35s, 37資產) 🔥
+[307/310] P306: 2023-05-19~2025-10-09 ✓ Optimal (0.35s, 42資產) 🔥
+[308/310] P307: 2023-06-20~2025-11-06 ✓ Optimal (0.39s, 49資產) 🔥
+[309/310] P308: 2023-07-19~2025-12-05 ✓ Optimal (0.30s, 46資產) 🔥
+[310/310] P309: 2023-08-16~2026-01-06 ✓ Optimal (0.29s, 43資產) 🔥
+
+================================================================================
+執行摘要
+================================================================================
+成功率: 310/310 (100.0%)
+Warm Start 使用率: 309/310 (99.7%)
+平均求解時間: 0.286s
+
+解的質量:
+  平均目標值: -0.005984
+  平均 CVaR: 0.013398
+  平均回報: 0.000715
+  平均資產數: 27.1
+
+結果: results/mean-cvar/sp500/cuopt_warmstart/mean_cvar_cuopt_warmstart_600d_20261212_152038.xlsx
+完成: 2026-12-12 15:20:39
+================================================================================
+[saved /mnt/c/NCNU/im/lab/test-cuopt-portfolio/results/mean-cvar/rerun_20261212_231300_zeta_free_warmstart/sp500/mean_cvar_cuopt_warmstart_600d_20261212_152038.xlsx]
+================================================================================
+Mean-CVaR Sliding Window - cuOpt (WARM START)
+================================================================================
+開始: 2026-12-12 15:20:42
+數據集: sp500
+窗口: 1200d | Rebalance: 20d | 時限: 1800s
+🔥 Warm Start: 啟用
+
+數據: 6818天 × 338股
+期數: 280
+
+[1/280] P0: 1999-01-25~2003-10-30 ✓ Optimal (0.67s, 45資產) ❄️
+[2/280] P1: 1999-02-23~2003-11-28 ✓ Optimal (0.42s, 50資產) 🔥
+[3/280] P2: 1999-03-23~2003-12-29 ✓ Optimal (0.39s, 40資產) 🔥
+[4/280] P3: 1999-04-21~2004-01-28 ✓ Optimal (0.41s, 51資產) 🔥
+[5/280] P4: 1999-05-19~2004-02-26 ✓ Optimal (0.40s, 44資產) 🔥
+[6/280] P5: 1999-06-17~2004-03-25 ✓ Optimal (0.42s, 47資產) 🔥
+[7/280] P6: 1999-07-16~2004-04-23 ✓ Optimal (0.42s, 44資產) 🔥
+[8/280] P7: 1999-08-13~2004-05-21 ✓ Optimal (0.51s, 40資產) 🔥
+[9/280] P8: 1999-09-13~2004-06-22 ✓ Optimal (0.58s, 42資產) 🔥
+[10/280] P9: 1999-10-11~2004-07-21 ✓ Optimal (0.57s, 50資產) 🔥
+[11/280] P10: 1999-11-08~2004-08-18 ✓ Optimal (0.51s, 50資產) 🔥
+[12/280] P11: 1999-12-07~2004-09-16 ✓ Optimal (0.42s, 45資產) 🔥
+[13/280] P12: 2000-01-05~2004-10-14 ✓ Optimal (0.42s, 49資產) 🔥
+[14/280] P13: 2000-02-03~2004-11-11 ✓ Optimal (0.40s, 48資產) 🔥
+[15/280] P14: 2000-03-03~2004-12-10 ✓ Optimal (0.49s, 41資產) 🔥
+[16/280] P15: 2000-03-31~2005-01-10 ✓ Optimal (0.42s, 41資產) 🔥
+[17/280] P16: 2000-05-01~2005-02-08 ✓ Optimal (0.49s, 41資產) 🔥
+[18/280] P17: 2000-05-30~2005-03-09 ✓ Optimal (0.45s, 43資產) 🔥
+[19/280] P18: 2000-06-27~2005-04-07 ✓ Optimal (0.46s, 36資產) 🔥
+[20/280] P19: 2000-07-26~2005-05-05 ✓ Optimal (0.41s, 47資產) 🔥
+[21/280] P20: 2000-08-23~2005-06-03 ✓ Optimal (0.41s, 46資產) 🔥
+[22/280] P21: 2000-09-21~2005-07-01 ✓ Optimal (0.46s, 37資產) 🔥
+[23/280] P22: 2000-10-19~2005-08-01 ✓ Optimal (0.42s, 43資產) 🔥
+[24/280] P23: 2000-11-16~2005-08-29 ✓ Optimal (0.44s, 39資產) 🔥
+[25/280] P24: 2000-12-15~2005-09-27 ✓ Optimal (0.40s, 47資產) 🔥
+[26/280] P25: 2001-01-17~2005-10-25 ✓ Optimal (0.44s, 34資產) 🔥
+[27/280] P26: 2001-02-14~2005-11-22 ✓ Optimal (0.42s, 42資產) 🔥
+[28/280] P27: 2001-03-15~2005-12-21 ✓ Optimal (0.44s, 36資產) 🔥
+[29/280] P28: 2001-04-12~2006-01-23 ✓ Optimal (0.46s, 31資產) 🔥
+[30/280] P29: 2001-05-11~2006-02-21 ✓ Optimal (0.56s, 34資產) 🔥
+[31/280] P30: 2001-06-11~2006-03-21 ✓ Optimal (0.63s, 31資產) 🔥
+[32/280] P31: 2001-07-10~2006-04-19 ✓ Optimal (0.56s, 41資產) 🔥
+[33/280] P32: 2001-08-07~2006-05-17 ✓ Optimal (0.42s, 38資產) 🔥
+[34/280] P33: 2001-09-05~2006-06-15 ✓ Optimal (0.43s, 41資產) 🔥
+[35/280] P34: 2001-10-09~2006-07-14 ✓ Optimal (0.40s, 38資產) 🔥
+[36/280] P35: 2001-11-06~2006-08-11 ✓ Optimal (0.40s, 40資產) 🔥
+[37/280] P36: 2001-12-05~2006-09-11 ✓ Optimal (0.39s, 41資產) 🔥
+[38/280] P37: 2002-01-04~2006-10-09 ✓ Optimal (0.42s, 42資產) 🔥
+[39/280] P38: 2002-02-04~2006-11-06 ✓ Optimal (0.41s, 44資產) 🔥
+[40/280] P39: 2002-03-05~2006-12-05 ✓ Optimal (0.39s, 41資產) 🔥
+[41/280] P40: 2002-04-03~2007-01-05 ✓ Optimal (0.42s, 35資產) 🔥
+[42/280] P41: 2002-05-01~2007-02-05 ✓ Optimal (0.41s, 40資產) 🔥
+[43/280] P42: 2002-05-30~2007-03-06 ✓ Optimal (0.39s, 39資產) 🔥
+[44/280] P43: 2002-06-27~2007-04-03 ✓ Optimal (0.39s, 38資產) 🔥
+[45/280] P44: 2002-07-26~2007-05-02 ✓ Optimal (0.41s, 45資產) 🔥
+[46/280] P45: 2002-08-23~2007-05-31 ✓ Optimal (0.40s, 36資產) 🔥
+[47/280] P46: 2002-09-23~2007-06-28 ✓ Optimal (0.35s, 38資產) 🔥
+[48/280] P47: 2002-10-21~2007-07-27 ✓ Optimal (0.41s, 41資產) 🔥
+[49/280] P48: 2002-11-18~2007-08-24 ✓ Optimal (0.41s, 43資產) 🔥
+[50/280] P49: 2002-12-17~2007-09-24 ✓ Optimal (0.41s, 37資產) 🔥
+[51/280] P50: 2003-01-16~2007-10-22 ✓ Optimal (0.46s, 42資產) 🔥
+[52/280] P51: 2003-02-14~2007-11-19 ✓ Optimal (0.51s, 38資產) 🔥
+[53/280] P52: 2003-03-17~2007-12-18 ✓ Optimal (0.55s, 29資產) 🔥
+[54/280] P53: 2003-04-14~2008-01-17 ✓ Optimal (0.56s, 22資產) 🔥
+[55/280] P54: 2003-05-13~2008-02-15 ✓ Optimal (0.39s, 27資產) 🔥
+[56/280] P55: 2003-06-11~2008-03-17 ✓ Optimal (0.40s, 25資產) 🔥
+[57/280] P56: 2003-07-10~2008-04-15 ✓ Optimal (0.41s, 22資產) 🔥
+[58/280] P57: 2003-08-07~2008-05-13 ✓ Optimal (0.36s, 24資產) 🔥
+[59/280] P58: 2003-09-05~2008-06-11 ✓ Optimal (0.39s, 22資產) 🔥
+[60/280] P59: 2003-10-03~2008-07-10 ✓ Optimal (0.40s, 21資產) 🔥
+[61/280] P60: 2003-10-31~2008-08-07 ✓ Optimal (0.39s, 24資產) 🔥
+[62/280] P61: 2003-12-01~2008-09-05 ✓ Optimal (0.38s, 25資產) 🔥
+[63/280] P62: 2003-12-30~2008-10-03 ✓ Optimal (0.36s, 26資產) 🔥
+[64/280] P63: 2004-01-29~2008-10-31 ✓ Optimal (0.37s, 16資產) 🔥
+[65/280] P64: 2004-02-27~2008-12-01 ✓ Optimal (0.35s, 18資產) 🔥
+[66/280] P65: 2004-03-26~2008-12-30 ✓ Optimal (0.41s, 19資產) 🔥
+[67/280] P66: 2004-04-26~2009-01-29 ✓ Optimal (0.43s, 17資產) 🔥
+[68/280] P67: 2004-05-24~2009-02-27 ✓ Optimal (0.42s, 18資產) 🔥
+[69/280] P68: 2004-06-23~2009-03-27 ✓ Optimal (0.42s, 16資產) 🔥
+[70/280] P69: 2004-07-22~2009-04-27 ✓ Optimal (0.45s, 14資產) 🔥
+[71/280] P70: 2004-08-19~2009-05-26 ✓ Optimal (0.41s, 19資產) 🔥
+[72/280] P71: 2004-09-17~2009-06-23 ✓ Optimal (0.47s, 15資產) 🔥
+[73/280] P72: 2004-10-15~2009-07-22 ✓ Optimal (0.60s, 17資產) 🔥
+[74/280] P73: 2004-11-12~2009-08-19 ✓ Optimal (0.58s, 16資產) 🔥
+[75/280] P74: 2004-12-13~2009-09-17 ✓ Optimal (0.56s, 16資產) 🔥
+[76/280] P75: 2005-01-11~2009-10-15 ✓ Optimal (0.55s, 17資產) 🔥
+[77/280] P76: 2005-02-09~2009-11-12 ✓ Optimal (0.44s, 17資產) 🔥
+[78/280] P77: 2005-03-10~2009-12-11 ✓ Optimal (0.44s, 15資產) 🔥
+[79/280] P78: 2005-04-08~2010-01-12 ✓ Optimal (0.40s, 18資產) 🔥
+[80/280] P79: 2005-05-06~2010-02-10 ✓ Optimal (0.42s, 18資產) 🔥
+[81/280] P80: 2005-06-06~2010-03-11 ✓ Optimal (0.39s, 16資產) 🔥
+[82/280] P81: 2005-07-05~2010-04-09 ✓ Optimal (0.40s, 16資產) 🔥
+[83/280] P82: 2005-08-02~2010-05-07 ✓ Optimal (0.47s, 13資產) 🔥
+[84/280] P83: 2005-08-30~2010-06-07 ✓ Optimal (0.46s, 14資產) 🔥
+[85/280] P84: 2005-09-28~2010-07-06 ✓ Optimal (0.51s, 16資產) 🔥
+[86/280] P85: 2005-10-26~2010-08-03 ✓ Optimal (0.55s, 13資產) 🔥
+[87/280] P86: 2005-11-23~2010-08-31 ✓ Optimal (0.48s, 13資產) 🔥
+[88/280] P87: 2005-12-22~2010-09-29 ✓ Optimal (0.54s, 13資產) 🔥
+[89/280] P88: 2006-01-24~2010-10-27 ✓ Optimal (0.46s, 13資產) 🔥
+[90/280] P89: 2006-02-22~2010-11-24 ✓ Optimal (0.45s, 12資產) 🔥
+[91/280] P90: 2006-03-22~2010-12-23 ✓ Optimal (0.39s, 13資產) 🔥
+[92/280] P91: 2006-04-20~2011-01-24 ✓ Optimal (0.43s, 12資產) 🔥
+[93/280] P92: 2006-05-18~2011-02-22 ✓ Optimal (0.43s, 13資產) 🔥
+[94/280] P93: 2006-06-16~2011-03-22 ✓ Optimal (0.57s, 13資產) 🔥
+[95/280] P94: 2006-07-17~2011-04-19 ✓ Optimal (0.54s, 12資產) 🔥
+[96/280] P95: 2006-08-14~2011-05-18 ✓ Optimal (0.55s, 11資產) 🔥
+[97/280] P96: 2006-09-12~2011-06-16 ✓ Optimal (0.44s, 11資產) 🔥
+[98/280] P97: 2006-10-10~2011-07-15 ✓ Optimal (0.40s, 11資產) 🔥
+[99/280] P98: 2006-11-07~2011-08-12 ✓ Optimal (0.51s, 9資產) 🔥
+[100/280] P99: 2006-12-06~2011-09-12 ✓ Optimal (0.51s, 10資產) 🔥
+[101/280] P100: 2007-01-08~2011-10-10 ✓ Optimal (0.54s, 10資產) 🔥
+[102/280] P101: 2007-02-06~2011-11-07 ✓ Optimal (0.51s, 10資產) 🔥
+[103/280] P102: 2007-03-07~2011-12-06 ✓ Optimal (0.52s, 9資產) 🔥
+[104/280] P103: 2007-04-04~2012-01-05 ✓ Optimal (0.46s, 11資產) 🔥
+[105/280] P104: 2007-05-03~2012-02-03 ✓ Optimal (0.51s, 11資產) 🔥
+[106/280] P105: 2007-06-01~2012-03-05 ✓ Optimal (0.50s, 10資產) 🔥
+[107/280] P106: 2007-06-29~2012-04-02 ✓ Optimal (0.45s, 10資產) 🔥
+[108/280] P107: 2007-07-30~2012-05-01 ✓ Optimal (0.49s, 10資產) 🔥
+[109/280] P108: 2007-08-27~2012-05-30 ✓ Optimal (0.45s, 12資產) 🔥
+[110/280] P109: 2007-09-25~2012-06-27 ✓ Optimal (0.43s, 11資產) 🔥
+[111/280] P110: 2007-10-23~2012-07-26 ✓ Optimal (0.44s, 11資產) 🔥
+[112/280] P111: 2007-11-20~2012-08-23 ✓ Optimal (0.52s, 13資產) 🔥
+[113/280] P112: 2007-12-19~2012-09-21 ✓ Optimal (0.68s, 13資產) 🔥
+[114/280] P113: 2008-01-18~2012-10-19 ✓ Optimal (0.63s, 13資產) 🔥
+[115/280] P114: 2008-02-19~2012-11-20 ✓ Optimal (0.73s, 12資產) 🔥
+[116/280] P115: 2008-03-18~2012-12-19 ✓ Optimal (0.56s, 13資產) 🔥
+[117/280] P116: 2008-04-16~2013-01-18 ✓ Optimal (0.51s, 14資產) 🔥
+[118/280] P117: 2008-05-14~2013-02-19 ✓ Optimal (0.49s, 12資產) 🔥
+[119/280] P118: 2008-06-12~2013-03-19 ✓ Optimal (0.51s, 13資產) 🔥
+[120/280] P119: 2008-07-11~2013-04-17 ✓ Optimal (0.55s, 10資產) 🔥
+[121/280] P120: 2008-08-08~2013-05-15 ✓ Optimal (0.59s, 11資產) 🔥
+[122/280] P121: 2008-09-08~2013-06-13 ✓ Optimal (0.46s, 11資產) 🔥
+[123/280] P122: 2008-10-06~2013-07-12 ✓ Optimal (0.54s, 11資產) 🔥
+[124/280] P123: 2008-11-03~2013-08-09 ✓ Optimal (0.48s, 18資產) 🔥
+[125/280] P124: 2008-12-02~2013-09-09 ✓ Optimal (0.48s, 19資產) 🔥
+[126/280] P125: 2008-12-31~2013-10-07 ✓ Optimal (0.50s, 17資產) 🔥
+[127/280] P126: 2009-01-30~2013-11-04 ✓ Optimal (0.57s, 16資產) 🔥
+[128/280] P127: 2009-03-02~2013-12-03 ✓ Optimal (0.50s, 17資產) 🔥
+[129/280] P128: 2009-03-30~2014-01-02 ✓ Optimal (0.50s, 17資產) 🔥
+[130/280] P129: 2009-04-28~2014-01-31 ✓ Optimal (0.49s, 17資產) 🔥
+[131/280] P130: 2009-05-27~2014-03-03 ✓ Optimal (0.58s, 14資產) 🔥
+[132/280] P131: 2009-06-24~2014-03-31 ✓ Optimal (0.57s, 14資產) 🔥
+[133/280] P132: 2009-07-23~2014-04-29 ✓ Optimal (0.66s, 11資產) 🔥
+[134/280] P133: 2009-08-20~2014-05-28 ✓ Optimal (0.59s, 12資產) 🔥
+[135/280] P134: 2009-09-18~2014-06-25 ✓ Optimal (0.49s, 12資產) 🔥
+[136/280] P135: 2009-10-16~2014-07-24 ✓ Optimal (0.45s, 15資產) 🔥
+[137/280] P136: 2009-11-13~2014-08-21 ✓ Optimal (0.50s, 14資產) 🔥
+[138/280] P137: 2009-12-14~2014-09-19 ✓ Optimal (0.57s, 15資產) 🔥
+[139/280] P138: 2010-01-13~2014-10-17 ✓ Optimal (0.57s, 13資產) 🔥
+[140/280] P139: 2010-02-11~2014-11-14 ✓ Optimal (0.50s, 16資產) 🔥
+[141/280] P140: 2010-03-12~2014-12-15 ✓ Optimal (0.48s, 15資產) 🔥
+[142/280] P141: 2010-04-12~2015-01-14 ✓ Optimal (0.45s, 18資產) 🔥
+[143/280] P142: 2010-05-10~2015-02-12 ✓ Optimal (0.54s, 16資產) 🔥
+[144/280] P143: 2010-06-08~2015-03-13 ✓ Optimal (0.56s, 22資產) 🔥
+[145/280] P144: 2010-07-07~2015-04-13 ✓ Optimal (0.54s, 19資產) 🔥
+[146/280] P145: 2010-08-04~2015-05-11 ✓ Optimal (0.49s, 20資產) 🔥
+[147/280] P146: 2010-09-01~2015-06-09 ✓ Optimal (0.48s, 25資產) 🔥
+[148/280] P147: 2010-09-30~2015-07-08 ✓ Optimal (0.51s, 17資產) 🔥
+[149/280] P148: 2010-10-28~2015-08-05 ✓ Optimal (0.44s, 16資產) 🔥
+[150/280] P149: 2010-11-26~2015-09-02 ✓ Optimal (0.57s, 16資產) 🔥
+[151/280] P150: 2010-12-27~2015-10-01 ✓ Optimal (0.64s, 15資產) 🔥
+[152/280] P151: 2011-01-25~2015-10-29 ✓ Optimal (0.62s, 18資產) 🔥
+[153/280] P152: 2011-02-23~2015-11-27 ✓ Optimal (0.56s, 17資產) 🔥
+[154/280] P153: 2011-03-23~2015-12-28 ✓ Optimal (0.51s, 16資產) 🔥
+[155/280] P154: 2011-04-20~2016-01-27 ✓ Optimal (0.58s, 18資產) 🔥
+[156/280] P155: 2011-05-19~2016-02-25 ✓ Optimal (0.54s, 18資產) 🔥
+[157/280] P156: 2011-06-17~2016-03-24 ✓ Optimal (0.51s, 24資產) 🔥
+[158/280] P157: 2011-07-18~2016-04-22 ✓ Optimal (0.52s, 19資產) 🔥
+[159/280] P158: 2011-08-15~2016-05-20 ✓ Optimal (0.48s, 21資產) 🔥
+[160/280] P159: 2011-09-13~2016-06-20 ✓ Optimal (0.54s, 24資產) 🔥
+[161/280] P160: 2011-10-11~2016-07-19 ✓ Optimal (0.58s, 30資產) 🔥
+[162/280] P161: 2011-11-08~2016-08-16 ✓ Optimal (0.46s, 30資產) 🔥
+[163/280] P162: 2011-12-07~2016-09-14 ✓ Optimal (0.49s, 33資產) 🔥
+[164/280] P163: 2012-01-06~2016-10-12 ✓ Optimal (0.44s, 35資產) 🔥
+[165/280] P164: 2012-02-06~2016-11-09 ✓ Optimal (0.44s, 35資產) 🔥
+[166/280] P165: 2012-03-06~2016-12-08 ✓ Optimal (0.46s, 31資產) 🔥
+[167/280] P166: 2012-04-03~2017-01-09 ✓ Optimal (0.42s, 30資產) 🔥
+[168/280] P167: 2012-05-02~2017-02-07 ✓ Optimal (0.40s, 31資產) 🔥
+[169/280] P168: 2012-05-31~2017-03-08 ✓ Optimal (0.47s, 27資產) 🔥
+[170/280] P169: 2012-06-28~2017-04-05 ✓ Optimal (0.53s, 35資產) 🔥
+[171/280] P170: 2012-07-27~2017-05-04 ✓ Optimal (0.55s, 37資產) 🔥
+[172/280] P171: 2012-08-24~2017-06-02 ✓ Optimal (0.53s, 30資產) 🔥
+[173/280] P172: 2012-09-24~2017-06-30 ✓ Optimal (0.41s, 31資產) 🔥
+[174/280] P173: 2012-10-22~2017-07-31 ✓ Optimal (0.41s, 31資產) 🔥
+[175/280] P174: 2012-11-21~2017-08-28 ✓ Optimal (0.45s, 26資產) 🔥
+[176/280] P175: 2012-12-20~2017-09-26 ✓ Optimal (0.42s, 28資產) 🔥
+[177/280] P176: 2013-01-22~2017-10-24 ✓ Optimal (0.43s, 26資產) 🔥
+[178/280] P177: 2013-02-20~2017-11-21 ✓ Optimal (0.38s, 30資產) 🔥
+[179/280] P178: 2013-03-20~2017-12-20 ✓ Optimal (0.41s, 29資產) 🔥
+[180/280] P179: 2013-04-18~2018-01-22 ✓ Optimal (0.44s, 28資產) 🔥
+[181/280] P180: 2013-05-16~2018-02-20 ✓ Optimal (0.42s, 25資產) 🔥
+[182/280] P181: 2013-06-14~2018-03-20 ✓ Optimal (0.44s, 21資產) 🔥
+[183/280] P182: 2013-07-15~2018-04-18 ✓ Optimal (0.48s, 28資產) 🔥
+[184/280] P183: 2013-08-12~2018-05-16 ✓ Optimal (0.46s, 23資產) 🔥
+[185/280] P184: 2013-09-10~2018-06-14 ✓ Optimal (0.49s, 20資產) 🔥
+[186/280] P185: 2013-10-08~2018-07-13 ✓ Optimal (0.52s, 20資產) 🔥
+[187/280] P186: 2013-11-05~2018-08-10 ✓ Optimal (0.48s, 23資產) 🔥
+[188/280] P187: 2013-12-04~2018-09-10 ✓ Optimal (0.55s, 21資產) 🔥
+[189/280] P188: 2014-01-03~2018-10-08 ✓ Optimal (0.57s, 21資產) 🔥
+[190/280] P189: 2014-02-03~2018-11-05 ✓ Optimal (0.64s, 21資產) 🔥
+[191/280] P190: 2014-03-04~2018-12-04 ✓ Optimal (0.55s, 31資產) 🔥
+[192/280] P191: 2014-04-01~2019-01-04 ✓ Optimal (0.50s, 31資產) 🔥
+[193/280] P192: 2014-04-30~2019-02-04 ✓ Optimal (0.42s, 21資產) 🔥
+[194/280] P193: 2014-05-29~2019-03-05 ✓ Optimal (0.43s, 21資產) 🔥
+[195/280] P194: 2014-06-26~2019-04-02 ✓ Optimal (0.43s, 24資產) 🔥
+[196/280] P195: 2014-07-25~2019-05-01 ✓ Optimal (0.40s, 26資產) 🔥
+[197/280] P196: 2014-08-22~2019-05-30 ✓ Optimal (0.41s, 23資產) 🔥
+[198/280] P197: 2014-09-22~2019-06-27 ✓ Optimal (0.45s, 26資產) 🔥
+[199/280] P198: 2014-10-20~2019-07-26 ✓ Optimal (0.43s, 26資產) 🔥
+[200/280] P199: 2014-11-17~2019-08-23 ✓ Optimal (0.40s, 30資產) 🔥
+[201/280] P200: 2014-12-16~2019-09-23 ✓ Optimal (0.36s, 29資產) 🔥
+[202/280] P201: 2015-01-15~2019-10-21 ✓ Optimal (0.41s, 25資產) 🔥
+[203/280] P202: 2015-02-13~2019-11-18 ✓ Optimal (0.44s, 23資產) 🔥
+[204/280] P203: 2015-03-16~2019-12-17 ✓ Optimal (0.45s, 22資產) 🔥
+[205/280] P204: 2015-04-14~2020-01-16 ✓ Optimal (0.44s, 24資產) 🔥
+[206/280] P205: 2015-05-12~2020-02-14 ✓ Optimal (0.50s, 24資產) 🔥
+[207/280] P206: 2015-06-10~2020-03-16 ✓ Optimal (0.41s, 25資產) 🔥
+[208/280] P207: 2015-07-09~2020-04-14 ✓ Optimal (0.53s, 18資產) 🔥
+[209/280] P208: 2015-08-06~2020-05-12 ✓ Optimal (0.45s, 19資產) 🔥
+[210/280] P209: 2015-09-03~2020-06-10 ✓ Optimal (0.48s, 22資產) 🔥
+[211/280] P210: 2015-10-02~2020-07-09 ✓ Optimal (0.64s, 26資產) 🔥
+[212/280] P211: 2015-10-30~2020-08-06 ✓ Optimal (0.55s, 26資產) 🔥
+[213/280] P212: 2015-11-30~2020-09-03 ✓ Optimal (0.57s, 28資產) 🔥
+[214/280] P213: 2015-12-29~2020-10-02 ✓ Optimal (0.38s, 33資產) 🔥
+[215/280] P214: 2016-01-28~2020-10-30 ✓ Optimal (0.42s, 29資產) 🔥
+[216/280] P215: 2016-02-26~2020-11-30 ✓ Optimal (0.62s, 22資產) 🔥
+[217/280] P216: 2016-03-28~2020-12-29 ✓ Optimal (0.48s, 22資產) 🔥
+[218/280] P217: 2016-04-25~2021-01-28 ✓ Optimal (0.48s, 26資產) 🔥
+[219/280] P218: 2016-05-23~2021-02-26 ✓ Optimal (0.57s, 24資產) 🔥
+[220/280] P219: 2016-06-21~2021-03-26 ✓ Optimal (0.43s, 26資產) 🔥
+[221/280] P220: 2016-07-20~2021-04-26 ✓ Optimal (0.43s, 28資產) 🔥
+[222/280] P221: 2016-08-17~2021-05-24 ✓ Optimal (0.47s, 25資產) 🔥
+[223/280] P222: 2016-09-15~2021-06-22 ✓ Optimal (0.43s, 23資產) 🔥
+[224/280] P223: 2016-10-13~2021-07-21 ✓ Optimal (0.42s, 23資產) 🔥
+[225/280] P224: 2016-11-10~2021-08-18 ✓ Optimal (0.52s, 24資產) 🔥
+[226/280] P225: 2016-12-09~2021-09-16 ✓ Optimal (0.52s, 25資產) 🔥
+[227/280] P226: 2017-01-10~2021-10-14 ✓ Optimal (0.51s, 24資產) 🔥
+[228/280] P227: 2017-02-08~2021-11-11 ✓ Optimal (0.49s, 23資產) 🔥
+[229/280] P228: 2017-03-09~2021-12-10 ✓ Optimal (0.52s, 27資產) 🔥
+[230/280] P229: 2017-04-06~2022-01-10 ✓ Optimal (0.63s, 26資產) 🔥
+[231/280] P230: 2017-05-05~2022-02-08 ✓ Optimal (0.64s, 24資產) 🔥
+[232/280] P231: 2017-06-05~2022-03-09 ✓ Optimal (0.57s, 23資產) 🔥
+[233/280] P232: 2017-07-03~2022-04-06 ✓ Optimal (0.45s, 24資產) 🔥
+[234/280] P233: 2017-08-01~2022-05-05 ✓ Optimal (0.53s, 25資產) 🔥
+[235/280] P234: 2017-08-29~2022-06-03 ✓ Optimal (0.47s, 25資產) 🔥
+[236/280] P235: 2017-09-27~2022-07-05 ✓ Optimal (0.48s, 25資產) 🔥
+[237/280] P236: 2017-10-25~2022-08-02 ✓ Optimal (0.42s, 22資產) 🔥
+[238/280] P237: 2017-11-22~2022-08-30 ✓ Optimal (0.42s, 25資產) 🔥
+[239/280] P238: 2017-12-21~2022-09-28 ✓ Optimal (0.42s, 25資產) 🔥
+[240/280] P239: 2018-01-23~2022-10-26 ✓ Optimal (0.44s, 29資產) 🔥
+[241/280] P240: 2018-02-21~2022-11-23 ✓ Optimal (0.44s, 17資產) 🔥
+[242/280] P241: 2018-03-21~2022-12-22 ✓ Optimal (0.45s, 20資產) 🔥
+[243/280] P242: 2018-04-19~2023-01-24 ✓ Optimal (0.43s, 21資產) 🔥
+[244/280] P243: 2018-05-17~2023-02-22 ✓ Optimal (0.49s, 21資產) 🔥
+[245/280] P244: 2018-06-15~2023-03-22 ✓ Optimal (0.50s, 16資產) 🔥
+[246/280] P245: 2018-07-16~2023-04-20 ✓ Optimal (0.41s, 17資產) 🔥
+[247/280] P246: 2018-08-13~2023-05-18 ✓ Optimal (0.47s, 17資產) 🔥
+[248/280] P247: 2018-09-11~2023-06-16 ✓ Optimal (0.46s, 19資產) 🔥
+[249/280] P248: 2018-10-09~2023-07-18 ✓ Optimal (0.45s, 21資產) 🔥
+[250/280] P249: 2018-11-06~2023-08-15 ✓ Optimal (0.63s, 20資產) 🔥
+[251/280] P250: 2018-12-06~2023-09-13 ✓ Optimal (0.66s, 19資產) 🔥
+[252/280] P251: 2019-01-07~2023-10-11 ✓ Optimal (0.69s, 19資產) 🔥
+[253/280] P252: 2019-02-05~2023-11-08 ✓ Optimal (0.47s, 22資產) 🔥
+[254/280] P253: 2019-03-06~2023-12-07 ✓ Optimal (0.46s, 23資產) 🔥
+[255/280] P254: 2019-04-03~2024-01-08 ✓ Optimal (0.43s, 24資產) 🔥
+[256/280] P255: 2019-05-02~2024-02-06 ✓ Optimal (0.39s, 23資產) 🔥
+[257/280] P256: 2019-05-31~2024-03-06 ✓ Optimal (0.42s, 29資產) 🔥
+[258/280] P257: 2019-06-28~2024-04-04 ✓ Optimal (0.45s, 22資產) 🔥
+[259/280] P258: 2019-07-29~2024-05-02 ✓ Optimal (0.45s, 21資產) 🔥
+[260/280] P259: 2019-08-26~2024-05-31 ✓ Optimal (0.56s, 22資產) 🔥
+[261/280] P260: 2019-09-24~2024-07-01 ✓ Optimal (0.52s, 19資產) 🔥
+[262/280] P261: 2019-10-22~2024-07-30 ✓ Optimal (0.47s, 22資產) 🔥
+[263/280] P262: 2019-11-19~2024-08-27 ✓ Optimal (0.52s, 23資產) 🔥
+[264/280] P263: 2019-12-18~2024-09-25 ✓ Optimal (0.48s, 24資產) 🔥
+[265/280] P264: 2020-01-17~2024-10-23 ✓ Optimal (0.46s, 22資產) 🔥
+[266/280] P265: 2020-02-18~2024-11-20 ✓ Optimal (0.50s, 20資產) 🔥
+[267/280] P266: 2020-03-17~2024-12-19 ✓ Optimal (0.50s, 23資產) 🔥
+[268/280] P267: 2020-04-15~2025-01-22 ✓ Optimal (0.42s, 35資產) 🔥
+[269/280] P268: 2020-05-13~2025-02-20 ✓ Optimal (0.54s, 34資產) 🔥
+[270/280] P269: 2020-06-11~2025-03-20 ✓ Optimal (0.60s, 35資產) 🔥
+[271/280] P270: 2020-07-10~2025-04-17 ✓ Optimal (0.55s, 43資產) 🔥
+[272/280] P271: 2020-08-07~2025-05-16 ✓ Optimal (0.53s, 34資產) 🔥
+[273/280] P272: 2020-09-04~2025-06-16 ✓ Optimal (0.47s, 32資產) 🔥
+[274/280] P273: 2020-10-05~2025-07-16 ✓ Optimal (0.43s, 33資產) 🔥
+[275/280] P274: 2020-11-02~2025-08-13 ✓ Optimal (0.49s, 25資產) 🔥
+[276/280] P275: 2020-12-01~2025-09-11 ✓ Optimal (0.43s, 29資產) 🔥
+[277/280] P276: 2020-12-30~2025-10-09 ✓ Optimal (0.47s, 26資產) 🔥
+[278/280] P277: 2021-01-29~2025-11-06 ✓ Optimal (0.45s, 32資產) 🔥
+[279/280] P278: 2021-03-01~2025-12-05 ✓ Optimal (0.43s, 35資產) 🔥
+[280/280] P279: 2021-03-29~2026-01-06 ✓ Optimal (0.43s, 29資產) 🔥
+
+================================================================================
+執行摘要
+================================================================================
+成功率: 280/280 (100.0%)
+Warm Start 使用率: 279/280 (99.6%)
+平均求解時間: 0.479s
+
+解的質量:
+  平均目標值: -0.007186
+  平均 CVaR: 0.015524
+  平均回報: 0.000576
+  平均資產數: 24.7
+
+結果: results/mean-cvar/sp500/cuopt_warmstart/mean_cvar_cuopt_warmstart_1200d_20261212_152340.xlsx
+完成: 2026-12-12 15:23:41
+================================================================================
+[saved /mnt/c/NCNU/im/lab/test-cuopt-portfolio/results/mean-cvar/rerun_20261212_231300_zeta_free_warmstart/sp500/mean_cvar_cuopt_warmstart_1200d_20261212_152340.xlsx]
+[colab] Stopping session 'run-fd043d'...
+[colab] Session terminated.
