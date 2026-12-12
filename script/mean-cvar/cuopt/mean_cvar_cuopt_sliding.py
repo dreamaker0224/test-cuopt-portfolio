@@ -7,7 +7,7 @@ Model: Max E[R] - λ·CVaR
 """
 
 import os
-os.environ['CUDA_VISIBLE_DEVICES'] = '1'
+os.environ.setdefault('CUDA_VISIBLE_DEVICES', '1')  # lab 機器預設 GPU 1；Colab 等環境可先設 0
 
 import sys
 import argparse

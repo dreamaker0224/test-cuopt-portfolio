@@ -22,7 +22,7 @@ Parameters:
 """
 
 import os
-os.environ['CUDA_VISIBLE_DEVICES'] = '1'
+os.environ.setdefault('CUDA_VISIBLE_DEVICES', '1')  # lab 機器預設 GPU 1；Colab 等環境可先設 0
 
 from cuopt.linear_programming.problem import Problem, CONTINUOUS, MAXIMIZE
 from cuopt.linear_programming.solver_settings import SolverSettings, SolverMethod, PDLPSolverMode
@@ -89,7 +89,8 @@ def solve_mean_cvar_period(period_idx, returns_window, stock_names):
          for i in range(N)]
     u = [problem.addVariable(vtype=CONTINUOUS, lb=0, name=f'u_{t}')
          for t in range(T)]
-    zeta = problem.addVariable(vtype=CONTINUOUS, name='zeta')
+    # ζ (VaR) 是自由變數：cuOpt 預設 lb=0 會把 ζ 截在 0 以上，導致 CVaR 偏高
+    zeta = problem.addVariable(vtype=CONTINUOUS, lb=-np.inf, name='zeta')
 
     build_time = time.time() - model_build_start
 

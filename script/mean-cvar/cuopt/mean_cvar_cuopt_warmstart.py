@@ -2,7 +2,7 @@
 """Mean-CVaR Sliding Window - cuOpt with Warm Start"""
 
 import os
-os.environ['CUDA_VISIBLE_DEVICES'] = '1'
+os.environ.setdefault('CUDA_VISIBLE_DEVICES', '1')  # lab 機器預設 GPU 1；Colab 等環境可先設 0
 
 import sys
 import argparse
@@ -37,7 +37,8 @@ def solve_mean_cvar(returns_df, time_limit=1800, warm_start_data=None):
     try:
         problem = Problem("mean_cvar_warmstart")
         w = [problem.addVariable(vtype=CONTINUOUS, lb=W_MIN, ub=W_MAX, name=f'w_{i}') for i in range(N)]
-        zeta = problem.addVariable(vtype=CONTINUOUS, name='zeta')
+        # ζ (VaR) 是自由變數：cuOpt 預設 lb=0 會把 ζ 截在 0 以上，導致 CVaR 偏高
+        zeta = problem.addVariable(vtype=CONTINUOUS, lb=-np.inf, name='zeta')
         u = [problem.addVariable(vtype=CONTINUOUS, lb=0, name=f'u_{t}') for t in range(T)]
 
         # 目標：Max E[R] - λ·CVaR
