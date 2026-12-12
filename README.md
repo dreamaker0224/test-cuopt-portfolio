@@ -2,6 +2,8 @@
 
 > **投資組合最佳化：比較 GPU (NVIDIA cuOpt) 與 CPU (Gurobi) MILP 求解器**
 
+**中文** | [English](README.en.md)
+
 [![Status](https://img.shields.io/badge/Status-Completed-success)]()
 [![Gurobi](https://img.shields.io/badge/Gurobi-100%25_Success-brightgreen)]()
 [![Models](https://img.shields.io/badge/Models-4-blue)]()

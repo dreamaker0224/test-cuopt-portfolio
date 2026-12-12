@@ -52,7 +52,8 @@ def solve_mean_cvar(returns_df, time_limit=1800):
     try:
         problem = Problem("mean_cvar")
         w = [problem.addVariable(vtype=CONTINUOUS, lb=W_MIN, ub=W_MAX, name=f'w_{i}') for i in range(N)]
-        zeta = problem.addVariable(vtype=CONTINUOUS, name='zeta')
+        # ζ (VaR) 是自由變數：cuOpt 預設 lb=0 會把 ζ 截在 0 以上，導致 CVaR 偏高
+        zeta = problem.addVariable(vtype=CONTINUOUS, lb=-np.inf, name='zeta')
         u = [problem.addVariable(vtype=CONTINUOUS, lb=0, name=f'u_{t}') for t in range(T)]
 
         # 目標函數：Max E[R] - λ·CVaR
